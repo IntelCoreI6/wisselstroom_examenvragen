@@ -1,0 +1,3967 @@
+{
+  "checked_folders": [
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 1: Electric field/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 2: Gauss's law/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 3: Electric Potential/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 4: Capacitor/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 5: RC- Circuit/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 6: Magnetic Phenomena/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 1: Basic elements of Electrical Circuits/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 2: Resistors in series and parallel/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 3: Nodal analysis/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 4: Linearity, superposition and source transformation/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Derivations theory/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_10/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_18/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_19/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_23/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_29/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_18/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_30/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_8_25/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_19/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_23/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/oefen_examen/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Exam 2025 Theory Questions covered in Chapter 1/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Exercise Session extended solutions/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Notes-Summary/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Exam 2025 Derivations/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Exercise session extended solutions/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Notes-Summary/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Exam Derivations from chapter 2025/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Exercise Session Solutions/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Notes-Summary/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Exam Derivations from Chapter 4/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Exercise Session solutions/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Notes-Summary/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/Exercise Session Solutions/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/Notes-Summary/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/Exercise session solutions/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/Notes- Summary/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/mobius exercises solved/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzitting/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvattingen/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_10/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_18/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_19/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_23/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_29/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_18/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_30/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_8_25/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_19/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_23/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_6/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_6_17/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_6_24/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_21/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_29/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/oefen_examen/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Samenvattingen/",
+    "/GTS-Fase1/Semester 2/BEFORE 2020-2021/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektromechanica/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektronica/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/EM2/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/LAB3/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Electromagnetism/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/HandboekOplossingen/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Stan's mappie/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/Oude notities/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/Oefeningen 2020/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Matige samenvattingen/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/",
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Voorbeeld Examens/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Summaries/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Textbook 2025/",
+    "/GTS-Fase2/Semester 2/Courses Before 2021/"
+  ],
+  "failed_folders": [],
+  "parent_listings": {
+    "/GTS-Fase2/Semester 1/Courses After 2021/": [
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/",
+        "name": "English Group",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 21 Dec 2026 12:59:44 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Chemie/",
+        "name": "Afstudeerrichting Chemie",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 07 Nov 2026 08:48:51 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektromechanica/",
+        "name": "Afstudeerrichting Elektromechanica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 14 Sep 2026 07:48:27 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektronica/",
+        "name": "Afstudeerrichting Elektronica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 03 Oct 2026 10:03:38 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/",
+        "name": "Nederlandse Groep",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 18 Dec 2026 17:15:57 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Bouwkunde (gent)/",
+        "name": "Afstudeerrichting Bouwkunde (gent)",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 11 Jan 2024 11:40:39 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/EM2/",
+        "name": "EM2",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 06 Oct 2025 13:21:50 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 1/Courses Before 2021/": [
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Engineering Experience 3/",
+        "name": "Engineering Experience 3",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 03 May 2022 05:44:32 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Examenvragen Januari 2013/",
+        "name": "Examenvragen Januari 2013",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 15 Dec 2020 11:52:51 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Sterkteleer/",
+        "name": "Sterkteleer",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:20:54 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Management II/",
+        "name": "Management II",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:20:51 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Communicatie II/",
+        "name": "Communicatie II",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 23 Oct 2016 20:52:46 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/",
+        "name": "Elektromagnetisme",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 04 May 2022 14:06:55 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Thermodynamica/",
+        "name": "Thermodynamica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 08 Dec 2023 13:22:37 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Chemie voor polymeren/",
+        "name": "Chemie voor polymeren",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:20:49 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses Before 2021/ Object-georiënteerd programmeren en databanken/",
+        "name": " Object-georiënteerd programmeren en databanken",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 09 Dec 2026 13:26:21 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 2/Courses After 2021/": [
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Statistics and Data Management/",
+        "name": "Statistics and Data Management",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 02 Oct 2026 11:54:42 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/",
+        "name": "Afstudeerrichting Electromechanics",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 14 Sep 2026 08:25:28 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/",
+        "name": "Afstudeerrichting Electronics",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 25 Sep 2026 12:42:23 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Religions/",
+        "name": "Religions",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 11 Dec 2026 12:42:38 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Systems and Control Theory/",
+        "name": "Systems and Control Theory",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 25 Sep 2026 12:31:01 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Chemistry/",
+        "name": "Afstudeerrichting Chemistry",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 25 Sep 2026 16:38:43 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Bouwkunde (Gent)/",
+        "name": "Afstudeerrichting Bouwkunde (Gent)",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 24 Jan 2026 16:50:58 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 2/Courses Before 2021/": [
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Management II/",
+        "name": "Management II",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 17 Aug 2021 13:13:36 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Engineering Experience 4/",
+        "name": "Engineering Experience 4",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 15 Oct 2020 14:59:00 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Elektromechanische technologie/",
+        "name": "Elektromechanische technologie",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 31 May 2021 07:02:01 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Communicatie II/",
+        "name": "Communicatie II",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 09 May 2020 08:57:52 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Materiaal Technologie/",
+        "name": "Materiaal Technologie",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 15 Jun 2022 00:18:15 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/microprocessoren en daq/",
+        "name": "microprocessoren en daq",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 06 Jan 2019 22:19:40 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Signalen en Systemen/",
+        "name": "Signalen en Systemen",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 11 Jun 2021 10:03:43 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Dynamica van starre lichamen/",
+        "name": "Dynamica van starre lichamen",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 16 Aug 2021 21:23:10 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Elektrotechniek/",
+        "name": "Elektrotechniek",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 01 Jun 2023 10:51:18 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Sensoren (EA)/",
+        "name": "Sensoren (EA)",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 27 Jun 2017 21:50:58 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Society, Technology & Engineering/",
+        "name": "Society, Technology & Engineering",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 03 May 2021 13:41:53 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Software Development/",
+        "name": "Software Development",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 02 Aug 2020 15:36:54 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses Before 2021/Elektronisch Ontwerp/",
+        "name": "Elektronisch Ontwerp",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 17 Jun 2020 20:32:42 GMT"
+      }
+    ],
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/": [
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/Exam Info Session - 2nd sem.pdf",
+        "name": "Exam Info Session - 2nd sem.pdf",
+        "is_dir": false,
+        "size_bytes": 237106,
+        "last_modified": "Tue, 17 May 2022 20:20:18 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/",
+        "name": "ENG",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 11 Dec 2026 07:31:24 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/",
+        "name": "NL",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 15 Oct 2026 18:52:18 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/Baseframe IB1-EE1.zip",
+        "name": "Baseframe IB1-EE1.zip",
+        "is_dir": false,
+        "size_bytes": 3540350,
+        "last_modified": "Wed, 26 Mar 2025 21:13:04 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/CourseTips2021.pdf",
+        "name": "CourseTips2021.pdf",
+        "is_dir": false,
+        "size_bytes": 619787,
+        "last_modified": "Tue, 10 Jun 2025 13:10:52 GMT"
+      }
+    ],
+    "/GTS-Fase1/Semester 2/BEFORE 2020-2021/": [
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Fysica/",
+        "name": "Fysica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:21:53 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Statica/",
+        "name": "Statica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 04 May 2022 14:33:13 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Elektriciteit & Magnetisme/",
+        "name": "Elektriciteit & Magnetisme",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:21:48 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Elektronische Schakelingen/",
+        "name": "Elektronische Schakelingen",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 04 May 2022 14:32:17 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Analyse 2/",
+        "name": "Analyse 2",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 04 May 2022 14:39:59 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Chemie 2/",
+        "name": "Chemie 2",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:21:43 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/EE2/",
+        "name": "EE2",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 03 May 2021 09:51:48 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/English Group/",
+        "name": "English Group",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:21:51 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Chemie en chemische technologie (vanaf 2018-2019)/",
+        "name": "Chemie en chemische technologie (vanaf 2018-2019)",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 13 Dec 2023 21:21:47 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Examenvragen Juni 2013/",
+        "name": "Examenvragen Juni 2013",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 01 Dec 2020 14:06:48 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Management/",
+        "name": "Management",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 04 May 2022 14:27:02 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/BEFORE 2020-2021/Examenvragen Juni 2012/",
+        "name": "Examenvragen Juni 2012",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 28 Sep 2020 14:01:08 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/": [
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Warmte en Stroming/",
+        "name": "Warmte en Stroming",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 12 Jan 2026 17:18:43 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Ingenieur en Economie/",
+        "name": "Ingenieur en Economie",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 11 Dec 2026 07:30:51 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/",
+        "name": "Wisselstroomnetten",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 18 Dec 2026 17:15:57 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wiskunde voor Systemen/",
+        "name": "Wiskunde voor Systemen",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 29 Aug 2026 05:42:59 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Objectgerichte Softwareontwikkeling/",
+        "name": "Objectgerichte Softwareontwikkeling",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 16 Dec 2026 10:10:13 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/": [
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Object Oriented Programming/",
+        "name": "Object Oriented Programming",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 21 Dec 2026 12:59:44 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/voyagerstart_2019-2020_Panda.zip",
+        "name": "voyagerstart_2019-2020_Panda.zip",
+        "is_dir": false,
+        "size_bytes": 8051,
+        "last_modified": "Mon, 04 Nov 2019 17:52:29 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Signals and Systems/",
+        "name": "Signals and Systems",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 04 Feb 2026 00:54:24 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Electromagnetism/",
+        "name": "Electromagnetism",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 20 Jan 2020 10:19:36 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Thermodynamics/",
+        "name": "Thermodynamics",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 25 Oct 2026 15:51:37 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Management 2/",
+        "name": "Management 2",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 21 Jan 2023 16:52:18 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Polymers summary.pdf",
+        "name": "Polymers summary.pdf",
+        "is_dir": false,
+        "size_bytes": 12314417,
+        "last_modified": "Sat, 27 Feb 2021 09:46:33 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/",
+        "name": "Alternating Current Grid",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 15 Jan 2026 13:28:08 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Engineer and economy/",
+        "name": "Engineer and economy",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 25 Feb 2026 13:32:37 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Exam Fluids.pdf",
+        "name": "Exam Fluids.pdf",
+        "is_dir": false,
+        "size_bytes": 138828,
+        "last_modified": "Tue, 07 Jan 2025 19:32:42 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektronica/": [
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektronica/Communicatienetwerken/",
+        "name": "Communicatienetwerken",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 03 Oct 2026 10:02:39 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektronica/Digitale Ontwerpprincipes/",
+        "name": "Digitale Ontwerpprincipes",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 03 Oct 2026 10:03:38 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektromechanica/": [
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektromechanica/Toegepaste mechanica en dynamica/",
+        "name": "Toegepaste mechanica en dynamica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 20 Aug 2026 18:58:13 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektromechanica/Data-acquisitie (prof janssens)/",
+        "name": "Data-acquisitie (prof janssens)",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 14 Sep 2026 07:48:27 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 1/Courses After 2021/Afstudeerrichting Elektromechanica/Productietechnologie/",
+        "name": "Productietechnologie",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 19 Jun 2026 21:15:50 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 1/Courses After 2021/EM2/": [],
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/": [
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Computer Architectures/",
+        "name": "Computer Architectures",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 05 Jul 2026 12:13:44 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/",
+        "name": "Analog Circuits for Signal Processing",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 25 Sep 2026 12:42:23 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Programming Techniques/",
+        "name": "Programming Techniques",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 25 Jul 2026 13:22:54 GMT"
+      }
+    ],
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/": [
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/Distribution of Electrical Energy/",
+        "name": "Distribution of Electrical Energy",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 14 Sep 2026 08:25:28 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/Thermal Technologies/",
+        "name": "Thermal Technologies",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sat, 20 Jun 2026 16:04:33 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/Design of Industrial Control Systems/",
+        "name": "Design of Industrial Control Systems",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 21 Jun 2026 12:08:32 GMT"
+      },
+      {
+        "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electromechanics/Engineering Experience 2/",
+        "name": "Engineering Experience 2",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 06 Oct 2023 07:27:37 GMT"
+      }
+    ],
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/": [
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Biotechnologie/",
+        "name": "Biotechnologie",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 10 Jun 2026 20:58:45 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektronica/",
+        "name": "Elektronica",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 15 Oct 2026 18:44:43 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/",
+        "name": "Trillingen en Golven",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 15 Oct 2026 18:04:09 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Wiskundige modellen/",
+        "name": "Wiskundige modellen",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 03 Jun 2026 15:52:11 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Statica en Sterkteleer/",
+        "name": "Statica en Sterkteleer",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Wed, 22 Jul 2026 09:32:53 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/",
+        "name": "Elektriciteit",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 15 Sep 2026 18:02:32 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/CAD/",
+        "name": "CAD",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 15 Oct 2026 18:52:18 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/IB1/",
+        "name": "IB1",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 17 Mar 2026 21:47:50 GMT"
+      }
+    ],
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/": [
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Statics/",
+        "name": "Statics",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 03 May 2022 05:27:58 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/",
+        "name": "Vibrations and waves",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Sun, 17 May 2026 12:43:40 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/",
+        "name": "Electricity",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 16 Jun 2026 11:19:14 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Biotechnology/",
+        "name": "Biotechnology",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Tue, 25 Aug 2026 13:04:55 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electronics/",
+        "name": "Electronics",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 11 Dec 2026 07:31:24 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/SBSM EN/",
+        "name": "SBSM EN",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Mon, 14 Sep 2026 07:41:06 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/CAD/",
+        "name": "CAD",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Thu, 25 Jun 2026 12:41:28 GMT"
+      },
+      {
+        "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Math Modelling/",
+        "name": "Math Modelling",
+        "is_dir": true,
+        "size_bytes": 0,
+        "last_modified": "Fri, 14 Feb 2025 00:06:21 GMT"
+      }
+    ]
+  },
+  "target_folders": [
+    "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Electromagnetism/",
+    "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/",
+    "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/",
+    "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/"
+  ],
+  "items": [
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/",
+      "name": "Samenvattingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 21 Dec 2020 13:47:07 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/",
+      "name": "Oefenzittingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 02 Jan 2021 12:00:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/",
+      "name": "Hoorcolleges",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 04 Apr 2021 10:52:18 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Voorbeeld Examens/",
+      "name": "Voorbeeld Examens",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 18 Jan 2020 16:52:46 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/",
+      "name": "Overig",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 02 Dec 2020 09:07:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/onlinetest2020.pdf",
+      "name": "onlinetest2020.pdf",
+      "is_dir": false,
+      "size_bytes": 726547,
+      "last_modified": "Tue, 03 Nov 2020 10:30:25 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/",
+      "name": "samenvatting golven + notities",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 03 Jan 2020 11:09:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/",
+      "name": "Beste samenvattingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 18 Dec 2020 12:07:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Matige samenvattingen/",
+      "name": "Matige samenvattingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 18 Dec 2020 12:07:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Notities.pdf",
+      "name": "Notities.pdf",
+      "is_dir": false,
+      "size_bytes": 56090230,
+      "last_modified": "Mon, 21 Dec 2020 13:42:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/3Fase oefeningen.pdf",
+      "name": "3Fase oefeningen.pdf",
+      "is_dir": false,
+      "size_bytes": 7546371,
+      "last_modified": "Tue, 02 Aug 2016 09:39:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/Oefenzittingen (Karlien).pdf",
+      "name": "Oefenzittingen (Karlien).pdf",
+      "is_dir": false,
+      "size_bytes": 52788020,
+      "last_modified": "Tue, 02 Aug 2016 09:38:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/oef10.68.pdf",
+      "name": "oef10.68.pdf",
+      "is_dir": false,
+      "size_bytes": 2663909,
+      "last_modified": "Tue, 02 Aug 2016 09:39:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/Elektro Magn Oefz Simon Devos.pdf",
+      "name": "Elektro Magn Oefz Simon Devos.pdf",
+      "is_dir": false,
+      "size_bytes": 8088665,
+      "last_modified": "Wed, 18 Dec 2019 10:36:40 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/Oefeningen 2020/",
+      "name": "Oefeningen 2020",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 02 Jan 2021 12:00:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/ElektromagnetismeHC2014-2015_EmmanuelleBally.pdf",
+      "name": "ElektromagnetismeHC2014-2015_EmmanuelleBally.pdf",
+      "is_dir": false,
+      "size_bytes": 33812215,
+      "last_modified": "Tue, 02 Aug 2016 09:39:17 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/Oude notities/",
+      "name": "Oude notities",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 23 Oct 2016 20:52:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/Elektro Magn HC Simon Devos.pdf",
+      "name": "Elektro Magn HC Simon Devos.pdf",
+      "is_dir": false,
+      "size_bytes": 2567822,
+      "last_modified": "Wed, 18 Dec 2019 10:37:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/Dikke HC notities 2018 Felix (gelijk99%OK).pdf",
+      "name": "Dikke HC notities 2018 Felix (gelijk99%OK).pdf",
+      "is_dir": false,
+      "size_bytes": 69389459,
+      "last_modified": "Sun, 04 Apr 2021 10:39:29 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Voorbeeld Examens/Examen Januari 2018.pdf",
+      "name": "Examen Januari 2018.pdf",
+      "is_dir": false,
+      "size_bytes": 404449,
+      "last_modified": "Wed, 17 Jan 2018 11:46:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Voorbeeld Examens/VoorbeeldExamen2016_Oplossing.pdf",
+      "name": "VoorbeeldExamen2016_Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 4430320,
+      "last_modified": "Mon, 14 Jan 2019 10:13:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Voorbeeld Examens/VoorbeeldExamen2016.pdf",
+      "name": "VoorbeeldExamen2016.pdf",
+      "is_dir": false,
+      "size_bytes": 297682,
+      "last_modified": "Sat, 18 Jan 2020 16:52:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Voorbeeld Examens/VoorbeeldExamen2020.pdf",
+      "name": "VoorbeeldExamen2020.pdf",
+      "is_dir": false,
+      "size_bytes": 603126,
+      "last_modified": "Sat, 18 Jan 2020 16:52:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/",
+      "name": "bundel_elentrik",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 23 Oct 2016 20:52:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 11.55.20.pdf",
+      "name": "Scan 2020-01-03 11.55.20.pdf",
+      "is_dir": false,
+      "size_bytes": 1201075,
+      "last_modified": "Fri, 03 Jan 2020 11:09:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 09.50.17.pdf",
+      "name": "Scan 2020-01-03 09.50.17.pdf",
+      "is_dir": false,
+      "size_bytes": 1211453,
+      "last_modified": "Fri, 03 Jan 2020 11:09:25 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 10.32.40.pdf",
+      "name": "Scan 2020-01-03 10.32.40.pdf",
+      "is_dir": false,
+      "size_bytes": 1206789,
+      "last_modified": "Fri, 03 Jan 2020 11:08:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 09.51.21.pdf",
+      "name": "Scan 2020-01-03 09.51.21.pdf",
+      "is_dir": false,
+      "size_bytes": 1210542,
+      "last_modified": "Fri, 03 Jan 2020 11:08:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 10.32.26.pdf",
+      "name": "Scan 2020-01-03 10.32.26.pdf",
+      "is_dir": false,
+      "size_bytes": 1257337,
+      "last_modified": "Fri, 03 Jan 2020 11:08:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 11.55.03.pdf",
+      "name": "Scan 2020-01-03 11.55.03.pdf",
+      "is_dir": false,
+      "size_bytes": 928930,
+      "last_modified": "Fri, 03 Jan 2020 11:09:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/samenvatting golven + notities/Scan 2020-01-03 10.53.22.pdf",
+      "name": "Scan 2020-01-03 10.53.22.pdf",
+      "is_dir": false,
+      "size_bytes": 1410014,
+      "last_modified": "Fri, 03 Jan 2020 11:09:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/Bewijzen Elektromagnetisme (Alles).pdf",
+      "name": "Bewijzen Elektromagnetisme (Alles).pdf",
+      "is_dir": false,
+      "size_bytes": 10062657,
+      "last_modified": "Tue, 02 Aug 2016 09:07:19 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/Bewijzen elektromagnetisme 2014-2015(Emmanuelle Bally).pdf",
+      "name": "Bewijzen elektromagnetisme 2014-2015(Emmanuelle Bally).pdf",
+      "is_dir": false,
+      "size_bytes": 4927063,
+      "last_modified": "Tue, 02 Aug 2016 09:39:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/Bewijzen golven 2014-2015(Emmanuelle Bally).pdf",
+      "name": "Bewijzen golven 2014-2015(Emmanuelle Bally).pdf",
+      "is_dir": false,
+      "size_bytes": 5653921,
+      "last_modified": "Tue, 02 Aug 2016 09:39:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/samenvatting hoofdstukken elektriciteit 2014-2015 (Emmanuelle Bally).pdf",
+      "name": "samenvatting hoofdstukken elektriciteit 2014-2015 (Emmanuelle Bally).pdf",
+      "is_dir": false,
+      "size_bytes": 9280782,
+      "last_modified": "Tue, 02 Aug 2016 09:39:12 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/Bewijzen Elektromagetisme en Golven - Romain De Smedt.pdf",
+      "name": "Bewijzen Elektromagetisme en Golven - Romain De Smedt.pdf",
+      "is_dir": false,
+      "size_bytes": 2446744,
+      "last_modified": "Wed, 23 Jan 2019 17:29:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/Electromagnetism Proofs 2019-2020 English.pdf",
+      "name": "Electromagnetism Proofs 2019-2020 English.pdf",
+      "is_dir": false,
+      "size_bytes": 1632238,
+      "last_modified": "Mon, 20 Jan 2020 10:19:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Beste samenvattingen/elektromagnetisme samenvatting golven.pdf",
+      "name": "elektromagnetisme samenvatting golven.pdf",
+      "is_dir": false,
+      "size_bytes": 2313122,
+      "last_modified": "Fri, 24 Jan 2020 18:00:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Matige samenvattingen/Bewijzen en Applications Elektromagnetisme.pdf",
+      "name": "Bewijzen en Applications Elektromagnetisme.pdf",
+      "is_dir": false,
+      "size_bytes": 4307671,
+      "last_modified": "Tue, 02 Aug 2016 09:39:29 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Matige samenvattingen/Afleidingen _ Bewijzen.pdf",
+      "name": "Afleidingen _ Bewijzen.pdf",
+      "is_dir": false,
+      "size_bytes": 7815339,
+      "last_modified": "Tue, 02 Aug 2016 09:39:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Samenvattingen/Matige samenvattingen/Elektromagnetisme samenvatting AC elektrische netwerken.pdf",
+      "name": "Elektromagnetisme samenvatting AC elektrische netwerken.pdf",
+      "is_dir": false,
+      "size_bytes": 5976870,
+      "last_modified": "Fri, 24 Jan 2020 18:00:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/Oefeningen 2020/Oefeningen 2020.pdf",
+      "name": "Oefeningen 2020.pdf",
+      "is_dir": false,
+      "size_bytes": 32903337,
+      "last_modified": "Fri, 18 Dec 2020 13:57:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Oefenzittingen/Oefeningen 2020/Topic 7.pdf",
+      "name": "Topic 7.pdf",
+      "is_dir": false,
+      "size_bytes": 2390452,
+      "last_modified": "Sat, 02 Jan 2021 11:58:46 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Hoorcolleges/Oude notities/Notities hoorcollege.pdf",
+      "name": "Notities hoorcollege.pdf",
+      "is_dir": false,
+      "size_bytes": 11126455,
+      "last_modified": "Tue, 02 Aug 2016 10:26:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/13-13b.jpg",
+      "name": "13-13b.jpg",
+      "is_dir": false,
+      "size_bytes": 239330,
+      "last_modified": "Tue, 02 Aug 2016 09:39:52 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/13-3b.jpg",
+      "name": "13-3b.jpg",
+      "is_dir": false,
+      "size_bytes": 363392,
+      "last_modified": "Tue, 02 Aug 2016 09:39:51 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/13-13a.jpg",
+      "name": "13-13a.jpg",
+      "is_dir": false,
+      "size_bytes": 251377,
+      "last_modified": "Tue, 02 Aug 2016 09:39:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/13-3a.jpg",
+      "name": "13-3a.jpg",
+      "is_dir": false,
+      "size_bytes": 371264,
+      "last_modified": "Tue, 02 Aug 2016 09:39:50 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/13-5.jpg",
+      "name": "13-5.jpg",
+      "is_dir": false,
+      "size_bytes": 398219,
+      "last_modified": "Tue, 02 Aug 2016 09:39:49 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses Before 2021/Elektromagnetisme/Overig/bundel_elentrik/13-2.jpg",
+      "name": "13-2.jpg",
+      "is_dir": false,
+      "size_bytes": 392715,
+      "last_modified": "Tue, 02 Aug 2016 09:39:52 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Alle oplossingen van HF9-12.txt",
+      "name": "Alle oplossingen van HF9-12.txt",
+      "is_dir": false,
+      "size_bytes": 652,
+      "last_modified": "Mon, 05 Jan 2026 14:25:38 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Chapter12.pdf",
+      "name": "Chapter12.pdf",
+      "is_dir": false,
+      "size_bytes": 915539,
+      "last_modified": "Wed, 19 Jan 2022 14:47:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Overzicht Formules Wisselstroomnetten.pdf",
+      "name": "Overzicht Formules Wisselstroomnetten.pdf",
+      "is_dir": false,
+      "size_bytes": 243105,
+      "last_modified": "Fri, 21 Jan 2022 12:48:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Alle oplossingen van HF9-12 (5).txt",
+      "name": "Alle oplossingen van HF9-12 (5).txt",
+      "is_dir": false,
+      "size_bytes": 860,
+      "last_modified": "Fri, 18 Dec 2026 17:15:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/chapter-9-alexanders-fundamentals-of-electric-circuits-ch9-solution.pdf",
+      "name": "chapter-9-alexanders-fundamentals-of-electric-circuits-ch9-solution.pdf",
+      "is_dir": false,
+      "size_bytes": 716412,
+      "last_modified": "Mon, 17 Oct 2022 13:51:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/chapter-11-alexanders-fundamentals-of-electric-circuits-ch11-solution.pdf",
+      "name": "chapter-11-alexanders-fundamentals-of-electric-circuits-ch11-solution.pdf",
+      "is_dir": false,
+      "size_bytes": 746251,
+      "last_modified": "Mon, 17 Oct 2022 13:52:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/chapter-12-alexanders-fundamentals-of-electric-circuits-ch12-solution.pdf",
+      "name": "chapter-12-alexanders-fundamentals-of-electric-circuits-ch12-solution.pdf",
+      "is_dir": false,
+      "size_bytes": 873612,
+      "last_modified": "Mon, 17 Oct 2022 13:52:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/fundamentals-of-electric-circuits-alexander-5e-solution-chapter-10.pdf",
+      "name": "fundamentals-of-electric-circuits-alexander-5e-solution-chapter-10.pdf",
+      "is_dir": false,
+      "size_bytes": 1030648,
+      "last_modified": "Mon, 17 Oct 2022 13:51:43 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Samenvatting wisselstroomnetten.pdf",
+      "name": "Samenvatting wisselstroomnetten.pdf",
+      "is_dir": false,
+      "size_bytes": 2000820,
+      "last_modified": "Sun, 15 Jan 2023 19:38:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/dokumen.tips_solution-manual-of-fundamental-of-electric-circuits-2nd-ed-by-alexander-sadiku.pdf",
+      "name": "dokumen.tips_solution-manual-of-fundamental-of-electric-circuits-2nd-ed-by-alexander-sadiku.pdf",
+      "is_dir": false,
+      "size_bytes": 26721237,
+      "last_modified": "Sun, 15 Jan 2023 17:36:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/AC solutions.pdf",
+      "name": "AC solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 16303611,
+      "last_modified": "Sun, 29 Jan 2023 10:28:21 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Elektrische veiligheid.docx",
+      "name": "Elektrische veiligheid.docx",
+      "is_dir": false,
+      "size_bytes": 250436,
+      "last_modified": "Mon, 30 Jan 2023 16:51:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Examen-Wisselstroomnetten-Jan-18 Campus De Nayer (ook van Joris).pdf",
+      "name": "Examen-Wisselstroomnetten-Jan-18 Campus De Nayer (ook van Joris).pdf",
+      "is_dir": false,
+      "size_bytes": 1188943,
+      "last_modified": "Mon, 30 Jan 2023 20:20:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Oefenzittingen 2023.pdf",
+      "name": "Oefenzittingen 2023.pdf",
+      "is_dir": false,
+      "size_bytes": 5287748,
+      "last_modified": "Thu, 28 Dec 2023 22:22:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/WN Samenvatting + Examenoplossingen Stan Coene.pdf",
+      "name": "WN Samenvatting + Examenoplossingen Stan Coene.pdf",
+      "is_dir": false,
+      "size_bytes": 3694855,
+      "last_modified": "Fri, 19 Jan 2024 16:14:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Examenvraag 1 20_01_2024.pdf",
+      "name": "Examenvraag 1 20_01_2024.pdf",
+      "is_dir": false,
+      "size_bytes": 2235823,
+      "last_modified": "Mon, 26 Aug 2024 13:56:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/HandboekOplossingen/",
+      "name": "HandboekOplossingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 30 Jan 2025 07:32:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Solutions to Exam questions AC Grids_.pdf",
+      "name": "Solutions to Exam questions AC Grids_.pdf",
+      "is_dir": false,
+      "size_bytes": 14741617,
+      "last_modified": "Tue, 10 Jun 2025 15:06:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Samenvatting + examenvragen 2024-2025 Wisselstroomnetten.docx",
+      "name": "Samenvatting + examenvragen 2024-2025 Wisselstroomnetten.docx",
+      "is_dir": false,
+      "size_bytes": 2323508,
+      "last_modified": "Wed, 24 Sep 2025 15:13:18 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Stan's mappie/",
+      "name": "Stan's mappie",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 17 Jan 2026 16:40:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/Nederlandse Groep/Wisselstroomnetten/Samenvatting + examenvragen 2024-2025 Wisselstroomnetten (1).docx",
+      "name": "Samenvatting + examenvragen 2024-2025 Wisselstroomnetten (1).docx",
+      "is_dir": false,
+      "size_bytes": 2323508,
+      "last_modified": "Mon, 19 Jan 2026 12:26:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Electromagnetism/Electromagnetism Proofs 2019-2020 English.pdf",
+      "name": "Electromagnetism Proofs 2019-2020 English.pdf",
+      "is_dir": false,
+      "size_bytes": 1632238,
+      "last_modified": "Mon, 20 Jan 2020 10:19:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/AC solutions.pdf",
+      "name": "AC solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 16303611,
+      "last_modified": "Mon, 21 Nov 2022 13:44:21 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Exam 18:01.pdf",
+      "name": "Exam 18:01.pdf",
+      "is_dir": false,
+      "size_bytes": 990184,
+      "last_modified": "Wed, 18 Jan 2023 16:18:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/move to lab3",
+      "name": "move to lab3",
+      "is_dir": false,
+      "size_bytes": 2793083,
+      "last_modified": "Wed, 04 Dec 2024 15:38:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/move to lab3 pls",
+      "name": "move to lab3 pls",
+      "is_dir": false,
+      "size_bytes": 3095838,
+      "last_modified": "Wed, 04 Dec 2024 15:37:59 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/LAB3/",
+      "name": "LAB3",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 04 Dec 2024 15:41:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Solutions to Exam questions AC Grids.pdf",
+      "name": "Solutions to Exam questions AC Grids.pdf",
+      "is_dir": false,
+      "size_bytes": 111007664,
+      "last_modified": "Tue, 11 Feb 2025 23:08:06 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Solutions to Exam questions AC Grids (copy).pdf",
+      "name": "Solutions to Exam questions AC Grids (copy).pdf",
+      "is_dir": false,
+      "size_bytes": 111007664,
+      "last_modified": "Wed, 27 Aug 2025 19:09:11 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/",
+      "name": "Summary of AC Grids Chapters (Diego Cassin) 2025",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 07 Jan 2026 23:19:32 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/AC Exam 15 Jan 2025.pdf",
+      "name": "AC Exam 15 Jan 2025.pdf",
+      "is_dir": false,
+      "size_bytes": 318581,
+      "last_modified": "Thu, 15 Jan 2026 13:27:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Sergio Franco - Design With Operational Amplifiers And Analog Integrated Circuits 4th edition.pdf",
+      "name": "Sergio Franco - Design With Operational Amplifiers And Analog Integrated Circuits 4th edition.pdf",
+      "is_dir": false,
+      "size_bytes": 5063009,
+      "last_modified": "Mon, 19 Jun 2023 14:55:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Analog exam.pdf",
+      "name": "Analog exam.pdf",
+      "is_dir": false,
+      "size_bytes": 2365159,
+      "last_modified": "Tue, 20 Jun 2023 10:12:25 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/FlashCardsACP.docx",
+      "name": "FlashCardsACP.docx",
+      "is_dir": false,
+      "size_bytes": 9034578,
+      "last_modified": "Mon, 23 Sep 2024 09:09:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/ALL SLides analog.pdf",
+      "name": "ALL SLides analog.pdf",
+      "is_dir": false,
+      "size_bytes": 20841926,
+      "last_modified": "Sun, 22 Jun 2025 13:10:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/19_06_exam_AC_for_Signal_Processing.pdf",
+      "name": "19_06_exam_AC_for_Signal_Processing.pdf",
+      "is_dir": false,
+      "size_bytes": 174378,
+      "last_modified": "Fri, 19 Jun 2026 08:22:19 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/All_Circuits_Reference.html",
+      "name": "All_Circuits_Reference.html",
+      "is_dir": false,
+      "size_bytes": 11765807,
+      "last_modified": "Wed, 17 Jun 2026 15:28:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Summaries/",
+      "name": "Summaries",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 05 Jul 2026 12:11:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/AC exam 17-08-26.pdf",
+      "name": "AC exam 17-08-26.pdf",
+      "is_dir": false,
+      "size_bytes": 257122,
+      "last_modified": "Mon, 17 Aug 2026 09:49:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Textbook 2025/",
+      "name": "Textbook 2025",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 25 Sep 2026 12:42:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/",
+      "name": "Oplossingen Oefeningen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 06 Jun 2024 10:53:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/LijstAfleidingen (1) (1).docx",
+      "name": "LijstAfleidingen (1) (1).docx",
+      "is_dir": false,
+      "size_bytes": 15247,
+      "last_modified": "Wed, 05 May 2021 10:14:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Afleidingen T&G 20-21 (2).pdf",
+      "name": "Afleidingen T&G 20-21 (2).pdf",
+      "is_dir": false,
+      "size_bytes": 13968924,
+      "last_modified": "Tue, 08 Jun 2021 11:11:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Trillingen_en_Golven_Lijst_Afleidingen_Jelle_Smolders.pdf",
+      "name": "Trillingen_en_Golven_Lijst_Afleidingen_Jelle_Smolders.pdf",
+      "is_dir": false,
+      "size_bytes": 784086,
+      "last_modified": "Wed, 16 Jun 2021 21:20:41 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/veelgestelde theorievragen(zonder opl) t&g.pdf",
+      "name": "veelgestelde theorievragen(zonder opl) t&g.pdf",
+      "is_dir": false,
+      "size_bytes": 1004065,
+      "last_modified": "Sun, 22 Aug 2021 09:15:50 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/TRILLINGEN_GOLVEN_NOTITIES.pdf",
+      "name": "TRILLINGEN_GOLVEN_NOTITIES.pdf",
+      "is_dir": false,
+      "size_bytes": 39332364,
+      "last_modified": "Thu, 10 Jun 2021 10:45:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/examen 18-06-2022 oefening.pdf",
+      "name": "examen 18-06-2022 oefening.pdf",
+      "is_dir": false,
+      "size_bytes": 288471,
+      "last_modified": "Sat, 18 Jun 2022 19:59:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Trillingen en golven Samenvatting.pdf",
+      "name": "Trillingen en golven Samenvatting.pdf",
+      "is_dir": false,
+      "size_bytes": 15997852,
+      "last_modified": "Sun, 28 Aug 2022 08:11:32 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Hoorcolleges T&G + Vaakst gevraagde afleidingen.pdf",
+      "name": "Hoorcolleges T&G + Vaakst gevraagde afleidingen.pdf",
+      "is_dir": false,
+      "size_bytes": 15285577,
+      "last_modified": "Sun, 09 Apr 2023 11:49:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/",
+      "name": "Oude examenvragen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 23 Aug 2026 17:33:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/",
+      "name": "!TenG_examens",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 07 Jun 2026 09:16:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Afleidingen Trillingen .pdf",
+      "name": "Afleidingen Trillingen .pdf",
+      "is_dir": false,
+      "size_bytes": 15388385,
+      "last_modified": "Sun, 02 Jun 2024 21:47:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Solutions Manual Giancoli Physics 4th Edition. Credit to Elena Herbold (Found on github).pdf",
+      "name": "Solutions Manual Giancoli Physics 4th Edition. Credit to Elena Herbold (Found on github).pdf",
+      "is_dir": false,
+      "size_bytes": 21832061,
+      "last_modified": "Thu, 06 Jun 2024 10:21:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Afleidingen_TG_Decapmaker_2024.pdf",
+      "name": "Afleidingen_TG_Decapmaker_2024.pdf",
+      "is_dir": false,
+      "size_bytes": 1139310,
+      "last_modified": "Fri, 07 Jun 2024 08:01:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/",
+      "name": "Notities Les 2023-2024",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 14 Feb 2025 14:34:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Samenvattingen/",
+      "name": "Samenvattingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 11 Feb 2026 07:42:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Youtube-Course Vibration&Waves - Ibe Polspoel.pdf",
+      "name": "Youtube-Course Vibration&Waves - Ibe Polspoel.pdf",
+      "is_dir": false,
+      "size_bytes": 67275,
+      "last_modified": "Sun, 17 May 2026 12:42:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Afleidingen trillingen en golven.pdf",
+      "name": "Afleidingen trillingen en golven.pdf",
+      "is_dir": false,
+      "size_bytes": 6764139,
+      "last_modified": "Tue, 09 Jun 2026 15:21:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Afleidingen Trillingen & Golven - 2026 - Maryam Bhaibi.pdf",
+      "name": "Afleidingen Trillingen & Golven - 2026 - Maryam Bhaibi.pdf",
+      "is_dir": false,
+      "size_bytes": 100827470,
+      "last_modified": "Thu, 15 Oct 2026 15:43:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting Elektriciteit en magnetisme CJ.docx",
+      "name": "Samenvatting Elektriciteit en magnetisme CJ.docx",
+      "is_dir": false,
+      "size_bytes": 2098436,
+      "last_modified": "Sun, 20 Jun 2021 16:54:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Bewijzen Elektriciteit en magnetisme 2021 CJ.docx",
+      "name": "Bewijzen Elektriciteit en magnetisme 2021 CJ.docx",
+      "is_dir": false,
+      "size_bytes": 12670438,
+      "last_modified": "Sun, 20 Jun 2021 17:11:41 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Handig.docx",
+      "name": "Handig.docx",
+      "is_dir": false,
+      "size_bytes": 15573,
+      "last_modified": "Sun, 20 Jun 2021 18:09:34 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/vragen met oplossing.docx",
+      "name": "vragen met oplossing.docx",
+      "is_dir": false,
+      "size_bytes": 848136,
+      "last_modified": "Fri, 20 Aug 2021 14:20:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektriciteit korte samenvatting 2020-2021.pdf",
+      "name": "Elektriciteit korte samenvatting 2020-2021.pdf",
+      "is_dir": false,
+      "size_bytes": 83373962,
+      "last_modified": "Fri, 01 Oct 2021 08:20:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/poll vragen elektriciteit.pdf",
+      "name": "poll vragen elektriciteit.pdf",
+      "is_dir": false,
+      "size_bytes": 6110426,
+      "last_modified": "Sat, 21 May 2022 12:32:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/random formules.jpg",
+      "name": "random formules.jpg",
+      "is_dir": false,
+      "size_bytes": 890519,
+      "last_modified": "Tue, 07 Jun 2022 20:05:17 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/random fromules.jpg",
+      "name": "random fromules.jpg",
+      "is_dir": false,
+      "size_bytes": 799610,
+      "last_modified": "Tue, 07 Jun 2022 20:05:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/",
+      "name": "Elektrische netwerken",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 02 Jun 2025 13:00:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Exam Electricity 2021 - Copy.docx",
+      "name": "Exam Electricity 2021 - Copy.docx",
+      "is_dir": false,
+      "size_bytes": 90618,
+      "last_modified": "Fri, 24 Jun 2022 17:02:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting Elektriciteit + Examenoefeningen.pdf",
+      "name": "Samenvatting Elektriciteit + Examenoefeningen.pdf",
+      "is_dir": false,
+      "size_bytes": 12494607,
+      "last_modified": "Tue, 06 Sep 2022 12:16:41 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/samenvatting bewijzen_theorie_formules.pdf",
+      "name": "samenvatting bewijzen_theorie_formules.pdf",
+      "is_dir": false,
+      "size_bytes": 26305637,
+      "last_modified": "Tue, 13 Jun 2023 19:24:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Multiple choice electricity.docx",
+      "name": "Multiple choice electricity.docx",
+      "is_dir": false,
+      "size_bytes": 145156,
+      "last_modified": "Fri, 09 Jun 2023 09:11:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/exam 16-6-2023.pdf",
+      "name": "exam 16-6-2023.pdf",
+      "is_dir": false,
+      "size_bytes": 2902252,
+      "last_modified": "Wed, 16 Aug 2023 16:50:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/exam 26-6-2023.pdf",
+      "name": "exam 26-6-2023.pdf",
+      "is_dir": false,
+      "size_bytes": 3428017,
+      "last_modified": "Wed, 16 Aug 2023 16:50:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/",
+      "name": "!oude_examens_netwerkoefeningen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 12 Sep 2023 21:14:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Theorie Elektromagnetisme 2024.pdf",
+      "name": "Theorie Elektromagnetisme 2024.pdf",
+      "is_dir": false,
+      "size_bytes": 24686552,
+      "last_modified": "Wed, 15 May 2024 17:33:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Solutions Manual Giancoli Physics 4th Edition. Credit to Elena Herbold (Found on github).pdf",
+      "name": "Solutions Manual Giancoli Physics 4th Edition. Credit to Elena Herbold (Found on github).pdf",
+      "is_dir": false,
+      "size_bytes": 21832061,
+      "last_modified": "Thu, 06 Jun 2024 10:53:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefeningen examen 10:06:2024.pdf",
+      "name": "Oefeningen examen 10:06:2024.pdf",
+      "is_dir": false,
+      "size_bytes": 2201712,
+      "last_modified": "Tue, 11 Jun 2024 17:54:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/",
+      "name": "Slides Burgelijk 23-24",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 06 Mar 2025 15:52:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/vragen met oplossing (2).docx",
+      "name": "vragen met oplossing (2).docx",
+      "is_dir": false,
+      "size_bytes": 848136,
+      "last_modified": "Tue, 08 Apr 2025 08:58:06 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/.jpeg",
+      "name": ".jpeg",
+      "is_dir": false,
+      "size_bytes": 311615,
+      "last_modified": "Wed, 16 Oct 2024 21:35:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvattingen/",
+      "name": "Samenvattingen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 10 Feb 2026 10:00:21 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzitting/",
+      "name": "Oefenzitting",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 10 Feb 2026 10:01:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/",
+      "name": "Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 15 Sep 2026 17:33:06 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/",
+      "name": "Samenvatting +  Bewijzen (Error.exe)",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 15 Sep 2026 18:02:32 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Nieuw tekstbestand.md",
+      "name": "Nieuw tekstbestand.md",
+      "is_dir": false,
+      "size_bytes": 1408,
+      "last_modified": "Wed, 17 Jun 2026 15:28:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/2026 Examen elektriciteit.docx",
+      "name": "2026 Examen elektriciteit.docx",
+      "is_dir": false,
+      "size_bytes": 20967,
+      "last_modified": "Fri, 12 Jun 2026 15:12:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/ListDerivations solved.pdf",
+      "name": "ListDerivations solved.pdf",
+      "is_dir": false,
+      "size_bytes": 27992571,
+      "last_modified": "Mon, 13 Jun 2022 16:17:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Oplossingen boek, oscillaties tot geluid.pdf",
+      "name": "Oplossingen boek, oscillaties tot geluid.pdf",
+      "is_dir": false,
+      "size_bytes": 932529,
+      "last_modified": "Tue, 14 Jun 2022 19:22:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Oplossingen boek, maxwell tot polarisatie.pdf",
+      "name": "Oplossingen boek, maxwell tot polarisatie.pdf",
+      "is_dir": false,
+      "size_bytes": 1839299,
+      "last_modified": "Tue, 14 Jun 2022 19:22:12 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/2- Waves_220606_234807 (2).pdf",
+      "name": "2- Waves_220606_234807 (2).pdf",
+      "is_dir": false,
+      "size_bytes": 2070637,
+      "last_modified": "Tue, 14 Jun 2022 19:21:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/3 Sound_220608_124508 (2).pdf",
+      "name": "3 Sound_220608_124508 (2).pdf",
+      "is_dir": false,
+      "size_bytes": 2704432,
+      "last_modified": "Tue, 14 Jun 2022 19:22:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/4 EM Waves_220613_164415 (2).pdf",
+      "name": "4 EM Waves_220613_164415 (2).pdf",
+      "is_dir": false,
+      "size_bytes": 3313321,
+      "last_modified": "Tue, 14 Jun 2022 19:22:06 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/S1 oscillation _220526_211502 (2).pdf",
+      "name": "S1 oscillation _220526_211502 (2).pdf",
+      "is_dir": false,
+      "size_bytes": 4604825,
+      "last_modified": "Tue, 14 Jun 2022 19:21:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/summariesOfBook.pdf",
+      "name": "summariesOfBook.pdf",
+      "is_dir": false,
+      "size_bytes": 1236704,
+      "last_modified": "Fri, 17 Jun 2022 08:26:25 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Physics for Scientists and Engineers- 4th Edition.pdf",
+      "name": "Physics for Scientists and Engineers- 4th Edition.pdf",
+      "is_dir": false,
+      "size_bytes": 80167055,
+      "last_modified": "Tue, 24 May 2022 12:51:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/mobius exercises solved/",
+      "name": "mobius exercises solved",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 13 Dec 2023 21:21:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Derivations theory/",
+      "name": "Derivations theory",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 17 Jan 2023 00:28:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/",
+      "name": "Past exams",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 07 Jun 2025 04:23:17 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and waves summary.pdf",
+      "name": "Vibrations and waves summary.pdf",
+      "is_dir": false,
+      "size_bytes": 51422724,
+      "last_modified": "Sat, 17 Jun 2023 12:53:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/",
+      "name": "Book chapters",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 27 Apr 2025 20:01:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/",
+      "name": "Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 31 May 2025 02:44:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Youtube-Course Vibration&Waves - Ibe Polspoel.pdf",
+      "name": "Youtube-Course Vibration&Waves - Ibe Polspoel.pdf",
+      "is_dir": false,
+      "size_bytes": 67275,
+      "last_modified": "Sun, 17 May 2026 12:42:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Exam1.jfif",
+      "name": "Exam1.jfif",
+      "is_dir": false,
+      "size_bytes": 268100,
+      "last_modified": "Fri, 24 Jun 2022 19:25:32 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Exam2.jfif",
+      "name": "Exam2.jfif",
+      "is_dir": false,
+      "size_bytes": 238850,
+      "last_modified": "Fri, 24 Jun 2022 19:25:40 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Exam3.jfif",
+      "name": "Exam3.jfif",
+      "is_dir": false,
+      "size_bytes": 142269,
+      "last_modified": "Fri, 24 Jun 2022 19:26:29 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/chap 4a answers.pdf",
+      "name": "chap 4a answers.pdf",
+      "is_dir": false,
+      "size_bytes": 2956737,
+      "last_modified": "Tue, 28 Jun 2022 16:37:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/chap 3 answers.pdf",
+      "name": "chap 3 answers.pdf",
+      "is_dir": false,
+      "size_bytes": 3026221,
+      "last_modified": "Tue, 28 Jun 2022 16:37:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/chap 4b answers.pdf",
+      "name": "chap 4b answers.pdf",
+      "is_dir": false,
+      "size_bytes": 3503080,
+      "last_modified": "Tue, 28 Jun 2022 16:37:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/chap 7 answers.pdf",
+      "name": "chap 7 answers.pdf",
+      "is_dir": false,
+      "size_bytes": 4113907,
+      "last_modified": "Tue, 28 Jun 2022 16:37:40 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/chap 2 answers.pdf",
+      "name": "chap 2 answers.pdf",
+      "is_dir": false,
+      "size_bytes": 6399944,
+      "last_modified": "Tue, 28 Jun 2022 16:37:21 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/electrostatics notes.pdf",
+      "name": "electrostatics notes.pdf",
+      "is_dir": false,
+      "size_bytes": 12226768,
+      "last_modified": "Tue, 28 Jun 2022 16:35:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electromagnetism Exam Prep.pdf",
+      "name": "Electromagnetism Exam Prep.pdf",
+      "is_dir": false,
+      "size_bytes": 21720614,
+      "last_modified": "Wed, 06 Jul 2022 12:05:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electrostatics Exam Prep.pdf",
+      "name": "Electrostatics Exam Prep.pdf",
+      "is_dir": false,
+      "size_bytes": 27191862,
+      "last_modified": "Wed, 06 Jul 2022 12:08:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/extra_oefening_1.pdf",
+      "name": "extra_oefening_1.pdf",
+      "is_dir": false,
+      "size_bytes": 1178519,
+      "last_modified": "Sun, 28 May 2023 02:20:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/extra_oefening_2.pdf",
+      "name": "extra_oefening_2.pdf",
+      "is_dir": false,
+      "size_bytes": 961980,
+      "last_modified": "Sun, 28 May 2023 02:21:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Extra_oefening_3.pdf",
+      "name": "Extra_oefening_3.pdf",
+      "is_dir": false,
+      "size_bytes": 1241900,
+      "last_modified": "Sun, 28 May 2023 02:21:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/examen oef elektrische netwerken.pdf",
+      "name": "examen oef elektrische netwerken.pdf",
+      "is_dir": false,
+      "size_bytes": 16820673,
+      "last_modified": "Sun, 28 May 2023 02:20:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/",
+      "name": "exams",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 20 Jun 2024 17:58:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity summary.pdf",
+      "name": "Electricity summary.pdf",
+      "is_dir": false,
+      "size_bytes": 59767722,
+      "last_modified": "Sun, 14 Jan 2024 16:53:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/formula summarized.pdf",
+      "name": "formula summarized.pdf",
+      "is_dir": false,
+      "size_bytes": 8620993,
+      "last_modified": "Thu, 20 Jun 2024 20:34:38 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Exam1 (copy).jfif",
+      "name": "Exam1 (copy).jfif",
+      "is_dir": false,
+      "size_bytes": 268100,
+      "last_modified": "Sun, 06 Apr 2025 19:14:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/",
+      "name": "Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 01 Jun 2025 14:26:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Exam3 (copy).jfif",
+      "name": "Exam3 (copy).jfif",
+      "is_dir": false,
+      "size_bytes": 142269,
+      "last_modified": "Tue, 16 Jun 2026 11:19:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/1 General Concepts (Diego Cassin).pdf",
+      "name": "1 General Concepts (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 1865200,
+      "last_modified": "Wed, 05 Nov 2025 12:52:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/2.Alternating Current Circuits (Diego Cassin).pdf",
+      "name": "2.Alternating Current Circuits (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 43018233,
+      "last_modified": "Wed, 05 Nov 2025 12:57:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/3. Electric Grids (Diego Cassin).pdf",
+      "name": "3. Electric Grids (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 19789375,
+      "last_modified": "Wed, 05 Nov 2025 13:00:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/4. Three-Phase Systems And Rotating Current (Diego Cassin).pdf",
+      "name": "4. Three-Phase Systems And Rotating Current (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 17694311,
+      "last_modified": "Sun, 23 Nov 2025 18:51:29 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/5. Electrical Safety (Diego Cassin).pdf",
+      "name": "5. Electrical Safety (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 43725262,
+      "last_modified": "Sun, 23 Nov 2025 18:52:50 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Exercise Session 2: Impedances (Diego Cassin).pdf",
+      "name": "Exercise Session 2: Impedances (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 2927761,
+      "last_modified": "Wed, 07 Jan 2026 23:06:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Error",
+      "name": "Error",
+      "is_dir": false,
+      "size_bytes": 3763843,
+      "last_modified": "Wed, 07 Jan 2026 23:09:38 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Exercise Session 6: Three-phase power (Diego Cassin).pdf",
+      "name": "Exercise Session 6: Three-phase power (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 6184274,
+      "last_modified": "Wed, 07 Jan 2026 23:10:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Exercise Session 3: Combined circuits (Diego Cassin).pdf",
+      "name": "Exercise Session 3: Combined circuits (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 6507328,
+      "last_modified": "Wed, 07 Jan 2026 23:08:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Exercise Session 1: Phasors (Diego Cassin).pdf",
+      "name": "Exercise Session 1: Phasors (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 7092918,
+      "last_modified": "Wed, 07 Jan 2026 23:06:19 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Exercise Session 4: Single-phase power (Diego Cassin).pdf",
+      "name": "Exercise Session 4: Single-phase power (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 5468260,
+      "last_modified": "Wed, 07 Jan 2026 23:09:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 1/Courses After 2021/English Group/Alternating Current Grid/Summary of AC Grids Chapters (Diego Cassin) 2025/Exercise Session 5: Three-phase systems (Diego Cassin).pdf",
+      "name": "Exercise Session 5: Three-phase systems (Diego Cassin).pdf",
+      "is_dir": false,
+      "size_bytes": 3766951,
+      "last_modified": "Wed, 07 Jan 2026 23:18:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Summaries/Samenvatting Analoge 25'-26' - Brent Jeurissen.one",
+      "name": "Samenvatting Analoge 25'-26' - Brent Jeurissen.one",
+      "is_dir": false,
+      "size_bytes": 64129648,
+      "last_modified": "Sun, 05 Jul 2026 12:08:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Textbook 2025/Main.pdf",
+      "name": "Main.pdf",
+      "is_dir": false,
+      "size_bytes": 1022665,
+      "last_modified": "Mon, 14 Apr 2025 07:23:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase2/Semester 2/Courses After 2021/Afstudeerrichting Electronics/Analog Circuits for Signal Processing/Textbook 2025/README.md",
+      "name": "README.md",
+      "is_dir": false,
+      "size_bytes": 124,
+      "last_modified": "Fri, 25 Sep 2026 12:42:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Oplossingen boek, oscillaties tot geluid.pdf",
+      "name": "Oplossingen boek, oscillaties tot geluid.pdf",
+      "is_dir": false,
+      "size_bytes": 932529,
+      "last_modified": "Sun, 04 Apr 2021 14:04:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Trillingen en Golven - Mobius - Oscillations.pdf",
+      "name": "Trillingen en Golven - Mobius - Oscillations.pdf",
+      "is_dir": false,
+      "size_bytes": 2653568,
+      "last_modified": "Fri, 21 May 2021 08:22:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Trillingen en Golven - Mobius - Waves.pdf",
+      "name": "Trillingen en Golven - Mobius - Waves.pdf",
+      "is_dir": false,
+      "size_bytes": 2749899,
+      "last_modified": "Tue, 25 May 2021 14:20:34 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Trillingen en Golven - Mobius - Sound.pdf",
+      "name": "Trillingen en Golven - Mobius - Sound.pdf",
+      "is_dir": false,
+      "size_bytes": 2215749,
+      "last_modified": "Wed, 26 May 2021 08:25:59 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Oplossingen boek, maxwell tot polarisatie.pdf",
+      "name": "Oplossingen boek, maxwell tot polarisatie.pdf",
+      "is_dir": false,
+      "size_bytes": 1839299,
+      "last_modified": "Thu, 17 Jun 2021 12:28:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Solution Mobius - Reflection and Refraction.pdf",
+      "name": "Solution Mobius - Reflection and Refraction.pdf",
+      "is_dir": false,
+      "size_bytes": 431529,
+      "last_modified": "Mon, 16 May 2022 13:14:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Solution Mobius - Electromagnetic Waves.pdf",
+      "name": "Solution Mobius - Electromagnetic Waves.pdf",
+      "is_dir": false,
+      "size_bytes": 329978,
+      "last_modified": "Sat, 30 Jul 2022 08:49:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Solution Mobius - Oscillations - End Level - Problem 1.pdf",
+      "name": "Solution Mobius - Oscillations - End Level - Problem 1.pdf",
+      "is_dir": false,
+      "size_bytes": 98706,
+      "last_modified": "Fri, 06 Aug 2021 13:07:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Solution Mobius - Interference, Diffraction and Polarisation.pdf",
+      "name": "Solution Mobius - Interference, Diffraction and Polarisation.pdf",
+      "is_dir": false,
+      "size_bytes": 145288,
+      "last_modified": "Tue, 28 Jun 2022 14:43:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Solution Mobius - Sound - End Level - Problem 3.pdf",
+      "name": "Solution Mobius - Sound - End Level - Problem 3.pdf",
+      "is_dir": false,
+      "size_bytes": 90052,
+      "last_modified": "Wed, 29 Jun 2022 16:08:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Oplossingen boek, maxwell tot polarisatie (kopie).pdf",
+      "name": "Oplossingen boek, maxwell tot polarisatie (kopie).pdf",
+      "is_dir": false,
+      "size_bytes": 1839299,
+      "last_modified": "Sun, 07 May 2023 16:30:29 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oplossingen Oefeningen/Solutions Manual Giancoli Physics 4th Edition. Credit to Elena Herbold (Found on github).pdf",
+      "name": "Solutions Manual Giancoli Physics 4th Edition. Credit to Elena Herbold (Found on github).pdf",
+      "is_dir": false,
+      "size_bytes": 21832061,
+      "last_modified": "Thu, 06 Jun 2024 10:53:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Voorbeeldvragen(1).pdf",
+      "name": "Voorbeeldvragen(1).pdf",
+      "is_dir": false,
+      "size_bytes": 260357,
+      "last_modified": "Sun, 18 Jun 2023 08:14:34 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Oefening_18 juni_NED.pdf",
+      "name": "Oefening_18 juni_NED.pdf",
+      "is_dir": false,
+      "size_bytes": 428544,
+      "last_modified": "Sun, 18 Jun 2023 08:14:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Examen 19_08_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 19_08_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 251751,
+      "last_modified": "Fri, 16 Jun 2023 09:43:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Examen 23_08_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 23_08_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 354624,
+      "last_modified": "Fri, 16 Jun 2023 09:40:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Examen 18_06_2021 Opgave + Oplossingen.pdf",
+      "name": "Examen 18_06_2021 Opgave + Oplossingen.pdf",
+      "is_dir": false,
+      "size_bytes": 633990,
+      "last_modified": "Fri, 16 Jun 2023 09:48:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Voorbeel Vragen Opgave + Oplossingen.pdf",
+      "name": "Voorbeel Vragen Opgave + Oplossingen.pdf",
+      "is_dir": false,
+      "size_bytes": 668357,
+      "last_modified": "Fri, 16 Jun 2023 09:23:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Examen 10_06_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 10_06_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 1580626,
+      "last_modified": "Fri, 16 Jun 2023 09:52:08 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Examen 18_06_2022 Opgave + Oplossingen.pdf",
+      "name": "Examen 18_06_2022 Opgave + Oplossingen.pdf",
+      "is_dir": false,
+      "size_bytes": 2398621,
+      "last_modified": "Fri, 16 Jun 2023 09:20:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Opgave examen 25_08_2022",
+      "name": "Opgave examen 25_08_2022",
+      "is_dir": false,
+      "size_bytes": 301825,
+      "last_modified": "Sun, 18 Jun 2023 12:01:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Opgave examen 25_08_2022.png",
+      "name": "Opgave examen 25_08_2022.png",
+      "is_dir": false,
+      "size_bytes": 301825,
+      "last_modified": "Sun, 18 Jun 2023 12:02:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/16juni_eng_exercise.pdf",
+      "name": "16juni_eng_exercise.pdf",
+      "is_dir": false,
+      "size_bytes": 210232,
+      "last_modified": "Wed, 13 Aug 2025 07:21:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/7juni_eng_exercise.pdf",
+      "name": "7juni_eng_exercise.pdf",
+      "is_dir": false,
+      "size_bytes": 162062,
+      "last_modified": "Wed, 13 Aug 2025 07:21:52 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Solution26June2026 (1).pdf",
+      "name": "Solution26June2026 (1).pdf",
+      "is_dir": false,
+      "size_bytes": 126461,
+      "last_modified": "Sun, 23 Aug 2026 17:32:51 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Exam8June2026 (1).pdf",
+      "name": "Exam8June2026 (1).pdf",
+      "is_dir": false,
+      "size_bytes": 98617,
+      "last_modified": "Sun, 23 Aug 2026 17:32:41 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Solution8June2026 (1).pdf",
+      "name": "Solution8June2026 (1).pdf",
+      "is_dir": false,
+      "size_bytes": 141988,
+      "last_modified": "Sun, 23 Aug 2026 17:32:42 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Oude examenvragen/Exam26June2026 (1).pdf",
+      "name": "Exam26June2026 (1).pdf",
+      "is_dir": false,
+      "size_bytes": 221145,
+      "last_modified": "Sun, 23 Aug 2026 17:32:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_10/",
+      "name": "2021_6_10",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_18/",
+      "name": "2021_6_18",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:57:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_29/",
+      "name": "2021_8_29",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:32 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_18/",
+      "name": "2022_6_18",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:18 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_30/",
+      "name": "2022_6_30",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_8_25/",
+      "name": "2022_8_25",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_23/",
+      "name": "2023_6_23",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_19/",
+      "name": "2023_6_19",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/oefen_examen/",
+      "name": "oefen_examen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 11:58:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_19/",
+      "name": "2021_8_19",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:04:40 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_23/",
+      "name": "2021_8_23",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:05:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/",
+      "name": "2023_9_2",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 12 Sep 2023 20:52:52 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_6/",
+      "name": "2023_9_6",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 12 Sep 2023 20:52:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_06_17 opgave + opl.pdf",
+      "name": "2024_06_17 opgave + opl.pdf",
+      "is_dir": false,
+      "size_bytes": 975471,
+      "last_modified": "Thu, 15 Aug 2024 10:18:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_6_24/",
+      "name": "2024_6_24",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 04 Sep 2024 07:54:46 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_6_17/",
+      "name": "2024_6_17",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 07 Jun 2026 09:13:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_21/",
+      "name": "2024_8_21",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 07 Jun 2026 09:15:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_29/",
+      "name": "2024_8_29",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 07 Jun 2026 09:16:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk16.pdf",
+      "name": "Hoofdstuk16.pdf",
+      "is_dir": false,
+      "size_bytes": 491297,
+      "last_modified": "Thu, 23 May 2024 12:00:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk14(1).pdf",
+      "name": "Hoofdstuk14(1).pdf",
+      "is_dir": false,
+      "size_bytes": 796729,
+      "last_modified": "Thu, 23 May 2024 12:00:52 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk1(1).pdf",
+      "name": "Hoofdstuk1(1).pdf",
+      "is_dir": false,
+      "size_bytes": 1569137,
+      "last_modified": "Thu, 22 Feb 2024 09:21:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk2(1).pdf",
+      "name": "Hoofdstuk2(1).pdf",
+      "is_dir": false,
+      "size_bytes": 1294000,
+      "last_modified": "Tue, 12 Mar 2024 14:16:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk3(1).pdf",
+      "name": "Hoofdstuk3(1).pdf",
+      "is_dir": false,
+      "size_bytes": 1713251,
+      "last_modified": "Sun, 24 Mar 2024 13:47:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk15(1).pdf",
+      "name": "Hoofdstuk15(1).pdf",
+      "is_dir": false,
+      "size_bytes": 1340572,
+      "last_modified": "Thu, 23 May 2024 12:00:49 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Notities Les 2023-2024/Hoofdstuk13(1).pdf",
+      "name": "Hoofdstuk13(1).pdf",
+      "is_dir": false,
+      "size_bytes": 1586758,
+      "last_modified": "Wed, 24 Apr 2024 09:40:19 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Samenvattingen/Samenvatting + afleidingen 24'-25' - Brent Jeurissen.one",
+      "name": "Samenvatting + afleidingen 24'-25' - Brent Jeurissen.one",
+      "is_dir": false,
+      "size_bytes": 64099024,
+      "last_modified": "Tue, 10 Feb 2026 10:05:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/Samenvattingen/Samenvatting + afleidingen 24'-25' - Brent Jeurissen (kopie).one",
+      "name": "Samenvatting + afleidingen 24'-25' - Brent Jeurissen (kopie).one",
+      "is_dir": false,
+      "size_bytes": 64099024,
+      "last_modified": "Wed, 11 Feb 2026 07:42:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/extra_oefening_1.pdf",
+      "name": "extra_oefening_1.pdf",
+      "is_dir": false,
+      "size_bytes": 1178519,
+      "last_modified": "Tue, 21 Jun 2022 11:46:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/extra_oefening_2.pdf",
+      "name": "extra_oefening_2.pdf",
+      "is_dir": false,
+      "size_bytes": 961980,
+      "last_modified": "Tue, 21 Jun 2022 11:46:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Extra_oefening_3.pdf",
+      "name": "Extra_oefening_3.pdf",
+      "is_dir": false,
+      "size_bytes": 1241900,
+      "last_modified": "Tue, 21 Jun 2022 11:46:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/ELEKTRICITEIT-OEFENINGEN.pdf",
+      "name": "ELEKTRICITEIT-OEFENINGEN.pdf",
+      "is_dir": false,
+      "size_bytes": 7265603,
+      "last_modified": "Wed, 16 Mar 2022 19:39:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/",
+      "name": "Oplossingen 2022-2023",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 02 Jun 2025 13:00:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/examen oef elektrische netwerken.pdf",
+      "name": "examen oef elektrische netwerken.pdf",
+      "is_dir": false,
+      "size_bytes": 16820673,
+      "last_modified": "Sat, 27 May 2023 08:12:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/2022_9_2.pdf",
+      "name": "2022_9_2.pdf",
+      "is_dir": false,
+      "size_bytes": 1508682,
+      "last_modified": "Mon, 12 Sep 2022 15:16:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/2023_6_26.pdf",
+      "name": "2023_6_26.pdf",
+      "is_dir": false,
+      "size_bytes": 3428017,
+      "last_modified": "Tue, 04 Jul 2023 12:48:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/2022_8_27.pdf",
+      "name": "2022_8_27.pdf",
+      "is_dir": false,
+      "size_bytes": 2299323,
+      "last_modified": "Mon, 12 Sep 2022 15:16:14 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/2022_6_24.pdf",
+      "name": "2022_6_24.pdf",
+      "is_dir": false,
+      "size_bytes": 2656879,
+      "last_modified": "Tue, 05 Jul 2022 13:06:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/!oude_examens_netwerkoefeningen/2023_6_16.pdf",
+      "name": "2023_6_16.pdf",
+      "is_dir": false,
+      "size_bytes": 2902252,
+      "last_modified": "Tue, 04 Jul 2023 12:48:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H27-Magnetisme.pdf",
+      "name": "H27-Magnetisme.pdf",
+      "is_dir": false,
+      "size_bytes": 2223512,
+      "last_modified": "Mon, 03 Jun 2024 10:52:32 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H-25&H26-Elektrische stroom-weerstand-schakelingen.pdf",
+      "name": "H-25&H26-Elektrische stroom-weerstand-schakelingen.pdf",
+      "is_dir": false,
+      "size_bytes": 2613740,
+      "last_modified": "Mon, 27 May 2024 13:08:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H29&30-Inductie-Wet van Faraday.pdf",
+      "name": "H29&30-Inductie-Wet van Faraday.pdf",
+      "is_dir": false,
+      "size_bytes": 2722709,
+      "last_modified": "Mon, 03 Jun 2024 10:50:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H28-Bronnen Magnetisch Veld.pdf",
+      "name": "H28-Bronnen Magnetisch Veld.pdf",
+      "is_dir": false,
+      "size_bytes": 3299956,
+      "last_modified": "Mon, 03 Jun 2024 10:52:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H22-Wet van Gauss.pdf",
+      "name": "H22-Wet van Gauss.pdf",
+      "is_dir": false,
+      "size_bytes": 1284190,
+      "last_modified": "Mon, 27 May 2024 13:08:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H21-Elektrische Lading en Elektrische velden.pdf",
+      "name": "H21-Elektrische Lading en Elektrische velden.pdf",
+      "is_dir": false,
+      "size_bytes": 2305756,
+      "last_modified": "Mon, 27 May 2024 13:08:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H23-Elektrische Potentiaal.pdf",
+      "name": "H23-Elektrische Potentiaal.pdf",
+      "is_dir": false,
+      "size_bytes": 1637183,
+      "last_modified": "Mon, 27 May 2024 13:08:50 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Slides Burgelijk 23-24/H24-Condensatoren en Diëlektrica.pdf",
+      "name": "H24-Condensatoren en Diëlektrica.pdf",
+      "is_dir": false,
+      "size_bytes": 1795332,
+      "last_modified": "Mon, 27 May 2024 13:08:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvattingen/Samenvatting 24'-25' - Brent Jeurissen.one",
+      "name": "Samenvatting 24'-25' - Brent Jeurissen.one",
+      "is_dir": false,
+      "size_bytes": 44818600,
+      "last_modified": "Tue, 10 Feb 2026 10:00:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzitting/Oefenzitting 24'-25' - Brent Jeurissen.one",
+      "name": "Oefenzitting 24'-25' - Brent Jeurissen.one",
+      "is_dir": false,
+      "size_bytes": 30595160,
+      "last_modified": "Tue, 10 Feb 2026 10:01:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 2: Basisbegrippen en Basiswetten (deel 2).pdf",
+      "name": "Oefenzitting 2: Basisbegrippen en Basiswetten (deel 2).pdf",
+      "is_dir": false,
+      "size_bytes": 1026053,
+      "last_modified": "Wed, 11 Mar 2026 18:22:18 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 1: Basisbegrippen en Basiswetten (deel 1).pdf",
+      "name": "Oefenzitting 1: Basisbegrippen en Basiswetten (deel 1).pdf",
+      "is_dir": false,
+      "size_bytes": 1244100,
+      "last_modified": "Wed, 11 Mar 2026 18:21:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 3: Serie en Parallel I.pdf",
+      "name": "Oefenzitting 3: Serie en Parallel I.pdf",
+      "is_dir": false,
+      "size_bytes": 4166809,
+      "last_modified": "Wed, 11 Mar 2026 18:22:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 4: Serie en Parallel ll.pdf",
+      "name": "Oefenzitting 4: Serie en Parallel ll.pdf",
+      "is_dir": false,
+      "size_bytes": 2531508,
+      "last_modified": "Wed, 11 Mar 2026 18:22:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 5: Knooppuntanalyse Deel I.pdf",
+      "name": "Oefenzitting 5: Knooppuntanalyse Deel I.pdf",
+      "is_dir": false,
+      "size_bytes": 1676644,
+      "last_modified": "Wed, 11 Mar 2026 18:22:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 6: Knooppuntanalyse Deel ll.pdf",
+      "name": "Oefenzitting 6: Knooppuntanalyse Deel ll.pdf",
+      "is_dir": false,
+      "size_bytes": 2114126,
+      "last_modified": "Sun, 15 Mar 2026 19:43:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 7: Lineariteit, superpositie en brontransformatie.pdf",
+      "name": "Oefenzitting 7: Lineariteit, superpositie en brontransformatie.pdf",
+      "is_dir": false,
+      "size_bytes": 2715962,
+      "last_modified": "Tue, 28 Apr 2026 23:35:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 8: Thévenin en Norton I.pdf",
+      "name": "Oefenzitting 8: Thévenin en Norton I.pdf",
+      "is_dir": false,
+      "size_bytes": 2255286,
+      "last_modified": "Tue, 28 Apr 2026 23:35:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 9: Thévenin en Norton II.pdf",
+      "name": "Oefenzitting 9: Thévenin en Norton II.pdf",
+      "is_dir": false,
+      "size_bytes": 1708191,
+      "last_modified": "Fri, 29 May 2026 11:41:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 10: Capaciteit en Eerste Orde Netwerken.pdf",
+      "name": "Oefenzitting 10: Capaciteit en Eerste Orde Netwerken.pdf",
+      "is_dir": false,
+      "size_bytes": 3085157,
+      "last_modified": "Fri, 29 May 2026 11:41:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Oefenzittingen 2025-2026 + Examenoefeningen (Error.exe)/Oefenzitting 12: Examenoefeningen.pdf",
+      "name": "Oefenzitting 12: Examenoefeningen.pdf",
+      "is_dir": false,
+      "size_bytes": 9596168,
+      "last_modified": "Thu, 11 Jun 2026 12:44:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 1: Elektrisch Veld.pdf",
+      "name": "Les 1: Elektrisch Veld.pdf",
+      "is_dir": false,
+      "size_bytes": 6619092,
+      "last_modified": "Tue, 28 Apr 2026 23:14:07 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 2: Wet Van Gauss.pdf",
+      "name": "Les 2: Wet Van Gauss.pdf",
+      "is_dir": false,
+      "size_bytes": 3506352,
+      "last_modified": "Tue, 28 Apr 2026 23:14:43 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 3: Elektrisch Potentiaal.pdf",
+      "name": "Les 3: Elektrisch Potentiaal.pdf",
+      "is_dir": false,
+      "size_bytes": 6050527,
+      "last_modified": "Tue, 28 Apr 2026 23:15:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 4: Condensatoren.pdf",
+      "name": "Les 4: Condensatoren.pdf",
+      "is_dir": false,
+      "size_bytes": 9316674,
+      "last_modified": "Tue, 28 Apr 2026 23:15:34 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 5: Elektrische Stroom en Weerstand.pdf",
+      "name": "Les 5: Elektrische Stroom en Weerstand.pdf",
+      "is_dir": false,
+      "size_bytes": 1784979,
+      "last_modified": "Tue, 28 Apr 2026 23:15:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 6: Magnetisch Veld.pdf",
+      "name": "Les 6: Magnetisch Veld.pdf",
+      "is_dir": false,
+      "size_bytes": 4467101,
+      "last_modified": "Tue, 28 Apr 2026 23:16:06 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 7: Bronnen van Magnetisch Veld.pdf",
+      "name": "Les 7: Bronnen van Magnetisch Veld.pdf",
+      "is_dir": false,
+      "size_bytes": 8307723,
+      "last_modified": "Tue, 28 Apr 2026 23:16:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 8: Wet van Faraday-Lenz.pdf",
+      "name": "Les 8: Wet van Faraday-Lenz.pdf",
+      "is_dir": false,
+      "size_bytes": 11578424,
+      "last_modified": "Mon, 25 May 2026 12:24:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Les 9: Inductantie.pdf",
+      "name": "Les 9: Inductantie.pdf",
+      "is_dir": false,
+      "size_bytes": 6793744,
+      "last_modified": "Tue, 26 May 2026 20:20:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Samenvatting +  Bewijzen (Error.exe)/Bewijzen - Elektriciteit (Error.exe).pdf",
+      "name": "Bewijzen - Elektriciteit (Error.exe).pdf",
+      "is_dir": false,
+      "size_bytes": 21502943,
+      "last_modified": "Tue, 15 Sep 2026 17:59:41 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/mobius exercises solved/Interference, Diffraction and Polarisation.PDF",
+      "name": "Interference, Diffraction and Polarisation.PDF",
+      "is_dir": false,
+      "size_bytes": 7815421,
+      "last_modified": "Sat, 06 Aug 2022 16:29:07 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Derivations theory/Theory questions V&W.pdf",
+      "name": "Theory questions V&W.pdf",
+      "is_dir": false,
+      "size_bytes": 17675279,
+      "last_modified": "Tue, 17 Jan 2023 00:10:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/solution exam 19-8 (2).docx",
+      "name": "solution exam 19-8 (2).docx",
+      "is_dir": false,
+      "size_bytes": 17374,
+      "last_modified": "Wed, 24 May 2023 11:08:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/solution exam 23-8 (3).docx",
+      "name": "solution exam 23-8 (3).docx",
+      "is_dir": false,
+      "size_bytes": 57652,
+      "last_modified": "Wed, 24 May 2023 11:08:17 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/Exam Exercise 8-19 (2).docx",
+      "name": "Exam Exercise 8-19 (2).docx",
+      "is_dir": false,
+      "size_bytes": 127771,
+      "last_modified": "Wed, 24 May 2023 11:08:40 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/Exam Exercise 8-23 (2).docx",
+      "name": "Exam Exercise 8-23 (2).docx",
+      "is_dir": false,
+      "size_bytes": 443342,
+      "last_modified": "Wed, 24 May 2023 11:08:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/waves possible questions(1)[1].docx",
+      "name": "waves possible questions(1)[1].docx",
+      "is_dir": false,
+      "size_bytes": 14662,
+      "last_modified": "Tue, 30 May 2023 21:52:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/Exam-vibr-waves-2021.docx",
+      "name": "Exam-vibr-waves-2021.docx",
+      "is_dir": false,
+      "size_bytes": 126276,
+      "last_modified": "Fri, 24 Feb 2023 15:38:38 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/ExampleExam.pdf",
+      "name": "ExampleExam.pdf",
+      "is_dir": false,
+      "size_bytes": 257654,
+      "last_modified": "Fri, 24 Feb 2023 15:38:50 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/SolutionStrategy.pdf",
+      "name": "SolutionStrategy.pdf",
+      "is_dir": false,
+      "size_bytes": 405363,
+      "last_modified": "Fri, 24 Feb 2023 15:38:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/",
+      "name": "TenG_examens",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:08:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/solution exam 23-8 (3) (1).docx",
+      "name": "solution exam 23-8 (3) (1).docx",
+      "is_dir": false,
+      "size_bytes": 57652,
+      "last_modified": "Sat, 07 Jun 2025 04:23:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/1. Oscillations.pdf",
+      "name": "1. Oscillations.pdf",
+      "is_dir": false,
+      "size_bytes": 1740950,
+      "last_modified": "Sun, 27 Apr 2025 19:37:51 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/1. Oscillations PROBLEM SOLUTIONS.pdf",
+      "name": "1. Oscillations PROBLEM SOLUTIONS.pdf",
+      "is_dir": false,
+      "size_bytes": 514029,
+      "last_modified": "Sun, 27 Apr 2025 19:39:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/2. Wave Motion.pdf",
+      "name": "2. Wave Motion.pdf",
+      "is_dir": false,
+      "size_bytes": 1954288,
+      "last_modified": "Sun, 27 Apr 2025 19:43:08 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/2. Wave Motion PROBLEM SOLUTIONS.pdf",
+      "name": "2. Wave Motion PROBLEM SOLUTIONS.pdf",
+      "is_dir": false,
+      "size_bytes": 495232,
+      "last_modified": "Sun, 27 Apr 2025 19:44:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/3. Sound PROBLEM SOLUTIONS.pdf",
+      "name": "3. Sound PROBLEM SOLUTIONS.pdf",
+      "is_dir": false,
+      "size_bytes": 409982,
+      "last_modified": "Sun, 27 Apr 2025 19:45:59 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/3. Sound.pdf",
+      "name": "3. Sound.pdf",
+      "is_dir": false,
+      "size_bytes": 2229656,
+      "last_modified": "Sun, 27 Apr 2025 19:47:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/4. EM Waves PROBLEM SOLUTIONS.pdf",
+      "name": "4. EM Waves PROBLEM SOLUTIONS.pdf",
+      "is_dir": false,
+      "size_bytes": 323612,
+      "last_modified": "Sun, 27 Apr 2025 19:53:58 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/4. EM Waves.pdf",
+      "name": "4. EM Waves.pdf",
+      "is_dir": false,
+      "size_bytes": 1650825,
+      "last_modified": "Sun, 27 Apr 2025 19:52:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/5. Reflection and Refraction.pdf",
+      "name": "5. Reflection and Refraction.pdf",
+      "is_dir": false,
+      "size_bytes": 2201070,
+      "last_modified": "Sun, 27 Apr 2025 19:55:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/5. Reflection and Refraction PROBLEM SOLUTIONS.pdf",
+      "name": "5. Reflection and Refraction PROBLEM SOLUTIONS.pdf",
+      "is_dir": false,
+      "size_bytes": 906469,
+      "last_modified": "Sun, 27 Apr 2025 19:56:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/6. Interference, Diffraction and Polarisation PROBLEM SOLUTIONS.pdf",
+      "name": "6. Interference, Diffraction and Polarisation PROBLEM SOLUTIONS.pdf",
+      "is_dir": false,
+      "size_bytes": 1037082,
+      "last_modified": "Sun, 27 Apr 2025 20:01:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Book chapters/6. Interference, Diffraction and Polarisation.pdf",
+      "name": "6. Interference, Diffraction and Polarisation.pdf",
+      "is_dir": false,
+      "size_bytes": 3482498,
+      "last_modified": "Sun, 27 Apr 2025 20:00:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/",
+      "name": "Chapter 1 Oscilations",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 28 May 2025 00:29:28 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/",
+      "name": "Chapter 2 Waves",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 12:33:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/",
+      "name": "Chapter 3 Sound",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 13:34:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/",
+      "name": "Chapter 4 EM Waves",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 31 May 2025 02:44:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/",
+      "name": "Chapter 5 Reflection + Refraction",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 06:58:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/",
+      "name": "Chapter 6 Interference, Diffraction and Polarization",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 30 May 2025 08:54:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/extra_oefening_1.pdf",
+      "name": "extra_oefening_1.pdf",
+      "is_dir": false,
+      "size_bytes": 1178519,
+      "last_modified": "Sun, 28 May 2023 02:20:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/extra_oefening_2.pdf",
+      "name": "extra_oefening_2.pdf",
+      "is_dir": false,
+      "size_bytes": 961980,
+      "last_modified": "Sun, 28 May 2023 02:21:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/Extra_oefening_3.pdf",
+      "name": "Extra_oefening_3.pdf",
+      "is_dir": false,
+      "size_bytes": 1241900,
+      "last_modified": "Sun, 28 May 2023 02:21:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/Exam Electricity 2021 - Copy.docx",
+      "name": "Exam Electricity 2021 - Copy.docx",
+      "is_dir": false,
+      "size_bytes": 90618,
+      "last_modified": "Sun, 28 May 2023 02:21:34 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/exams/Exam Electricity 2021 - solved.pdf",
+      "name": "Exam Electricity 2021 - solved.pdf",
+      "is_dir": false,
+      "size_bytes": 1892326,
+      "last_modified": "Thu, 20 Jun 2024 17:56:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/",
+      "name": "OLA1: Electrical Circuits",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 31 May 2025 21:10:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/",
+      "name": "OLA 2: Electrostatics + Magnetism",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 01 Jun 2025 14:26:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_10/verbetersleutel vraag 2 10-6 .docx",
+      "name": "verbetersleutel vraag 2 10-6 .docx",
+      "is_dir": false,
+      "size_bytes": 15832,
+      "last_modified": "Wed, 01 Jun 2022 20:10:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_10/10_06_2021_opgave.pdf",
+      "name": "10_06_2021_opgave.pdf",
+      "is_dir": false,
+      "size_bytes": 537781,
+      "last_modified": "Wed, 01 Jun 2022 20:10:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_10/10_06_2021_oplossing.pdf",
+      "name": "10_06_2021_oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 1155860,
+      "last_modified": "Wed, 01 Jun 2022 20:10:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_18/18_06_2021_oplossing.docx",
+      "name": "18_06_2021_oplossing.docx",
+      "is_dir": false,
+      "size_bytes": 84659,
+      "last_modified": "Wed, 01 Jun 2022 20:10:25 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_6_18/18_06_2021_opgave.pdf",
+      "name": "18_06_2021_opgave.pdf",
+      "is_dir": false,
+      "size_bytes": 537781,
+      "last_modified": "Wed, 01 Jun 2022 20:10:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_29/29_08_2021_opgave+oplossing.pdf",
+      "name": "29_08_2021_opgave+oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 2239110,
+      "last_modified": "Wed, 14 Sep 2022 15:24:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_18/Exercise_June 18_ENG.pdf",
+      "name": "Exercise_June 18_ENG.pdf",
+      "is_dir": false,
+      "size_bytes": 430960,
+      "last_modified": "Thu, 01 Jun 2023 16:11:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_18/Oefening_18 juni_NED.pdf",
+      "name": "Oefening_18 juni_NED.pdf",
+      "is_dir": false,
+      "size_bytes": 428544,
+      "last_modified": "Thu, 01 Jun 2023 16:11:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_18/Solution exercise 18-6.pdf",
+      "name": "Solution exercise 18-6.pdf",
+      "is_dir": false,
+      "size_bytes": 1955986,
+      "last_modified": "Thu, 01 Jun 2023 16:11:28 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_6_30/30_06_2022_opgave+oplossing.pdf",
+      "name": "30_06_2022_opgave+oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 5063551,
+      "last_modified": "Thu, 01 Jun 2023 16:11:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2022_8_25/25_08_2022_opgave+oplossing.pdf",
+      "name": "25_08_2022_opgave+oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 2570126,
+      "last_modified": "Wed, 14 Sep 2022 15:24:07 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_23/23june_exercise_engels.pdf",
+      "name": "23june_exercise_engels.pdf",
+      "is_dir": false,
+      "size_bytes": 120054,
+      "last_modified": "Wed, 05 Jul 2023 10:56:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_23/Solution 23.06.2023.pdf",
+      "name": "Solution 23.06.2023.pdf",
+      "is_dir": false,
+      "size_bytes": 1369351,
+      "last_modified": "Wed, 05 Jul 2023 10:56:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_19/19june_exercise_engels.pdf",
+      "name": "19june_exercise_engels.pdf",
+      "is_dir": false,
+      "size_bytes": 151869,
+      "last_modified": "Wed, 05 Jul 2023 10:55:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_6_19/Solution 19.06.2023.pdf",
+      "name": "Solution 19.06.2023.pdf",
+      "is_dir": false,
+      "size_bytes": 1795664,
+      "last_modified": "Wed, 05 Jul 2023 10:56:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/oefen_examen/Voorbeeldvragen(1).pdf",
+      "name": "Voorbeeldvragen(1).pdf",
+      "is_dir": false,
+      "size_bytes": 260357,
+      "last_modified": "Fri, 09 Jun 2023 22:33:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/oefen_examen/SolutionStrategy(1).pdf",
+      "name": "SolutionStrategy(1).pdf",
+      "is_dir": false,
+      "size_bytes": 405363,
+      "last_modified": "Fri, 09 Jun 2023 22:34:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_19/Examen 19_08_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 19_08_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 251751,
+      "last_modified": "Sun, 03 Sep 2023 12:02:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2021_8_23/Examen 23_08_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 23_08_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 354624,
+      "last_modified": "Sun, 03 Sep 2023 12:03:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/Nederlands_oefening2sept.pdf",
+      "name": "Nederlands_oefening2sept.pdf",
+      "is_dir": false,
+      "size_bytes": 106054,
+      "last_modified": "Tue, 12 Sep 2023 20:30:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/Engels_exercise2sept.pdf",
+      "name": "Engels_exercise2sept.pdf",
+      "is_dir": false,
+      "size_bytes": 106801,
+      "last_modified": "Tue, 12 Sep 2023 20:31:17 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/20230912_083255.jpg",
+      "name": "20230912_083255.jpg",
+      "is_dir": false,
+      "size_bytes": 3940853,
+      "last_modified": "Mon, 11 Sep 2023 23:30:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/20230912_083243.jpg",
+      "name": "20230912_083243.jpg",
+      "is_dir": false,
+      "size_bytes": 4026959,
+      "last_modified": "Mon, 11 Sep 2023 23:30:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_2/20230912_083306.jpg",
+      "name": "20230912_083306.jpg",
+      "is_dir": false,
+      "size_bytes": 4009967,
+      "last_modified": "Mon, 11 Sep 2023 23:30:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_6/Engels_exercise6sept.pdf",
+      "name": "Engels_exercise6sept.pdf",
+      "is_dir": false,
+      "size_bytes": 144557,
+      "last_modified": "Tue, 12 Sep 2023 20:31:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_6/Nederlands_oefening6sept.pdf",
+      "name": "Nederlands_oefening6sept.pdf",
+      "is_dir": false,
+      "size_bytes": 142394,
+      "last_modified": "Tue, 12 Sep 2023 20:31:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2023_9_6/solution6sept.pdf",
+      "name": "solution6sept.pdf",
+      "is_dir": false,
+      "size_bytes": 595259,
+      "last_modified": "Tue, 12 Sep 2023 20:31:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_6_24/2024_6_24 opgave + opl.pdf",
+      "name": "2024_6_24 opgave + opl.pdf",
+      "is_dir": false,
+      "size_bytes": 358481,
+      "last_modified": "Thu, 15 Aug 2024 10:23:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_6_17/2024_06_17 opgave + opl.pdf",
+      "name": "2024_06_17 opgave + opl.pdf",
+      "is_dir": false,
+      "size_bytes": 975471,
+      "last_modified": "Sun, 07 Jun 2026 09:13:37 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_21/Exam21August2024.pdf",
+      "name": "Exam21August2024.pdf",
+      "is_dir": false,
+      "size_bytes": 131317,
+      "last_modified": "Sun, 07 Jun 2026 09:14:12 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_21/Solution21August2024.pdf",
+      "name": "Solution21August2024.pdf",
+      "is_dir": false,
+      "size_bytes": 1684630,
+      "last_modified": "Sun, 07 Jun 2026 09:14:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_29/Exam29August2024.pdf",
+      "name": "Exam29August2024.pdf",
+      "is_dir": false,
+      "size_bytes": 182186,
+      "last_modified": "Sun, 07 Jun 2026 09:14:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Trillingen en Golven/!TenG_examens/2024_8_29/Solution29August2024.pdf",
+      "name": "Solution29August2024.pdf",
+      "is_dir": false,
+      "size_bytes": 691845,
+      "last_modified": "Sun, 07 Jun 2026 09:14:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/Oplossingen 4a deel 2.jpg",
+      "name": "Oplossingen 4a deel 2.jpg",
+      "is_dir": false,
+      "size_bytes": 1214032,
+      "last_modified": "Tue, 27 Feb 2024 05:24:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/Oplossingen 4a deel 1.jpg",
+      "name": "Oplossingen 4a deel 1.jpg",
+      "is_dir": false,
+      "size_bytes": 1254757,
+      "last_modified": "Tue, 12 Mar 2024 14:18:06 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/Oplossingen 7 deel 1.jpg",
+      "name": "Oplossingen 7 deel 1.jpg",
+      "is_dir": false,
+      "size_bytes": 2891550,
+      "last_modified": "Sun, 21 May 2023 15:52:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/Oplossingen 7 deel 3.jpg",
+      "name": "Oplossingen 7 deel 3.jpg",
+      "is_dir": false,
+      "size_bytes": 266302,
+      "last_modified": "Tue, 20 May 2025 13:21:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/Oplossingen 7 deel 2.jpg",
+      "name": "Oplossingen 7 deel 2.jpg",
+      "is_dir": false,
+      "size_bytes": 3214687,
+      "last_modified": "Sun, 21 May 2023 15:52:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/NL/Elektriciteit/Elektrische netwerken/Oplossingen 2022-2023/oplossing oef 4b.3.jpg",
+      "name": "oplossing oef 4b.3.jpg",
+      "is_dir": false,
+      "size_bytes": 661081,
+      "last_modified": "Mon, 02 Jun 2025 13:00:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_18/",
+      "name": "2021_6_18",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_10/",
+      "name": "2021_6_10",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:45 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_19/",
+      "name": "2021_8_19",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_23/",
+      "name": "2021_8_23",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:17 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_29/",
+      "name": "2021_8_29",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:08:04 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_18/",
+      "name": "2022_6_18",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:08:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_30/",
+      "name": "2022_6_30",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_8_25/",
+      "name": "2022_8_25",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_19/",
+      "name": "2023_6_19",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:08:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_23/",
+      "name": "2023_6_23",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:08:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/oefen_examen/",
+      "name": "oefen_examen",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 03 Sep 2023 12:07:47 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Notes-Summary/",
+      "name": "Notes-Summary",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 21:03:02 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Exercise Session extended solutions/",
+      "name": "Exercise Session extended solutions",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 21:15:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Exam 2025 Theory Questions covered in Chapter 1/",
+      "name": "Exam 2025 Theory Questions covered in Chapter 1",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 27 May 2025 09:07:27 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Notes-Summary/",
+      "name": "Notes-Summary",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 21:20:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Exercise session extended solutions/",
+      "name": "Exercise session extended solutions",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 21:26:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Exam 2025 Derivations/",
+      "name": "Exam 2025 Derivations",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 12:33:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Notes-Summary/",
+      "name": "Notes-Summary",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 21:37:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Exercise Session Solutions/",
+      "name": "Exercise Session Solutions",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 27 May 2025 21:46:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Exam Derivations from chapter 2025/",
+      "name": "Exam Derivations from chapter 2025",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 13:34:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Notes-Summary/",
+      "name": "Notes-Summary",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 28 May 2025 07:44:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Exercise Session solutions/",
+      "name": "Exercise Session solutions",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Wed, 28 May 2025 06:46:57 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Exam Derivations from Chapter 4/",
+      "name": "Exam Derivations from Chapter 4",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 31 May 2025 02:44:35 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/Notes-Summary/",
+      "name": "Notes-Summary",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 01:33:08 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/Exercise Session Solutions/",
+      "name": "Exercise Session Solutions",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 06:58:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/Notes- Summary/",
+      "name": "Notes- Summary",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 30 May 2025 08:53:13 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/Exercise session solutions/",
+      "name": "Exercise session solutions",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 30 May 2025 08:54:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 1: Basic elements of Electrical Circuits/",
+      "name": "Chapter 1: Basic elements of Electrical Circuits",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 22:04:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 2: Resistors in series and parallel/",
+      "name": "Chapter 2: Resistors in series and parallel",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Thu, 29 May 2025 11:27:39 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 3: Nodal analysis/",
+      "name": "Chapter 3: Nodal analysis",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Fri, 30 May 2025 16:01:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 4: Linearity, superposition and source transformation/",
+      "name": "Chapter 4: Linearity, superposition and source transformation",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 31 May 2025 21:10:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 1: Electric field/",
+      "name": "Chapter 1: Electric field",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 22:21:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 2: Gauss's law/",
+      "name": "Chapter 2: Gauss's law",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Mon, 26 May 2025 22:26:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 3: Electric Potential/",
+      "name": "Chapter 3: Electric Potential",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Tue, 27 May 2025 05:16:11 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 4: Capacitor/",
+      "name": "Chapter 4: Capacitor",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sat, 31 May 2025 07:16:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 5: RC- Circuit/",
+      "name": "Chapter 5: RC- Circuit",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 01 Jun 2025 14:19:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 6: Magnetic Phenomena/",
+      "name": "Chapter 6: Magnetic Phenomena",
+      "is_dir": true,
+      "size_bytes": 0,
+      "last_modified": "Sun, 01 Jun 2025 14:26:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_18/18_06_2021_oplossing.docx",
+      "name": "18_06_2021_oplossing.docx",
+      "is_dir": false,
+      "size_bytes": 84659,
+      "last_modified": "Wed, 01 Jun 2022 20:10:25 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_18/18_06_2021_opgave.pdf",
+      "name": "18_06_2021_opgave.pdf",
+      "is_dir": false,
+      "size_bytes": 537781,
+      "last_modified": "Wed, 01 Jun 2022 20:10:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_10/verbetersleutel vraag 2 10-6 .docx",
+      "name": "verbetersleutel vraag 2 10-6 .docx",
+      "is_dir": false,
+      "size_bytes": 15832,
+      "last_modified": "Wed, 01 Jun 2022 20:10:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_10/10_06_2021_opgave.pdf",
+      "name": "10_06_2021_opgave.pdf",
+      "is_dir": false,
+      "size_bytes": 537781,
+      "last_modified": "Wed, 01 Jun 2022 20:10:23 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_6_10/10_06_2021_oplossing.pdf",
+      "name": "10_06_2021_oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 1155860,
+      "last_modified": "Wed, 01 Jun 2022 20:10:31 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_19/Examen 19_08_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 19_08_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 251751,
+      "last_modified": "Sun, 03 Sep 2023 12:02:30 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_23/Examen 23_08_2021 Opgave + Oplossing.pdf",
+      "name": "Examen 23_08_2021 Opgave + Oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 354624,
+      "last_modified": "Sun, 03 Sep 2023 12:03:16 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2021_8_29/29_08_2021_opgave+oplossing.pdf",
+      "name": "29_08_2021_opgave+oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 2239110,
+      "last_modified": "Wed, 14 Sep 2022 15:24:20 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_18/Exercise_June 18_ENG.pdf",
+      "name": "Exercise_June 18_ENG.pdf",
+      "is_dir": false,
+      "size_bytes": 430960,
+      "last_modified": "Thu, 01 Jun 2023 16:11:15 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_18/Oefening_18 juni_NED.pdf",
+      "name": "Oefening_18 juni_NED.pdf",
+      "is_dir": false,
+      "size_bytes": 428544,
+      "last_modified": "Thu, 01 Jun 2023 16:11:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_18/Solution exercise 18-6.pdf",
+      "name": "Solution exercise 18-6.pdf",
+      "is_dir": false,
+      "size_bytes": 1955986,
+      "last_modified": "Thu, 01 Jun 2023 16:11:28 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_6_30/30_06_2022_opgave+oplossing.pdf",
+      "name": "30_06_2022_opgave+oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 5063551,
+      "last_modified": "Thu, 01 Jun 2023 16:11:09 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2022_8_25/25_08_2022_opgave+oplossing.pdf",
+      "name": "25_08_2022_opgave+oplossing.pdf",
+      "is_dir": false,
+      "size_bytes": 2570126,
+      "last_modified": "Wed, 14 Sep 2022 15:24:07 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_19/19june_exercise_engels.pdf",
+      "name": "19june_exercise_engels.pdf",
+      "is_dir": false,
+      "size_bytes": 151869,
+      "last_modified": "Wed, 05 Jul 2023 10:55:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_19/Solution 19.06.2023.pdf",
+      "name": "Solution 19.06.2023.pdf",
+      "is_dir": false,
+      "size_bytes": 1795664,
+      "last_modified": "Wed, 05 Jul 2023 10:56:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_23/23june_exercise_engels.pdf",
+      "name": "23june_exercise_engels.pdf",
+      "is_dir": false,
+      "size_bytes": 120054,
+      "last_modified": "Wed, 05 Jul 2023 10:56:00 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/2023_6_23/Solution 23.06.2023.pdf",
+      "name": "Solution 23.06.2023.pdf",
+      "is_dir": false,
+      "size_bytes": 1369351,
+      "last_modified": "Wed, 05 Jul 2023 10:56:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/oefen_examen/SolutionStrategy(1).pdf",
+      "name": "SolutionStrategy(1).pdf",
+      "is_dir": false,
+      "size_bytes": 405363,
+      "last_modified": "Fri, 09 Jun 2023 22:34:03 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Past exams/TenG_examens/oefen_examen/Voorbeeldvragen(1).pdf",
+      "name": "Voorbeeldvragen(1).pdf",
+      "is_dir": false,
+      "size_bytes": 260357,
+      "last_modified": "Fri, 09 Jun 2023 22:33:55 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Notes-Summary/Chapter 1 Oscillations Notes .pdf",
+      "name": "Chapter 1 Oscillations Notes .pdf",
+      "is_dir": false,
+      "size_bytes": 25994133,
+      "last_modified": "Mon, 26 May 2025 21:01:29 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Exercise Session extended solutions/Chapter 1 Exercise session solutions.pdf",
+      "name": "Chapter 1 Exercise session solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 40696333,
+      "last_modified": "Mon, 26 May 2025 21:06:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 1 Oscilations/Exam 2025 Theory Questions covered in Chapter 1/Exam derivations.pdf",
+      "name": "Exam derivations.pdf",
+      "is_dir": false,
+      "size_bytes": 19328029,
+      "last_modified": "Tue, 27 May 2025 09:04:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Notes-Summary/Chapter 2 Waves.pdf",
+      "name": "Chapter 2 Waves.pdf",
+      "is_dir": false,
+      "size_bytes": 24964880,
+      "last_modified": "Mon, 26 May 2025 21:17:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Exercise session extended solutions/Exercise session solutions.pdf",
+      "name": "Exercise session solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 33613339,
+      "last_modified": "Mon, 26 May 2025 21:25:05 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 2 Waves/Exam 2025 Derivations/Exam derivations covered in chapter 2 2025.pdf",
+      "name": "Exam derivations covered in chapter 2 2025.pdf",
+      "is_dir": false,
+      "size_bytes": 16905610,
+      "last_modified": "Thu, 29 May 2025 12:29:56 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Notes-Summary/Chapter 3 Sound Notes-Summary.pdf",
+      "name": "Chapter 3 Sound Notes-Summary.pdf",
+      "is_dir": false,
+      "size_bytes": 25946406,
+      "last_modified": "Mon, 26 May 2025 21:34:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Exercise Session Solutions/Session 3 Solutions.pdf",
+      "name": "Session 3 Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 41392256,
+      "last_modified": "Tue, 27 May 2025 21:41:18 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 3 Sound/Exam Derivations from chapter 2025/Exam derivations Chapter 3 Sound.pdf",
+      "name": "Exam derivations Chapter 3 Sound.pdf",
+      "is_dir": false,
+      "size_bytes": 17420984,
+      "last_modified": "Thu, 29 May 2025 13:25:54 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Notes-Summary/Chapter 4 EM Waves Notes-Summary.pdf",
+      "name": "Chapter 4 EM Waves Notes-Summary.pdf",
+      "is_dir": false,
+      "size_bytes": 19160700,
+      "last_modified": "Wed, 28 May 2025 00:24:59 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Notes-Summary/Chapter 4 EM Waves Notes part 2 (Energy).pdf",
+      "name": "Chapter 4 EM Waves Notes part 2 (Energy).pdf",
+      "is_dir": false,
+      "size_bytes": 5931650,
+      "last_modified": "Wed, 28 May 2025 07:41:53 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Exercise Session solutions/Chpater 4 Exercise Solutions.pdf",
+      "name": "Chpater 4 Exercise Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 33628041,
+      "last_modified": "Wed, 28 May 2025 06:44:21 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 4 EM Waves/Exam Derivations from Chapter 4/Chapter 4 Exam Derivations.pdf",
+      "name": "Chapter 4 Exam Derivations.pdf",
+      "is_dir": false,
+      "size_bytes": 16425960,
+      "last_modified": "Sat, 31 May 2025 02:38:26 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/Notes-Summary/Chapter 5 Notes-Summary.pdf",
+      "name": "Chapter 5 Notes-Summary.pdf",
+      "is_dir": false,
+      "size_bytes": 13345424,
+      "last_modified": "Thu, 29 May 2025 01:22:19 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 5 Reflection + Refraction/Exercise Session Solutions/Chapter 5 Exercise Session .pdf",
+      "name": "Chapter 5 Exercise Session .pdf",
+      "is_dir": false,
+      "size_bytes": 33295887,
+      "last_modified": "Thu, 29 May 2025 06:54:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/Notes- Summary/Chapter 6 Interference, Diffraction and Polarization.pdf",
+      "name": "Chapter 6 Interference, Diffraction and Polarization.pdf",
+      "is_dir": false,
+      "size_bytes": 41939252,
+      "last_modified": "Fri, 30 May 2025 08:30:12 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Vibrations and waves/Vibrations and Waves (Course Notes, Solved Exercise sessions and Exam Derivations) Diego Cassin 2025/Chapter 6 Interference, Diffraction and Polarization/Exercise session solutions/Chapter 6 Extended Solutions.pdf",
+      "name": "Chapter 6 Extended Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 27294046,
+      "last_modified": "Fri, 30 May 2025 08:38:48 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 1: Basic elements of Electrical Circuits/Extended Solutions.pdf",
+      "name": "Extended Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 25045209,
+      "last_modified": "Mon, 26 May 2025 22:01:33 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 2: Resistors in series and parallel/Resistors in series and parallel Solutions.pdf",
+      "name": "Resistors in series and parallel Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 61604580,
+      "last_modified": "Thu, 29 May 2025 11:20:08 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 3: Nodal analysis/Nodal Analysis Solutions.pdf",
+      "name": "Nodal Analysis Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 39524145,
+      "last_modified": "Fri, 30 May 2025 15:58:44 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA1: Electrical Circuits/Chapter 4: Linearity, superposition and source transformation/Part A Solutions.pdf",
+      "name": "Part A Solutions.pdf",
+      "is_dir": false,
+      "size_bytes": 24792941,
+      "last_modified": "Sat, 31 May 2025 20:55:22 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 1: Electric field/Chapter 1: Electric Field .pdf",
+      "name": "Chapter 1: Electric Field .pdf",
+      "is_dir": false,
+      "size_bytes": 20492570,
+      "last_modified": "Mon, 26 May 2025 22:19:10 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 2: Gauss's law/Chapter 2: Gauss's law.pdf",
+      "name": "Chapter 2: Gauss's law.pdf",
+      "is_dir": false,
+      "size_bytes": 20257444,
+      "last_modified": "Mon, 26 May 2025 22:23:36 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 3: Electric Potential/Chapter 3 Electric Potential.pdf",
+      "name": "Chapter 3 Electric Potential.pdf",
+      "is_dir": false,
+      "size_bytes": 27203061,
+      "last_modified": "Tue, 27 May 2025 05:11:01 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 4: Capacitor/The Capacitor.pdf",
+      "name": "The Capacitor.pdf",
+      "is_dir": false,
+      "size_bytes": 27225215,
+      "last_modified": "Sat, 31 May 2025 07:10:28 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 5: RC- Circuit/.pdf",
+      "name": ".pdf",
+      "is_dir": false,
+      "size_bytes": 33095620,
+      "last_modified": "Sun, 01 Jun 2025 13:34:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 5: RC- Circuit/RC-Circuit.pdf",
+      "name": "RC-Circuit.pdf",
+      "is_dir": false,
+      "size_bytes": 33095620,
+      "last_modified": "Sun, 01 Jun 2025 13:34:24 GMT"
+    },
+    {
+      "path": "/GTS-Fase1/Semester 2/AFTER 2020-2021/ENG/Electricity/Electricity: OLA1 Electrical Circuits Solutions + OLA 2 Electromagnetism Summary (Diego Cassin) 2025/OLA 2: Electrostatics + Magnetism/Chapter 6: Magnetic Phenomena/Chapter 6: Magnetic Phenomena.pdf",
+      "name": "Chapter 6: Magnetic Phenomena.pdf",
+      "is_dir": false,
+      "size_bytes": 9472416,
+      "last_modified": "Sun, 01 Jun 2025 13:55:16 GMT"
+    }
+  ]
+}
