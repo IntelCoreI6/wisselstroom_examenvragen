@@ -231,8 +231,7 @@
 ]
 
 #sq("Q1.4", badges: (src-badge("2022-01-20 NL"),), figure: "../assets/generated/q1_4_fasor.png", fig-width: 48%, fig-caption: "Voorbeeldfasor (niet uit de originele scan).")[
-  Gegeven een fasor van spanning en stroom in een RLC-kring: wat gebeurt er met het teken van het reactief vermogen $Q$ (en met het verloop van $p(t)$) wanneer de hoekfrequentie $omega$ verandert van onder naar boven de resonantiefrequentie? #text(size: 7.8pt, style: "italic", fill: muted)[(reconstructie — originele scan deels onleesbaar)]
-]
+  Gegeven een fasor van spanning en stroom, wanneer veranderd $p(t)$) van teken ? Wat is het teken nu ?]
 
 #sq("Q1.5", badges: (prof-badge("Eigen notities p.16"),), figure: "../assets/generated/q1_5_oscilloscoop.png", fig-width: 72%, fig-caption: "Oscilloscoopbeeld (tijdbasis 2,5 ms/div): bepaal T, f, Δt, φ en welk signaal voor-ijlt.")[
   Bepaal uit onderstaande oscilloscoopgrafiek de periode $T$, de frequentie $f$ en de faseverschuiving $phi$ (in graden) tussen $v(t)$ en $i(t)$. Welk signaal ijlt voor?

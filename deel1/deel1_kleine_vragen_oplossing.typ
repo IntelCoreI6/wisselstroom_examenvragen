@@ -267,17 +267,18 @@
 
 #sol(
   "Q1.4",
-  "Fasor bij veranderende ω en teken van p(t) / reactief vermogen Q",
+  [Teken van $p(t)$ bij gegeven fasordiagram],
   badges: (src-badge("2022-01-20 NL"),),
-  unsure: true,
-  assumptions: [Reconstructie op basis van deels onleesbare handgeschreven foto `271354548_...jpg`; originele fasor ontbreekt.],
+  assumptions: [Gebaseerd op de voorbeeldfasor ($underline(V) = V angle 0 degree$, $underline(I) = I angle (-35 degree)$, dus $phi = 35 degree$ inductief) met standaard *cosinusreferentie*.],
 )[
-  - *Wat zeker is (fysisch gedrag bij wijziging van $omega$ in een serie-RLC-kring):*
-    - *Onder resonantie ($omega < omega_r$):* $X_C > X_L arrow.r$ kring is *capacitief*, stroom ijlt *voor* op spanning, $phi < 0$, $Q < 0$ (levert reactief vermogen).
-    - *Bij resonantie ($omega = omega_r$):* $X_L = X_C arrow.r$ kring is *zuiver resistief*, $phi = 0$, $Q = 0$, $p(t) >= 0$ steeds.
-    - *Boven resonantie ($omega > omega_r$):* $X_L > X_C arrow.r$ kring is *inductief*, stroom ijlt *na* op spanning, $phi > 0$, $Q > 0$ (neemt reactief vermogen op).
-    - Wanneer $V$ en $I$ niet in fase zijn ($phi != 0$), wordt $p(t)$ periodiek negatief gedurende een deel van elke periode (energie vloeit terug naar de bron).
-  - *Wat onzeker is:* de exacte originele vraagzin op de scan na *„wat is teken van [...]”* en welk element concreet op het fasordiagram getekend stond.
+  - *Is het oplosbaar?* *Ja*, puur uit de fasehoeken (amplitudes $V_m, I_m$ zijn niet nodig voor het teken!).
+  - *Wanneer verandert $p(t) = v(t) i(t)$ van teken?* Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* (4× per periode):
+    - $v(t) = V_m cos(omega t) = 0$ bij $omega t = 90 degree, 270 degree$.
+    - $i(t) = I_m cos(omega t - 35 degree) = 0$ bij $omega t = 125 degree, 305 degree$.
+    - Tussen $(90 degree, 125 degree)$ en $(270 degree, 305 degree)$ (breedte $= phi = 35 degree$) hebben $v$ en $i$ een tegengesteld teken $arrow.r.double$ *$p(t) < 0$* (energie vloeit terug naar de bron).
+  - *Wat is het teken van $p(t)$ nu (op $t = 0$, d.w.z. $omega t = 0 degree$)?*
+    - $v(0) = V_m cos(0 degree) = +V_m > 0$ en $i(0) = I_m cos(-35 degree) = +0","819 I_m > 0$.
+    - Dus *$p(0) = v(0) dot i(0) > 0$ (positief)*.
 ]
 
 #sol("Q1.5", "Faseverschuiving aflezen op een oscilloscoopgrafiek", badges: (prof-badge("Eigen notities p.16"),))[
