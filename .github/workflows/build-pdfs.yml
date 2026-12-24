@@ -28,7 +28,7 @@ jobs:
 
       - name: Compile Typst documents & generated figures
         run: |
-          mkdir -p deel1 deel2 deel3 archief
+          mkdir -p deel1 deel2 deel3
           typst compile assets/generated/1f_1b_circuit.typ assets/generated/1f_1b_circuit.png -f png --ppi 220
           typst compile assets/generated/1f_1b_circuit_oplossingen.typ assets/generated/1f_1b_circuit_oplossingen.png -f png --ppi 220
           typst compile assets/generated/1f_1_phasor.typ assets/generated/1f_1_phasor.png -f png --ppi 220
@@ -38,7 +38,6 @@ jobs:
           typst compile deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf
           typst compile deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf
           typst compile deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf
-          typst compile kleine_examenvragen_wisselstroomnetten.typ archief/kleine_examenvragen_wisselstroomnetten.pdf
 
       - name: Split Deel 2 & Deel 3 PDFs into folders
         run: |
@@ -64,5 +63,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deel1/ deel2/ deel3/ archief/ 'assets/generated/*.png'
+          git add deel1/ deel2/ deel3/ 'assets/generated/*.png'
           git diff --cached --quiet || (git commit -m "chore: rebuild Typst PDFs [skip ci]" && git push)
