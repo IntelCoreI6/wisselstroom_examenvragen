@@ -48,7 +48,7 @@
       #set text(size: 7.9pt, fill: muted)
       #grid(
         columns: (1fr, auto),
-        [Modeloplossingen — bijbehorende vragenlijst: *studielijst_examenvragen_wisselstroomnetten.pdf*],
+        [Modeloplossingen — zie #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/blob/main/deel1/deel1_kleine_vragen_opgave.pdf")[*deel1_kleine_vragen_opgave.pdf*] voor de opgaven],
         [Pagina #counter(page).display("1 / 1", both: true)],
       )
     ]

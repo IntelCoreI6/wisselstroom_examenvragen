@@ -43,7 +43,7 @@
       #set text(size: 7.9pt, fill: muted)
       #grid(
         columns: (1fr, auto),
-        [Alleen vragen — zie *oplossingen_examenvragen_wisselstroomnetten.pdf* voor uitwerkingen],
+        [Alleen vragen — zie #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/blob/main/deel1/deel1_kleine_vragen_oplossing.pdf")[*deel1_kleine_vragen_oplossing.pdf*] voor uitwerkingen],
         [Pagina #counter(page).display("1 / 1", both: true)],
       )
     ]
