@@ -230,7 +230,7 @@
   Leg uit of de stroom voor- of na-ijlt ten opzichte van de spanning bij een ideale condensator en bij een ideale spoel.
 ]
 
-#sq("Q1.4", badges: (src-badge("2022-01-20 NL"),))[
+#sq("Q1.4", badges: (src-badge("2022-01-20 NL"),), figure: "../assets/generated/q1_4_fasor.png", fig-width: 48%, fig-caption: "Voorbeeldfasor (niet uit de originele scan).")[
   Gegeven een fasor van spanning en stroom in een RLC-kring: wat gebeurt er met het teken van het reactief vermogen $Q$ (en met het verloop van $p(t)$) wanneer de hoekfrequentie $omega$ verandert van onder naar boven de resonantiefrequentie? #text(size: 7.8pt, style: "italic", fill: muted)[(reconstructie — originele scan deels onleesbaar)]
 ]
 
@@ -388,23 +388,23 @@
         #image("../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image47.jpeg", width: 100%)
       ]
       #v(0.1em)
-      #text(size: 7.2pt, style: "italic", fill: muted)[Grafiek 1: stroom vs. blootstellingstijd.]
+      #text(size: 7.2pt, style: "italic", fill: muted)[Grafiek 1: tijd(stroom)]
     ],
     [
       #box(stroke: 0.45pt + card-border, fill: white, radius: 2pt, inset: 3pt)[
         #image("../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image51.png", width: 100%)
       ]
       #v(0.1em)
-      #text(size: 7.2pt, style: "italic", fill: muted)[Grafiek 2: aanraakspanning vs. blootstellingstijd.]
+      #text(size: 7.2pt, style: "italic", fill: muted)[Grafiek 2: tijd(spanning).]
     ],
   )
 ]
 
-#sq("Q5.5", badges: (cloud-badge("Cloud Solutions p.13 #5(2)"), cloud-badge("H5 slides p.16–17")), figure: "../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image48.jpeg", fig-width: 50%, fig-caption: "De Veilige Vijf.")[
+#sq("Q5.5", badges: (cloud-badge("Cloud Solutions p.13 #5(2)"), cloud-badge("H5 slides p.16–17")))[
   Som de *Veilige Vijf* (*Golden rules of electric switching*) in de juiste volgorde op en leg elke stap kort uit.
 ]
 
-#sq("Q5.6", badges: (cloud-badge("H5 slides p.22–23, p.34–37"), cloud-badge("Cloud Elektrische veiligheid.docx")), figure: "../assets/cloud/extracted_images/docx_Elektrische_veiligheid/image1.png", fig-width: 50%, fig-caption: [Indirecte aanraking met foutstroom $I_"fault"$, aardingsgeleider PE en foutspanning $U_z$.])[
+#sq("Q5.6", badges: (cloud-badge("H5 slides p.22–23, p.34–37"), cloud-badge("Cloud Elektrische veiligheid.docx")))[
   Wat is het verschil tussen directe en indirecte aanraking, en hoe beschermt een aarding (`PE`) hiertegen?
 ]
 
