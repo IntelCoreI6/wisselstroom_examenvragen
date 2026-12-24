@@ -45,7 +45,7 @@
       #set text(size: 7.9pt, fill: muted)
       #grid(
         columns: (1fr, auto),
-        [Alleen opgaven — oplossingen: #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/blob/main/deel2/deel2_1fase_oplossing.pdf")[*deel2_1fase_oplossing.pdf*] · #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/blob/main/deel3/deel3_3fase_oplossing.pdf")[*deel3_3fase_oplossing.pdf*]],
+        [Alleen opgaven — oplossingen: #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel2/deel2_1fase_oplossing.pdf")[*deel2_1fase_oplossing.pdf*] · #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel3/deel3_3fase_oplossing.pdf")[*deel3_3fase_oplossing.pdf*]],
         [Pagina #counter(page).display("1 / 1", both: true)],
       )
     ]

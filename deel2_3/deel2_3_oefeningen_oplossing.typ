@@ -48,7 +48,7 @@
       #set text(size: 7.9pt, fill: muted)
       #grid(
         columns: (1fr, auto),
-        [Alle getallen geverifieerd met `verify_oef_math.py` · Opgaven: #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/blob/main/deel2/deel2_1fase_opgave.pdf")[*deel2_1fase_opgave.pdf*] · #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/blob/main/deel3/deel3_3fase_opgave.pdf")[*deel3_3fase_opgave.pdf*]],
+        [Alle getallen geverifieerd met `verify_oef_math.py` · Opgaven: #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel2/deel2_1fase_opgave.pdf")[*deel2_1fase_opgave.pdf*] · #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel3/deel3_3fase_opgave.pdf")[*deel3_3fase_opgave.pdf*]],
         [Pagina #counter(page).display("1 / 1", both: true)],
       )
     ]
