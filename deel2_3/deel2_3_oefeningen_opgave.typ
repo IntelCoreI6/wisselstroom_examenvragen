@@ -149,7 +149,7 @@
 // =============================================================================
 #page(margin: 2.2cm, header: none, footer: none)[
   #v(1.2cm)
-  #image("assets/generated/kuleuven_logo.png", width: 5.5cm)
+  #image("../assets/generated/kuleuven_logo.png", width: 5.5cm)
   #v(3.2cm)
   #line(length: 100%, stroke: 2pt + kul-blue)
   #v(0.8cm)
@@ -247,7 +247,7 @@
     - Geef het actief vermogen van $V_S$.
     
   ],
-  figure: "assets/generated/1f_1b_circuit.png",
+  figure: "../assets/generated/1f_1b_circuit.png",
   fig-width: 68%,
   fig-caption: "Hergemaakt Typst-schema (gebaseerd op 2022-01-20 NL / Stan Coene p.8: C₁ = 100 µF in serie, C₂ = 200 µF parallel).",
 )
@@ -265,7 +265,7 @@
     - *b)* Als we een condensator parallel met de bron schakelen zodat de nieuwe arbeidsfactor $0","95$ is, bepaal dan de capaciteit $C$.
     - *c)* Teken de vermogensdriehoek vóór en na compensatie.
   ],
-  figure: "assets/crops_oef/1f_2026_01_15_en_q2.png",
+  figure: "../assets/crops_oef/1f_2026_01_15_en_q2.png",
   fig-width: 50%,
   fig-caption: "Wiki-schema q2.jpeg (2026-01-15 EN).",
 )
@@ -285,7 +285,7 @@
     - *b)* Bepaal de arbeidsfactor van de totale schakeling.
     - *c)* Teken het fasordiagram van spanningen en stromen *op schaal*.
   ],
-  figure: "assets/crops_oef/1f_2025_01_30_en_sol_circuit.png",
+  figure: "../assets/crops_oef/1f_2025_01_30_en_sol_circuit.png",
   fig-width: 50%,
   fig-caption: "Schema met numerieke waarden uit Cloud Solutions AC Grids_ p.21 (Exam 30/01/2025).",
 )
@@ -302,7 +302,7 @@
 
     *Gevraagd:* bepaal $R$ en $L$, $underline(V)_(A B)$, en $P, Q, S$ (geleverd/verbruikt?). Teken een fasordiagram.
   ],
-  figure: "assets/crops_oef/1f_2025_01_13_en.png",
+  figure: "../assets/crops_oef/1f_2025_01_13_en.png",
   fig-width: 58%,
   fig-caption: "Rechtgezette wiki-foto img_3797.jpeg (2025-01-13 EN).",
 )
@@ -319,7 +319,7 @@
 
     *Bereken:* de totale stroom, $underline(V)_(D B)$, het vermogen over $D B$, het vermogen over de bron, en teken het fasordiagram van spanningen en stromen.
   ],
-  figure: "assets/crops_oef/1f_2024_08_22_nl.png",
+  figure: "../assets/crops_oef/1f_2024_08_22_nl.png",
   fig-width: 56%,
   fig-caption: "Crop uit examen_30aug.jpg (2024-08-22 NL).",
 )
@@ -336,7 +336,7 @@
 
     *Gevraagd:* $Z$, $V_S$, $S, Q, P$ en het fasordiagram.
   ],
-  figure: "assets/crops_oef/1f_2024_01_20_nl.png",
+  figure: "../assets/crops_oef/1f_2024_01_20_nl.png",
   fig-width: 58%,
   fig-caption: "Crop uit examenfoto 2024-01-20 NL (Vraag 1).",
 )
@@ -355,7 +355,7 @@
     - *1)* Bepaal $underline(I)$.
     - *2)* Teken het fasorschema van alle stromen en spanningen (*tail-to-tail* voor spanningen).
   ],
-  figure: "assets/crops_oef/1f_2023_01_18_nl.png",
+  figure: "../assets/crops_oef/1f_2023_01_18_nl.png",
   fig-width: 54%,
   fig-caption: "Crop uit Campus De Nayer PDF p.2 (2023-01-18 NL).",
 )
@@ -383,7 +383,7 @@
     - *3)* Bepaal het actief, reactief en schijnbaar vermogen ($P, Q, S$) van de belasting.
     - *4)* Bepaal $underline(V)_(A B)$.
   ],
-  figure: "assets/crops_oef/3f_2026_01_15_q3.png",
+  figure: "../assets/crops_oef/3f_2026_01_15_q3.png",
   fig-width: 52%,
   fig-caption: "Wiki-schema q3.jpeg (2026-01-15 EN; zelfde opgave als 2022-01-20 NL).",
 )
@@ -400,7 +400,7 @@
 
     *Gevraagd (`ONZEKER` — gereconstrueerd uit uitwerking):* fasestromen, lijnstromen, fasordiagram, complexe vermogens ($P, Q, S$) en knoopspanningen $V_A, V_B$.
   ],
-  figure: "assets/crops_oef/3f_2022_01_20_stan_p9_clean.jpg",
+  figure: "../assets/crops_oef/3f_2022_01_20_stan_p9_clean.jpg",
   fig-width: 66%,
   fig-caption: "Opgeschoond schema uit Stan Coene p.9 (ongebalanceerde Δ-belasting op 3×173 V).",
 )
@@ -415,7 +415,7 @@
     - *b)* Bepaal de lijnspanningen en de spanning over $underline(Z)_2$.
     - *c)* Teken het fasordiagram met de fasespanningen en de spanning over $underline(Z)_2$.
   ],
-  figure: "assets/crops_oef/3f_2025_01_30_yy.png",
+  figure: "../assets/crops_oef/3f_2025_01_30_yy.png",
   fig-width: 56%,
   fig-caption: "Wiki-foto img_6199.jpeg (2025-01-30 EN, Part 3).",
 )
@@ -433,7 +433,7 @@
 
     *Gevraagd:* bepaal $underline(I)_a, underline(I)_b, underline(I)_c$ en $P, Q, S, "PF"$ (geleverd of verbruikt?).
   ],
-  figure: "assets/crops_oef/3f_2025_01_13_q3.png",
+  figure: "../assets/crops_oef/3f_2025_01_13_q3.png",
   fig-width: 56%,
   fig-caption: "Rechtgezette wiki-foto img_3797.jpeg (2025-01-13 EN, Q3).",
 )
@@ -452,7 +452,7 @@
     - Bereken $Q$ van de belasting *(niet via de wattmeters, want onevenwichtig!)*.
     - Bereken de totale arbeidsfactor $"PF"$ van de belasting.
   ],
-  figure: "assets/crops_oef/3f_2024_08_22_delta_2wm.png",
+  figure: "../assets/crops_oef/3f_2024_08_22_delta_2wm.png",
   fig-width: 56%,
   fig-caption: "Crop uit examen_30aug.jpg (2024-08-22 NL).",
 )
@@ -470,7 +470,7 @@
 
     *Gevraagd:* bepaal $underline(I)_a, underline(I)_b, underline(I)_c$ en teken de fasordiagrammen.
   ],
-  figure: "assets/crops_oef/3f_2024_01_20_delta_1f.png",
+  figure: "../assets/crops_oef/3f_2024_01_20_delta_1f.png",
   fig-width: 56%,
   fig-caption: "Crop uit examenfoto 2024-01-20 NL (Vraag 2).",
 )
@@ -493,7 +493,7 @@
     - *d)* Geef het vermogen dat elke meter leest.
     - *e)* Controleer het totale actieve vermogen uit *d)*.
   ],
-  figure: "assets/crops_oef/3f_2023_01_18_nl_denayer.png",
+  figure: "../assets/crops_oef/3f_2023_01_18_nl_denayer.png",
   fig-width: 56%,
   fig-caption: "Crop uit Campus De Nayer PDF p.2 (2023-01-18 NL: 30 / 60 / 90 Ω).",
 )

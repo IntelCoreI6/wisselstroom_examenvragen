@@ -164,7 +164,7 @@
 // =============================================================================
 #page(margin: 2.2cm, header: none, footer: none)[
   #v(1.2cm)
-  #image("assets/generated/kuleuven_logo.png", width: 5.5cm)
+  #image("../assets/generated/kuleuven_logo.png", width: 5.5cm)
   #v(3.2cm)
   #line(length: 100%, stroke: 2pt + kul-blue)
   #v(0.8cm)

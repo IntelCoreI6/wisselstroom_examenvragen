@@ -160,7 +160,7 @@
 // =============================================================================
 #page(margin: 2.2cm, header: none, footer: none)[
   #v(1.2cm)
-  #image("assets/generated/kuleuven_logo.png", width: 5.5cm)
+  #image("../assets/generated/kuleuven_logo.png", width: 5.5cm)
   #v(3.2cm)
   #line(length: 100%, stroke: 2pt + kul-blue)
   #v(0.8cm)
@@ -222,7 +222,7 @@
   Bereken $5 cos(3t + 7 degree) + 2 sin(3t - 28 degree)$ reken uit en zet in het tijdsdomein.
 ]
 
-#sq("Q1.2", badges: (src-badge("2023-01-18 NL"), en-badge("2023-01-18 EN p.2"), cloud-badge("Cloud PDF p.1")), figure: "assets/crops/jan18_phasor_diagram.png", fig-width: 48%, fig-caption: "Fasordiagram (Examen 2023-01-18 NL: V_m = 208 V op +25°, I_m = 5 A op −40°).")[
+#sq("Q1.2", badges: (src-badge("2023-01-18 NL"), en-badge("2023-01-18 EN p.2"), cloud-badge("Cloud PDF p.1")), figure: "../assets/crops/jan18_phasor_diagram.png", fig-width: 48%, fig-caption: "Fasordiagram (Examen 2023-01-18 NL: V_m = 208 V op +25°, I_m = 5 A op −40°).")[
   Gegeven het fasordiagram met $V_m = 208$ V op $+25 degree$ en $I_m = 5$ A op $-40 degree$ *(foto-variant: $V_m = 230$ V, $I_m = 4$ A)*. Bepaal het ogenblikkelijk vermogen $p(t)$, het actief vermogen $P$ en het complex vermogen $overline(S)$.
 ]
 
@@ -234,7 +234,7 @@
   Gegeven een fasor van spanning en stroom in een RLC-kring: wat gebeurt er met het teken van het reactief vermogen $Q$ (en met het verloop van $p(t)$) wanneer de hoekfrequentie $omega$ verandert van onder naar boven de resonantiefrequentie? #text(size: 7.8pt, style: "italic", fill: muted)[(reconstructie — originele scan deels onleesbaar)]
 ]
 
-#sq("Q1.5", badges: (prof-badge("Eigen notities p.16"),), figure: "assets/generated/q1_5_oscilloscoop.png", fig-width: 72%, fig-caption: "Oscilloscoopbeeld (tijdbasis 2,5 ms/div): bepaal T, f, Δt, φ en welk signaal voor-ijlt.")[
+#sq("Q1.5", badges: (prof-badge("Eigen notities p.16"),), figure: "../assets/generated/q1_5_oscilloscoop.png", fig-width: 72%, fig-caption: "Oscilloscoopbeeld (tijdbasis 2,5 ms/div): bepaal T, f, Δt, φ en welk signaal voor-ijlt.")[
   Bepaal uit onderstaande oscilloscoopgrafiek de periode $T$, de frequentie $f$ en de faseverschuiving $phi$ (in graden) tussen $v(t)$ en $i(t)$. Welk signaal ijlt voor?
 ]
 
@@ -243,7 +243,7 @@
 // =============================================================================
 = H2 · Enkelfasige kringen, resonantie & impedanties
 
-#sq("Q2.1", badges: (en-badge("2026-01-15 EN"), cloud-badge("Cloud AC Exam 15 Jan 2025 p.2")), figure: "assets/wiki/q1.jpeg", fig-width: 46%, fig-caption: "Bron: ω = 100 rad/s; parallel: 5 Ω ‖ 5j Ω; in serie met condensator C.")[
+#sq("Q2.1", badges: (en-badge("2026-01-15 EN"), cloud-badge("Cloud AC Exam 15 Jan 2025 p.2")), figure: "../assets/wiki/q1.jpeg", fig-width: 46%, fig-caption: "Bron: ω = 100 rad/s; parallel: 5 Ω ‖ 5j Ω; in serie met condensator C.")[
   Bepaal de capaciteit $C$ zodat onderstaande schakeling in resonantie is.
 ]
 
@@ -251,11 +251,11 @@
   Beschrijf resonantie in wisselstroomkringen.
 ]
 
-#sq("Q2.3", badges: (src-badge("2023-01-18 NL"), en-badge("2023-01-18 EN p.2"), cloud-badge("Cloud PDF p.1")), figure: "assets/crops/jan18_resonance_curve.png", fig-width: 54%, fig-caption: "Resonantiekromme I(ω) met piek I_r = 1 A bij ω_r = 100 rad/s.")[
+#sq("Q2.3", badges: (src-badge("2023-01-18 NL"), en-badge("2023-01-18 EN p.2"), cloud-badge("Cloud PDF p.1")), figure: "../assets/crops/jan18_resonance_curve.png", fig-width: 54%, fig-caption: "Resonantiekromme I(ω) met piek I_r = 1 A bij ω_r = 100 rad/s.")[
   Hoe noemen we het getoonde fenomeen in onderstaande grafiek $I(omega)$, hoe heet de zone rechts van de piek, en verklaar kort het gedrag daar.
 ]
 
-#sq("Q2.4", badges: (src-badge("2024-01-20 NL"), src-badge("2022-01-20 NL")), figure: "assets/generated/voorbeeld_resonantie.png", fig-width: 88%, fig-caption: "Voorbeeldgrafiek (niet uit de originele scan): serie-RLC-kring bij V = 10 V RMS.")[
+#sq("Q2.4", badges: (src-badge("2024-01-20 NL"), src-badge("2022-01-20 NL")), figure: "../assets/generated/voorbeeld_resonantie.png", fig-width: 88%, fig-caption: "Voorbeeldgrafiek (niet uit de originele scan): serie-RLC-kring bij V = 10 V RMS.")[
   Leid uit onderstaande resonantiegrafiek de complexe impedantie $Z = R + j X$ af bij resonantie ($omega_r = 100$ rad/s) en bij $omega = 200$ rad/s.
 ]
 
@@ -341,7 +341,7 @@
   In een driefasig systeem wordt er soms over een nulgeleider gesproken. Waarom heet die zo? Waarom kan dit een verwarrende naam zijn?
 ]
 
-#sq("Q4.9", badges: (src-badge("2024-01-20 NL"),), figure: "assets/crops/jan2024_q3a_circuit.png", fig-width: 56%, fig-caption: "Originele crop uit Examen 2024-01-20 NL (vraag 3a).")[
+#sq("Q4.9", badges: (src-badge("2024-01-20 NL"),), figure: "../assets/crops/jan2024_q3a_circuit.png", fig-width: 56%, fig-caption: "Originele crop uit Examen 2024-01-20 NL (vraag 3a).")[
   Gegeven een evenwichtige driefasige sterbron met $V_"an" = 115$ V en drie gelijke belastingsimpedanties $overline(Z)_L = 3 + 4j Omega$ *(voorbeeldwaarde)*. Bepaal de fasestroom $overline(I)_"ph"$.
 ]
 
@@ -362,7 +362,7 @@
 // =============================================================================
 = H5 · Elektrische veiligheid
 
-#sq("Q5.1", badges: (en-badge("2026-01-15 EN"), cloud-badge("Cloud AC Exam 15 Jan 2025 p.2")), figure: "assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image55.png", fig-width: 56%, fig-caption: "Werkingsprincipe van een RCD / verliesstroomschakelaar.")[
+#sq("Q5.1", badges: (en-badge("2026-01-15 EN"), cloud-badge("Cloud AC Exam 15 Jan 2025 p.2")), figure: "../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image55.png", fig-width: 56%, fig-caption: "Werkingsprincipe van een RCD / verliesstroomschakelaar.")[
   Wat is een RCD, waartegen beschermt ze, en geef enkele synoniemen (NL/EN).
 ]
 
@@ -370,7 +370,7 @@
   Wat is het verschil tussen overbelastingsstroom (overstroom) en kortsluitstroom? Welke beveiligingstoestellen beschermen hiertegen en worden beide op dezelfde manier uitgeschakeld?
 ]
 
-#sq("Q5.3", badges: (src-badge("2024-08-22 NL"), cloud-badge("Cloud docx H5 Fig. 50")), figure: "assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image53.png", fig-width: 58%, fig-caption: "MCB uitschakelkarakteristieken (curve B links, curve C rechts).")[
+#sq("Q5.3", badges: (src-badge("2024-08-22 NL"), cloud-badge("Cloud docx H5 Fig. 50")), figure: "../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image53.png", fig-width: 58%, fig-caption: "MCB uitschakelkarakteristieken (curve B links, curve C rechts).")[
   Benoem de assen van onderstaande MCB-karakteristiek (automaat) en verklaar de vorm van de curve.
 ]
 
@@ -385,14 +385,14 @@
     align: (center + top, center + top),
     [
       #box(stroke: 0.45pt + card-border, fill: white, radius: 2pt, inset: 3pt)[
-        #image("assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image47.jpeg", width: 100%)
+        #image("../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image47.jpeg", width: 100%)
       ]
       #v(0.1em)
       #text(size: 7.2pt, style: "italic", fill: muted)[Grafiek 1: stroom vs. blootstellingstijd.]
     ],
     [
       #box(stroke: 0.45pt + card-border, fill: white, radius: 2pt, inset: 3pt)[
-        #image("assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image51.png", width: 100%)
+        #image("../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image51.png", width: 100%)
       ]
       #v(0.1em)
       #text(size: 7.2pt, style: "italic", fill: muted)[Grafiek 2: aanraakspanning vs. blootstellingstijd.]
@@ -400,11 +400,11 @@
   )
 ]
 
-#sq("Q5.5", badges: (cloud-badge("Cloud Solutions p.13 #5(2)"), cloud-badge("H5 slides p.16–17")), figure: "assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image48.jpeg", fig-width: 50%, fig-caption: "De Veilige Vijf.")[
+#sq("Q5.5", badges: (cloud-badge("Cloud Solutions p.13 #5(2)"), cloud-badge("H5 slides p.16–17")), figure: "../assets/cloud/extracted_images/docx_Samenvatting_+_examenvragen_2024-2025_Wi/image48.jpeg", fig-width: 50%, fig-caption: "De Veilige Vijf.")[
   Som de *Veilige Vijf* (*Golden rules of electric switching*) in de juiste volgorde op en leg elke stap kort uit.
 ]
 
-#sq("Q5.6", badges: (cloud-badge("H5 slides p.22–23, p.34–37"), cloud-badge("Cloud Elektrische veiligheid.docx")), figure: "assets/cloud/extracted_images/docx_Elektrische_veiligheid/image1.png", fig-width: 50%, fig-caption: [Indirecte aanraking met foutstroom $I_"fault"$, aardingsgeleider PE en foutspanning $U_z$.])[
+#sq("Q5.6", badges: (cloud-badge("H5 slides p.22–23, p.34–37"), cloud-badge("Cloud Elektrische veiligheid.docx")), figure: "../assets/cloud/extracted_images/docx_Elektrische_veiligheid/image1.png", fig-width: 50%, fig-caption: [Indirecte aanraking met foutstroom $I_"fault"$, aardingsgeleider PE en foutspanning $U_z$.])[
   Wat is het verschil tussen directe en indirecte aanraking, en hoe beschermt een aarding (`PE`) hiertegen?
 ]
 
@@ -413,7 +413,7 @@
 // =============================================================================
 = Relevante pre-2021 bewijzen (optioneel, nog in H3/H4)
 
-#sq("C1.1", badges: (src-badge("2020-01-21 NL"), src-badge("2020-01-11 NL"), src-badge("2019-01-16 NL")), figure: "assets/wiki/schakeling_1.png", fig-width: 48%, fig-caption: "Schema 2-wattmetermethode.")[
+#sq("C1.1", badges: (src-badge("2020-01-21 NL"), src-badge("2020-01-11 NL"), src-badge("2019-01-16 NL")), figure: "../assets/wiki/schakeling_1.png", fig-width: 48%, fig-caption: "Schema 2-wattmetermethode.")[
   *2-wattmetermethode:* schets een analoge wattmeter en de aansluiting in een 3-fase schakeling, wat is het doel, bewijs $P_"tot" = P_1 + P_2$ en $Q_"tot" = sqrt(3)(P_2 - P_1)$, en zijn deze formules ook geldig bij een ongebalanceerd systeem? Leg uit.
 ]
 

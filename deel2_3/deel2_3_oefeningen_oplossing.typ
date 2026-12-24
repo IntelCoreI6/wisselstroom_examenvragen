@@ -156,7 +156,7 @@
 // =============================================================================
 #page(margin: 2.2cm, header: none, footer: none)[
   #v(1.2cm)
-  #image("assets/generated/kuleuven_logo.png", width: 5.5cm)
+  #image("../assets/generated/kuleuven_logo.png", width: 5.5cm)
   #v(3.2cm)
   #line(length: 100%, stroke: 2pt + kul-blue)
   #v(0.8cm)
@@ -241,7 +241,7 @@
   ),
   unsure: true,
   assumptions: [Handschrift 2022 *„effectief vs. actief vermogen $V_S$”* is onduidelijk: beide ($S$ en $P$) worden gegeven. Exacte deelvragen 2026 ontbreken op de wiki.],
-  figure: "assets/generated/1f_1b_circuit_oplossingen.png",
+  figure: "../assets/generated/1f_1b_circuit_oplossingen.png",
   fig-width: 58%,
   fig-caption: "Schema 2022-variant (C₁ = 100 µF serie, C₂ = 200 µF parallel) met aangeduide stromen. In 2026 zijn C₁ en C₂ omgewisseld.",
 )[
@@ -262,7 +262,7 @@
     - Bronvermogen: $underline(S)_"bron" = bold(1621","1 - 136","1 j "VA")$ ($P = 1621","1 "W"$, $|S| = 1626","8 "VA"$, *balans exact OK!*).
   #v(0.35em)
   #align(center)[
-    #image("assets/generated/1f_1_phasor.png", width: 88%)
+    #image("../assets/generated/1f_1_phasor.png", width: 88%)
     #v(0.12em)
     #text(size: 7.3pt, style: "italic", fill: muted)[Fasordiagram 1F-1 (2022-variant, op schaal): spanningen kop-aan-staart links (V), stromen rechts (A).]
   ]
@@ -273,7 +273,7 @@
   "Arbeidsfactor & condensatorcompensatie (100 V, 20 Hz)",
   badges: (wiki-en("2026-01-15 EN", "#section1501"), cloud-link("AC Exam 15 Jan 2025 p.3", "https://cloud.studforum.net/f/942434")),
   assumptions: [Gekozen waarde uit wiki `q2.jpeg`: middentak $5 + 2 j Omega$ (verandert niets aan de oplossingsmethode t.o.v. $1 + 2 j Omega$). Compensatie naar $"PF" = 0","95$ *naijlend (inductief)*.],
-  figure: "assets/crops_oef/1f_2026_01_15_en_q2.png",
+  figure: "../assets/crops_oef/1f_2026_01_15_en_q2.png",
   fig-width: 44%,
   fig-caption: "Wiki-schema q2.jpeg (2026-01-15 EN).",
 )[
@@ -291,7 +291,7 @@
   badges: (wiki-en("2025-01-30 EN", "#section3001"), cloud-link("Solutions p.21", "https://cloud.studforum.net/f/920991")),
   unsure: true,
   assumptions: [Waarden uit Cloud-PDF p.21 ($R_1 = 4 Omega$, $X_(L 1) = 4 j Omega$, $R_2 = 5 Omega$, $X_(L 2) = 2 j Omega$, $Z_C = 2 - 3 j Omega$; $underline(V)_(R 1) = 20 angle 0 degree "V"$). Variant zonder extra $2 Omega$ staat apart.],
-  figure: "assets/crops_oef/1f_2025_01_30_en_sol_circuit.png",
+  figure: "../assets/crops_oef/1f_2025_01_30_en_sol_circuit.png",
   fig-width: 44%,
   fig-caption: "Schema uit Cloud Solutions AC Grids_ p.21 (Exam 30/01/2025).",
 )[
@@ -311,7 +311,7 @@
   badges: (wiki-en("2025-01-13 EN", "#section1301"),),
   unsure: true,
   assumptions: [Gebruikt `img_3797.jpeg`: $I = 25","3 "A"$, $I_C = 40 "A"$, $I_L = 17","9 "A"$ (WhatsApp-foto noteert $23","5$ / $17","35 "A"$). Referentie: $underline(V)_(D A) = 120 angle 0 degree "V"$, zodat $underline(I)_C = 40 angle 90 degree "A"$.],
-  figure: "assets/crops_oef/1f_2025_01_13_en.png",
+  figure: "../assets/crops_oef/1f_2025_01_13_en.png",
   fig-width: 50%,
   fig-caption: "Rechtgezette wiki-foto img_3797.jpeg (2025-01-13 EN).",
 )[
@@ -330,7 +330,7 @@
   "Gegeven bron 230 V / 50 Hz met 15 Ω en (10 Ω + 110 mH) ‖ 100 µF",
   badges: (wiki-nl("2024-08-22 NL", "#section2208"), cloud-link("Solutions p.15", "https://cloud.studforum.net/f/920991")),
   assumptions: [Referentie: $underline(V)_S = 230 angle 0 degree "V"$ ($omega = 314","16 "rad/s"$).],
-  figure: "assets/crops_oef/1f_2024_08_22_nl.png",
+  figure: "../assets/crops_oef/1f_2024_08_22_nl.png",
   fig-width: 48%,
   fig-caption: "Crop uit examen_30aug.jpg (2024-08-22 NL).",
 )[
@@ -349,7 +349,7 @@
   [Onbekende $Z$ en $V_S$ uit 2 ampèremeters en 1 voltmeter (50 Hz)],
   badges: (wiki-nl("2024-01-20 NL", "#section2001"), cloud-link("Examenvraag 1 p.1–2", "https://cloud.studforum.net/f/890817")),
   assumptions: [Passieve belasting ($"Re"(Z) >= 0$). Referentie: $underline(I)_(R C) = 10 angle 0 degree "A"$ (uit $30 "V" / 3 Omega = 10 "A"$).],
-  figure: "assets/crops_oef/1f_2024_01_20_nl.png",
+  figure: "../assets/crops_oef/1f_2024_01_20_nl.png",
   fig-width: 50%,
   fig-caption: "Crop uit examenfoto 2024-01-20 NL (Vraag 1).",
 )[
@@ -368,7 +368,7 @@
   badges: (wiki-nl("2023-01-18 NL", "#section18012023"), pdf-link("2023-01-18 EN p.1", "https://wiki.studforum.net/_media/pub/bac2/exam_18_01.pdf#page=1"), cloud-link("De Nayer p.2", "https://cloud.studforum.net/f/814862")),
   unsure: true,
   assumptions: [Beide PDF's (NL & EN) geven *$-j Omega$* op verticale tak (NL-foto noteerde $-2 j Omega$). Opgelost met referentie $V_N = 0 "V"$ (bovenste tak $-2 j + 4 j = +2 j Omega$).],
-  figure: "assets/crops_oef/1f_2023_01_18_nl.png",
+  figure: "../assets/crops_oef/1f_2023_01_18_nl.png",
   fig-width: 46%,
   fig-caption: "Crop uit Campus De Nayer PDF p.2 (2023-01-18 NL).",
 )[
@@ -395,7 +395,7 @@
   badges: (wiki-en("2026-01-15 EN", "#section1501"), cloud-link("AC Exam 15 Jan 2025 p.1", "https://cloud.studforum.net/f/942434"), wiki-nl("2022-01-20 NL", "#section20012022")),
   unsure: true,
   assumptions: [Rechtsdraaiend ($1 -> 2 -> 3$), $underline(V)_12 = 173 angle 0 degree "V"$ als referentie, $underline(Z)_Delta = 30 + 10 j Omega$ (50 Hz, $L = 31","83 "mH"$). Cloud-PDF schrijft $31","5 "mH"$ zonder $f$.],
-  figure: "assets/crops_oef/3f_2026_01_15_q3.png",
+  figure: "../assets/crops_oef/3f_2026_01_15_q3.png",
   fig-width: 44%,
   fig-caption: "Wiki-schema q3.jpeg (2026-01-15 EN; zelfde opgave als 2022-01-20 NL).",
 )[
@@ -417,7 +417,7 @@
   badges: (cloud-link("Stan Coene p.9", "https://cloud.studforum.net/f/876305"),),
   unsure: true,
   assumptions: [Geen letterlijke vraagtekst op p.9. Uitgewerkt met standaard *rechtsdraaiende* volgorde ($underline(V)_(D E) = 173 angle 0 degree$, $underline(V)_(E F) = 173 angle (-120 degree)$, $underline(V)_(F D) = 173 angle 120 degree "V"$).],
-  figure: "assets/crops_oef/3f_2022_01_20_stan_p9_clean.jpg",
+  figure: "../assets/crops_oef/3f_2022_01_20_stan_p9_clean.jpg",
   fig-width: 54%,
   fig-caption: "Opgeschoond schema uit Stan Coene p.9.",
 )[
@@ -438,7 +438,7 @@
   [Gebalanceerde Y–Y met lijnimpedantie $Z_1 = 3 + 2 j$, last $Z_2 = 4 - 3 j$],
   badges: (wiki-en("2025-01-30 EN", "#section3001"),),
   assumptions: [Rechtsdraaiend ($a -> b -> c$), $underline(V)_"an" = 120 angle 0 degree "V"$. Evenwichtig, dus nulstroom $= 0$.],
-  figure: "assets/crops_oef/3f_2025_01_30_yy.png",
+  figure: "../assets/crops_oef/3f_2025_01_30_yy.png",
   fig-width: 52%,
   fig-caption: "Wiki-foto img_6199.jpeg (2025-01-30 EN, Part 3).",
 )[
@@ -457,7 +457,7 @@
   badges: (wiki-en("2025-01-13 EN", "#section1301"), cloud-link("Solutions p.10–11", "https://cloud.studforum.net/f/920991")),
   unsure: true,
   assumptions: [Conform Cloud p.10: `PF = 0,906` *inductief*, volgorde `a–b–c`, referentie $underline(V)_(a b) = 200 angle 0 degree "V"$ (zodat $underline(V)_"an" = 115","47 angle (-30 degree) "V"$).],
-  figure: "assets/crops_oef/3f_2025_01_13_q3.png",
+  figure: "../assets/crops_oef/3f_2025_01_13_q3.png",
   fig-width: 48%,
   fig-caption: "Rechtgezette wiki-foto img_3797.jpeg (2025-01-13 EN, Q3).",
 )[
@@ -477,7 +477,7 @@
   "Ongebalanceerde Δ (3×400 V) met 2 wattmeters op a en c",
   badges: (wiki-nl("2024-08-22 NL", "#section2208"), cloud-link("Solutions p.14", "https://cloud.studforum.net/f/920991")),
   assumptions: [Rechtsdraaiend ($a -> b -> c$), $underline(V)_(a b) = 400 angle 0 degree "V"$ ($underline(V)_(b c)$ op $-120 degree$, $underline(V)_(c a)$ op $+120 degree$).],
-  figure: "assets/crops_oef/3f_2024_08_22_delta_2wm.png",
+  figure: "../assets/crops_oef/3f_2024_08_22_delta_2wm.png",
   fig-width: 48%,
   fig-caption: "Crop uit examen_30aug.jpg (2024-08-22 NL).",
 )[
@@ -498,7 +498,7 @@
   badges: (wiki-nl("2024-01-20 NL", "#section2001"), cloud-link("Solutions p.16–17", "https://cloud.studforum.net/f/920991")),
   unsure: true,
   assumptions: [Conform Cloud p.16: totale bron = $200 "kVA"$ ($"PF" = 0","8$ ind.), gebalanceerde $Delta$-last = $80 "kVA"$ ($"PF" = 0","9$ ind.), rechtsdraaiend ($underline(V)_(a b) = 240 angle 0 degree "V"$).],
-  figure: "assets/crops_oef/3f_2024_01_20_delta_1f.png",
+  figure: "../assets/crops_oef/3f_2024_01_20_delta_1f.png",
   fig-width: 48%,
   fig-caption: "Crop uit examenfoto 2024-01-20 NL (Vraag 2).",
 )[
@@ -519,7 +519,7 @@
   badges: (wiki-nl("2023-01-18 NL", "#section18012023"), pdf-link("2023-01-18 EN p.1", "https://wiki.studforum.net/_media/pub/bac2/exam_18_01.pdf#page=1"), cloud-link("De Nayer p.2", "https://cloud.studforum.net/f/814862")),
   unsure: true,
   assumptions: [De Nayer-PDF p.2 variant: `a–b` = $30 Omega$, `b–c` = $60 Omega$, `a–c` = $90 Omega$ (EN-PDF: 30/90/60; NL-foto: 60/30/90). Rechtsdraaiend, $underline(V)_(a b) = 208 angle 0 degree "V"$.],
-  figure: "assets/crops_oef/3f_2023_01_18_nl_denayer.png",
+  figure: "../assets/crops_oef/3f_2023_01_18_nl_denayer.png",
   fig-width: 58%,
   fig-caption: "Crop uit Campus De Nayer PDF p.2 (2023-01-18 NL: 30 / 60 / 90 Ω).",
 )[

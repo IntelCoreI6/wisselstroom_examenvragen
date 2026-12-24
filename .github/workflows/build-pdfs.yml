@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - '*.typ'
+      - 'deel1/*.typ'
+      - 'deel2_3/*.typ'
       - 'assets/**'
   workflow_dispatch:
 
@@ -34,10 +35,10 @@ jobs:
           typst compile assets/generated/1f_1_phasor.typ assets/generated/1f_1_phasor.png -f png --ppi 220
           typst compile assets/generated/q1_5_oscilloscoop.typ assets/generated/q1_5_oscilloscoop.png -f png --ppi 220
 
-          typst compile deel1_kleine_vragen_opgave.typ deel1/deel1_kleine_vragen_opgave.pdf
-          typst compile deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf
-          typst compile deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf
-          typst compile deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf
+          typst compile --root . deel1/deel1_kleine_vragen_opgave.typ deel1/deel1_kleine_vragen_opgave.pdf
+          typst compile --root . deel1/deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf
+          typst compile --root . deel2_3/deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf
+          typst compile --root . deel2_3/deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf
 
       - name: Split Deel 2 & Deel 3 PDFs into folders
         run: |
