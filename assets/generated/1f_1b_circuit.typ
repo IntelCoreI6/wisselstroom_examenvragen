@@ -1,5 +1,5 @@
 #set page(width: 11.4cm, height: 6.2cm, margin: 0.35cm, fill: white)
-#set text(font: "Segoe UI", size: 9pt, fill: rgb("#0F172A"))
+#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 9pt, fill: rgb("#0F172A"))
 
 #let wire = 1.25pt + rgb("#0F172A")
 #let accent = rgb("#004070")

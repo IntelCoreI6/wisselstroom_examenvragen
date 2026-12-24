@@ -52,7 +52,7 @@
   },
 )
 
-#set text(font: "Segoe UI", size: 9.2pt, fill: ink, lang: "nl")
+#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 9.2pt, fill: ink, lang: "nl")
 #set par(leading: 0.54em, spacing: 0.52em)
 #set heading(numbering: none)
 

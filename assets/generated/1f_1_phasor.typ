@@ -1,5 +1,5 @@
 #set page(width: 14.4cm, height: 6.8cm, margin: 0.35cm, fill: white)
-#set text(font: "Segoe UI", size: 8.2pt, fill: rgb("#0F172A"))
+#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 8.2pt, fill: rgb("#0F172A"))
 
 #let arrow(x0, y0, x1, y1, color: rgb("#004070"), lw: 1.5pt, dash: none) = {
   let dx = (x1 - x0) / 1cm

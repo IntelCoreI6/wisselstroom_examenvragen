@@ -55,7 +55,7 @@
   },
 )
 
-#set text(font: "Segoe UI", size: 9.1pt, fill: ink, lang: "nl")
+#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 9.1pt, fill: ink, lang: "nl")
 #set par(leading: 0.56em, spacing: 0.52em)
 #set list(spacing: 0.42em, indent: 0.4em)
 #set heading(numbering: none)

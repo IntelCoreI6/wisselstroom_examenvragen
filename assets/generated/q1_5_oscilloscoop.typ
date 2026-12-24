@@ -1,5 +1,5 @@
 #set page(width: 11.7cm, height: 5.4cm, margin: 0.3cm, fill: white)
-#set text(font: "Segoe UI", size: 8pt, fill: rgb("#0F172A"))
+#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 8pt, fill: rgb("#0F172A"))
 
 #let ox = 1.05cm
 #let oy = 2.65cm   // y = 0 axis
