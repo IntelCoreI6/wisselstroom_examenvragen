@@ -167,6 +167,7 @@
 // Intro
 // =============================================================================
 #page(margin: 2.2cm)[
+  #show link: it => underline(text(fill: rgb("#1D4ED8"), it))
   #v(2.5cm)
   #text(fill: kul-blue, size: 18pt, weight: "bold")[Info]
   #v(0.4cm)
