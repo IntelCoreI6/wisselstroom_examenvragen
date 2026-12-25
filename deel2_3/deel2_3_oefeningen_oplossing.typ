@@ -176,10 +176,13 @@
   #set par(leading: 0.7em, spacing: 1.1em)
 
   *Fout gevonden?*\
-  #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/issues/new/choose")[Meld een issue op GitHub]
+  #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/issues/new?template=fout.yml&title=%5BDeel%202%2F3%20Oplossing%5D%20")[Meld een issue op GitHub]
 
   *Opgaven:*\
   #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel2/deel2_1fase_opgave.pdf")[deel2_1fase_opgave.pdf] · #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel3/deel3_3fase_opgave.pdf")[deel3_3fase_opgave.pdf]
+
+  *Opmerking:*\
+  Work in progress — er kunnen nog fouten in staan. Download de PDF niet, want deze wordt regelmatig bijgewerkt.
 
   *Hoe gemaakt?*\
   Met behulp van AI zijn alle bestanden op Studforum (Nederlandse en Engelse Cloud) en de volledige wiki doorgenomen om alle examenvragen zo goed mogelijk te reconstrueren.
