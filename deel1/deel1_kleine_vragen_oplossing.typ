@@ -316,7 +316,6 @@
   "Q2.4",
   "Impedantie Z = R + jX afleiden uit resonantiegrafiek",
   badges: (src-badge("2024-01-20 NL"), src-badge("2022-01-20 NL")),
-  unsure: true,
   assumptions: [De originele examenscans bevatten geen grafiek. De getallen hieronder komen uit de gegenereerde *voorbeeldgrafiek* ($V = 10$ V RMS, $R = 10 Omega$, $L = 100$ mH, $C = 1$ mF).],
 )[
   - *Algemene afleesmethode (altijd geldig):*
@@ -506,8 +505,7 @@
   "Q5.4",
   "IEC 60479-1 stroom-tijd & BB1/BB2/BB3 aanraakspanning-tijd",
   badges: (en-badge("2025-01-13 EN"), src-badge("2024-01-20 NL"), src-badge("2022-01-20 NL"), cloud-badge("Cloud Solutions p.13 & p.18")),
-  unsure: true,
-  assumptions: [Exacte examengrafieken hadden soms geen bijschrift; drempelwaarden volgen de standaard IEC 60479-1 (15–100 Hz, linkerhand naar voeten) en AREI-grenzen.],
+  assumptions: [Drempelwaarden volgen de standaard IEC 60479-1 (15–100 Hz, linkerhand naar voeten) en AREI-grenzen.],
 )[
   - *Stroom-tijdcurve (IEC 60479-1):* toont fysiologische effecten van wisselstroom $I_b$ (mA) vs. blootstellingsduur $t$ (ms): `AC-1` ($< 0","5$ mA, nauwelijks voelbaar), `AC-2` (voelbaar, geen blijvende schade), `AC-3` (spiercontracties, ademhalingsmoeilijkheden), `AC-4` (kans op ventrikelfibrillatie / dodelijk: `4.1` $< 5\%$, `4.2` $approx 5$–$50\%$, `4.3` $> 50\%$).
   - *Aanraakspanning-tijdcurve (BB1/BB2/BB3):* maximaal toelaatbare aanraakspanning $V_"eff"$ (V) vs. tijd $t$ (s) afhankelijk van de omgeving: `BB1` (droog: $50$ V AC), `BB2` (vochtig: $25$ V AC), `BB3` (ondergedompeld: $12$ V AC).

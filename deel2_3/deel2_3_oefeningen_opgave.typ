@@ -278,7 +278,6 @@
   badges: (
     wiki-en("2025-01-30 EN", "#section3001"),
     cloud-link("Solutions AC Grids_ p.21", "https://cloud.studforum.net/f/920991"),
-    unsure-tag("extra 2 Ω?"),
   ),
   [
     Een bron $underline(V)_S$ stuurt stroom $underline(I)$ door $R_1$ (voltmeter *$20 "V"$, neem als referentie*) en $L_1$ naar een parallelschakeling van $R_2 + L_2$ (stroom $underline(I)_1$) en een capacitieve tak $C$ (stroom $underline(I)_2$).
@@ -297,7 +296,6 @@
   "Onbekende R & L uit 3 gegeven stromen (100 Hz, I ijlt na op I_C)",
   badges: (
     wiki-en("2025-01-13 EN", "#section1301"),
-    unsure-tag("25,3/17,9 vs. 23,5/17,35 A"),
   ),
   [
     Bronspanning onbekend ($f = 100 "Hz"$). Serie-weerstand $5 Omega$ (B–D, stroom $underline(I)$), parallelle middentak condensator $-3 j Omega$ (D–A, stroom $underline(I)_C$) en rechtertak onbekende $R$ in serie met onbekende $L$ (D–E–A, stroom $underline(I)_L$). Gegeven (`img_3797.jpeg`): $I = 25","3 "A"$, $I_C = 40 "A"$, $I_L = 17","9 "A"$ en *„$I$ is lagging $I_C$”*. *(WhatsApp-foto noteert $I = 23","5 "A"$ en $I_L = 17","35 "A"$.)*
@@ -350,7 +348,6 @@
     wiki-nl("2023-01-18 NL", "#section18012023"),
     pdf-link("2023-01-18 EN p.1", "https://wiki.studforum.net/_media/pub/bac2/exam_18_01.pdf#page=1"),
     cloud-link("De Nayer PDF p.2", "https://cloud.studforum.net/f/814862"),
-    unsure-tag("−j vs. −2j op foto"),
   ),
   [
     Spanningsbron $8 angle 30 degree "V"$ (D–N, $+$ boven), stroombron $1 angle 90 degree "A"$ (N–B, pijl omhoog). Bovenste tak D–B: $-2 j Omega$ in serie met $4 j Omega$ ($underline(I)_5$ naar rechts). Middentak links D–A: $2 Omega$ ($underline(I)_3$ naar rechts). Middentak rechts A–B: $2 j Omega$ ($underline(I)_4$ naar rechts). Verticale tak A–N: *$-j Omega$* ($underline(I)$ omlaag; NL-foto noteerde $-2 j Omega$ — `ONZEKER`).
@@ -376,7 +373,6 @@
     wiki-en("2026-01-15 EN", "#section1501"),
     cloud-link("AC Exam 15 Jan 2025 p.1", "https://cloud.studforum.net/f/942434"),
     wiki-nl("2022-01-20 NL", "#section20012022"),
-    unsure-tag("L = 31,5 vs. 31,8 mH"),
   ),
   [
     Gebalanceerde driehoeksbelasting op *$3 times 173 "V"$* (`50 Hz`, referentie $underline(V)_12$). Elke tak bevat $R = 30 Omega$ in serie met $L = 31","8 "mH"$ ($approx 10 j Omega$; Cloud-PDF p.1 schrijft $31","5 "mH"$ zonder $f$ — `ONZEKER`). Knoop $A$ zit tussen $R$ (bij lijn 1) en $L$ (bij lijn 2); knoop $B$ zit tussen $R$ (bij lijn 2) en $L$ (bij lijn 3); tak 1–3 heeft $L$ bij lijn 1 en $R$ bij lijn 3.
@@ -428,7 +424,6 @@
   badges: (
     wiki-en("2025-01-13 EN", "#section1301"),
     cloud-link("Solutions AC Grids_ p.10–11", "https://cloud.studforum.net/f/920991"),
-    unsure-tag("inductief/abc in Cloud"),
   ),
   [
     Op een driefasige bron *$3 times 200 "V"$* (lijnen `a, b, c`) zijn twee lasten parallel aangesloten: een gebalanceerde Y-belasting met $S = 150 "kVA"$, $"PF" = 0","906$ *(Cloud p.10 specificeert: inductief, volgorde `a–b–c` — `ONZEKER` op wiki-foto)* en een enkelfasige belasting $-3 j Omega$ tussen lijnen `a` en `b`.
@@ -465,7 +460,6 @@
   badges: (
     wiki-nl("2024-01-20 NL", "#section2001"),
     cloud-link("Solutions AC Grids_ p.16–17", "https://cloud.studforum.net/f/920991"),
-    unsure-tag("S₁/S₂ rol in Cloud"),
   ),
   [
     Op een driefasige bron van *$240 "V"$* zijn een gebalanceerde $Delta$-belasting en een 1-fase belasting $underline(Z)_1$ tussen lijnen `b` en `c` aangesloten. Wiki geeft $S_1 = 200 "kVA"$ ($"PF"_1 = 0","8$) en $S_2 = 80 "kVA"$ ($"PF"_2 = 0","9$). *(Cloud p.16 verduidelijkt: gebalanceerde $Delta$-last = $80 "kVA"$, $"PF"=0","9$ inductief; totaal bronvermogen = $200 "kVA"$, $"PF"=0","8$ inductief — `ONZEKER` op kale wiki-foto.)*
@@ -485,7 +479,6 @@
     pdf-link("2023-01-18 EN p.1", "https://wiki.studforum.net/_media/pub/bac2/exam_18_01.pdf#page=1"),
     cloud-link("De Nayer PDF p.2", "https://cloud.studforum.net/f/814862"),
     cloud-link("Stan Coene p.7", "https://cloud.studforum.net/f/876305"),
-    unsure-tag("volgorde 30/60/90 Ω verschilt"),
   ),
   [
     Ongebalanceerde resistieve driehoeksbelasting op *$3 times 208 "V"$* (referentie $underline(V)_(a b)$). Alle 4 bronnen gebruiken $\{30, 60, 90\} Omega$, maar wisselen de takken — *De Nayer PDF p.2*: `a–b` = $30 Omega$, `b–c` = $60 Omega$, `a–c` = $90 Omega$ *(EN-PDF: 30/90/60; NL-foto: 60/30/90 — `ONZEKER`)*.
