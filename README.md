@@ -1,4 +1,4 @@
-# Wisselstroomnetten — Examenvragen
+
 
 ⚠️ = Work in progress er kunnen nog fouten in staan!!
 
