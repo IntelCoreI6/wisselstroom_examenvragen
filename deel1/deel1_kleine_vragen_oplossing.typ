@@ -213,17 +213,7 @@
 #line(length: 100%, stroke: 1.7pt + kul-blue)
 #v(0.4em)
 
-#block(
-  width: 100%,
-  fill: accent-amber-bg,
-  stroke: (left: 2.5pt + accent-amber, rest: 0.4pt + accent-amber-bd),
-  inset: (x: 8pt, y: 5pt),
-  below: 0.55em,
-)[
-  #text(size: 8pt)[
-    *Gebruik:* *`Assumpties:`* geeft aan waar extra waarden of conventies zijn ingevoerd omdat de originele examenvraag ze niet expliciet vermeldde. #unsure-badge() markeert vragen waarvan de originele bron deels onleesbaar, onvolledig of interpretatiegevoelig is — lees daar steeds *wat wel zeker is* vs. *wat onzeker blijft*. #discord-badge("Discord") = vragen/antwoorden afkomstig van Discord; #prof-badge("Eigen notities p.…") = handgeschreven PDF `examenvragen wisselstroomnetten.pdf`.
-  ]
-]
+
 
 // =============================================================================
 // H1
@@ -261,22 +251,25 @@
   unsure: true,
   assumptions: [De exacte vraagstelling ging verloren (*„Forgot exactly”* in wikiverslag); we geven de volledige standaardregel.],
 )[
-  - *Wat zeker is:* bij een ideale *condensator* ($overline(Z)_C = -j / (omega C)$) *ijlt de stroom $90 degree$ voor* op de spanning ($i = C (d v) / (d t)$). Bij een ideale *spoel* ($overline(Z)_L = j omega L$) *ijlt de stroom $90 degree$ na* op de spanning ($v = L (d i) / (d t)$). Ezelsbruggetje: *CIVIL* (of *ELI the ICE man*).
-  - *Wat onzeker is:* mogelijk werd een specifieke RL- of RC-kring of de hoek t.o.v. $V$ gevraagd (bv. $0 degree < phi < 90 degree$ i.p.v. exact $90 degree$).
+  - Bij een ideale *condensator* ($overline(Z)_C = -j / (omega C)$) *ijlt de stroom $90 degree$ voor* op de spanning. 
+  - Bij een ideale *spoel* ($overline(Z)_L = j omega L$) *ijlt de stroom $90 degree$ na* op de spanning. 
+  - Ezelsbruggetje: *ELI the ICE man*.
+
 ]
 
 #sol(
   "Q1.4",
   [Fasordiagram: belastingtype, teken van $p(0)$, hoek & tijdstip],
   badges: (src-badge("2022-01-20 NL"),),
-  unsure: true,
-  assumptions: [Gebaseerd op de voorbeeldfasor ($underline(V) = V angle 0 degree$, $underline(I) = I angle (-35 degree)$, dus $phi = 35 degree$) met standaard *cosinusreferentie*. Voor het exacte tijdstip is de frequentie $f$ (of $omega$) nodig (bv. $f = 50 "Hz"$).],
+  unsure: true
 )[
-  - *1. Inductief of capacitief?* *Inductief*, omdat de stroom $underline(I)$ *$35 degree$ na-ijlt* op de spanning $underline(V)$ (in de voorbeeldfasor staat $underline(I)$ kloksgewijs onder $underline(V)$).
+  - *1. Inductief of capacitief?* *Inductief*, omdat de stroom $underline(I)$ *$35 degree$ na-ijlt* op de spanning $underline(V)$.
   - *2. Teken van $p(t)$ op $t = 0$:*
     - $v(0) = V_m cos(0 degree) = +V_m > 0$ en $i(0) = I_m cos(-35 degree) = +0","819 I_m > 0$.
     - Dus *$p(0) = v(0) dot i(0) > 0$ (positief)*.
-  - *3. Na welke hoek verandert $p(t)$ van teken?* Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* (4× per periode):
+  - *3. Na welke hoek verandert $p(t)$ van teken?* 
+    - Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* (4× per periode): 
+      - als cos/sin nul wordt dan wisselt het van teken $arrow$ als ze niet tergelijk van teken veranderen $arrow$ p(t) veranderd ook van teken
     - De *eerste* tekenwissel vanaf $t = 0$ gebeurt bij *$omega t = 90 degree$* (of $pi / 2 " rad"$), waar $v(t) = 0$ wordt.
     - De volgende tekenwissels liggen bij *$125 degree, 270 degree, 305 degree$* (negatief vermogen in $(90 degree, 125 degree)$ en $(270 degree, 305 degree)$).
   - *4. Na welk tijdstip verandert $p(t)$ van teken?*
