@@ -412,21 +412,3 @@
 #sq("Q5.6", badges: (cloud-badge("H5 slides p.22–23, p.34–37"), cloud-badge("Cloud Elektrische veiligheid.docx")))[
   Wat is het verschil tussen directe en indirecte aanraking, en hoe beschermt een aarding (`PE`) hiertegen?
 ]
-
-// =============================================================================
-// Compacte optionele sectie: relevante pre-2021 bewijzen
-// =============================================================================
-= Relevante pre-2021 bewijzen (optioneel, nog in H3/H4)
-
-#sq("C1.1", badges: (src-badge("2020-01-21 NL"), src-badge("2020-01-11 NL"), src-badge("2019-01-16 NL")), figure: "../assets/wiki/schakeling_1.png", fig-width: 48%, fig-caption: "Schema 2-wattmetermethode.")[
-  *2-wattmetermethode:* schets een analoge wattmeter en de aansluiting in een 3-fase schakeling, wat is het doel, bewijs $P_"tot" = P_1 + P_2$ en $Q_"tot" = sqrt(3)(P_2 - P_1)$, en zijn deze formules ook geldig bij een ongebalanceerd systeem? Leg uit.
-]
-
-#sq("C1.2", badges: (src-badge("2017-01-30 NL"), src-badge("2016-08-18 NL")))[
-  *Maximale actief-vermogenoverdracht:* waarom is dit nuttig? Leid vanuit het Thévenin-equivalent af dat $P_L$ maximaal is bij $overline(Z)_L = overline(Z)_"Th"^*$ en geef $P_"max"$ bij een puur resistieve belasting.
-]
-
-#v(0.5em)
-#text(size: 7.7pt, style: "italic", fill: muted)[
-  *Opmerking:* verouderde pre-2021 vragen over elektronica (Wien-brug, capaciteitsvermenigvuldiger) en *Trillingen & Golven* (Young, regenboog, Maxwell/Faraday, staande golf, radar) vallen buiten het huidige curriculum en zijn bewust weggelaten — raadpleeg `kleine_examenvragen_wisselstroomnetten.pdf` voor het volledige archief.
-]
