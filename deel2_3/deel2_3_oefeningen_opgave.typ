@@ -25,31 +25,7 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 1.9cm, bottom: 1.8cm, left: 1.7cm, right: 1.7cm),
-  header: context {
-    if counter(page).get().first() > 1 [
-      #set text(size: 7.9pt, fill: muted)
-      #grid(
-        columns: (1fr, auto),
-        [#strong[Wisselstroomnetten] · 1-fase & 3-fase examenoefeningen (Deel 2 & 3)],
-        [KU Leuven Groep T · Bac 2],
-      )
-      #v(-0.45em)
-      #line(length: 100%, stroke: 0.45pt + soft-rule)
-    ]
-  },
-  footer: context {
-    if counter(page).get().first() > 1 [
-      #line(length: 100%, stroke: 0.45pt + soft-rule)
-      #v(-0.35em)
-      #set text(size: 7.9pt, fill: muted)
-      #grid(
-        columns: (1fr, auto),
-        [Alleen opgaven — oplossingen: #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel2/deel2_1fase_oplossing.pdf")[*deel2_1fase_oplossing.pdf*] · #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel3/deel3_3fase_oplossing.pdf")[*deel3_3fase_oplossing.pdf*]],
-        [Pagina #counter(page).display("1 / 1", both: true)],
-      )
-    ]
-  },
+  margin: (top: 1.6cm, bottom: 1.6cm, left: 1.7cm, right: 1.7cm),
 )
 
 #set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 9.2pt, fill: ink, lang: "nl")
@@ -178,6 +154,28 @@
       #text(size: 10.5pt, weight: "semibold", fill: ink)[Bachelor 2 · 2026–2027]
     ],
   )
+]
+
+// =============================================================================
+// Intro
+// =============================================================================
+#page(margin: 2.2cm)[
+  #v(2.5cm)
+  #text(fill: kul-blue, size: 18pt, weight: "bold")[Info]
+  #v(0.4cm)
+  #line(length: 100%, stroke: 1.2pt + accent-teal)
+  #v(0.7cm)
+  #set text(size: 10.5pt, fill: ink)
+  #set par(leading: 0.7em, spacing: 1.1em)
+
+  *Fout gevonden?*\
+  #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/issues/new/choose")[Meld een issue op GitHub]
+
+  *Oplossingen:*\
+  #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel2/deel2_1fase_oplossing.pdf")[deel2_1fase_oplossing.pdf] · #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel3/deel3_3fase_oplossing.pdf")[deel3_3fase_oplossing.pdf]
+
+  *Hoe gemaakt?*\
+  Met behulp van AI zijn alle bestanden op Studforum (Nederlandse en Engelse Cloud) en de volledige wiki doorgenomen om alle examenvragen zo goed mogelijk te reconstrueren.
 ]
 
 // =============================================================================

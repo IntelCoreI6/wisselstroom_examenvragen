@@ -26,31 +26,7 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 1.85cm, bottom: 1.75cm, left: 1.6cm, right: 1.6cm),
-  header: context {
-    if counter(page).get().first() > 1 [
-      #set text(size: 7.9pt, fill: muted)
-      #grid(
-        columns: (1fr, auto),
-        [#strong[Wisselstroomnetten] · Studielijst kleine examenvragen (Deel 1)],
-        [KU Leuven Groep T · Bac 2],
-      )
-      #v(-0.45em)
-      #line(length: 100%, stroke: 0.45pt + card-border)
-    ]
-  },
-  footer: context {
-    if counter(page).get().first() > 1 [
-      #line(length: 100%, stroke: 0.45pt + card-border)
-      #v(-0.35em)
-      #set text(size: 7.9pt, fill: muted)
-      #grid(
-        columns: (1fr, auto),
-        [Alleen vragen — zie #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel1/deel1_kleine_vragen_oplossing.pdf")[*deel1_kleine_vragen_oplossing.pdf*] voor uitwerkingen],
-        [Pagina #counter(page).display("1 / 1", both: true)],
-      )
-    ]
-  },
+  margin: (top: 1.5cm, bottom: 1.5cm, left: 1.6cm, right: 1.6cm),
 )
 
 #set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 9.2pt, fill: ink, lang: "nl")
@@ -193,6 +169,28 @@
       #text(size: 10.5pt, weight: "semibold", fill: ink)[Bachelor 2 · 2026–2027]
     ],
   )
+]
+
+// =============================================================================
+// Intro
+// =============================================================================
+#page(margin: 2.2cm)[
+  #v(2.5cm)
+  #text(fill: kul-blue, size: 18pt, weight: "bold")[Info]
+  #v(0.4cm)
+  #line(length: 100%, stroke: 1.2pt + accent-teal)
+  #v(0.7cm)
+  #set text(size: 10.5pt, fill: ink)
+  #set par(leading: 0.7em, spacing: 1.1em)
+
+  *Fout gevonden?*\
+  #link("https://github.com/IntelCoreI6/wisselstroom_examenvragen/issues/new/choose")[Meld een issue op GitHub]
+
+  *Oplossingen:*\
+  #link("https://intelcorei6.github.io/wisselstroom_examenvragen/deel1/deel1_kleine_vragen_oplossing.pdf")[deel1_kleine_vragen_oplossing.pdf]
+
+  *Hoe gemaakt?*\
+  Met behulp van AI zijn alle bestanden op Studforum (Nederlandse en Engelse Cloud) en de volledige wiki doorgenomen om alle examenvragen zo goed mogelijk te reconstrueren.
 ]
 
 // =============================================================================
