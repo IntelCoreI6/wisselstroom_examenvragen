@@ -267,18 +267,21 @@
 
 #sol(
   "Q1.4",
-  [Teken van $p(t)$ bij gegeven fasordiagram],
+  [Fasordiagram: belastingtype, teken van $p(0)$, hoek & tijdstip],
   badges: (src-badge("2022-01-20 NL"),),
-  assumptions: [Gebaseerd op de voorbeeldfasor ($underline(V) = V angle 0 degree$, $underline(I) = I angle (-35 degree)$, dus $phi = 35 degree$ inductief) met standaard *cosinusreferentie*.],
+  unsure: true,
+  assumptions: [Gebaseerd op de voorbeeldfasor ($underline(V) = V angle 0 degree$, $underline(I) = I angle (-35 degree)$, dus $phi = 35 degree$) met standaard *cosinusreferentie*. Voor het exacte tijdstip is de frequentie $f$ (of $omega$) nodig (bv. $f = 50 "Hz"$).],
 )[
-  - *Is het oplosbaar?* *Ja*, puur uit de fasehoeken (amplitudes $V_m, I_m$ zijn niet nodig voor het teken!).
-  - *Wanneer verandert $p(t) = v(t) i(t)$ van teken?* Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* (4× per periode):
-    - $v(t) = V_m cos(omega t) = 0$ bij $omega t = 90 degree, 270 degree$.
-    - $i(t) = I_m cos(omega t - 35 degree) = 0$ bij $omega t = 125 degree, 305 degree$.
-    - Tussen $(90 degree, 125 degree)$ en $(270 degree, 305 degree)$ (breedte $= phi = 35 degree$) hebben $v$ en $i$ een tegengesteld teken $arrow.r.double$ *$p(t) < 0$* (energie vloeit terug naar de bron).
-  - *Wat is het teken van $p(t)$ nu (op $t = 0$, d.w.z. $omega t = 0 degree$)?*
+  - *1. Inductief of capacitief?* *Inductief*, omdat de stroom $underline(I)$ *$35 degree$ na-ijlt* op de spanning $underline(V)$ (in de voorbeeldfasor staat $underline(I)$ kloksgewijs onder $underline(V)$).
+  - *2. Teken van $p(t)$ op $t = 0$:*
     - $v(0) = V_m cos(0 degree) = +V_m > 0$ en $i(0) = I_m cos(-35 degree) = +0","819 I_m > 0$.
     - Dus *$p(0) = v(0) dot i(0) > 0$ (positief)*.
+  - *3. Na welke hoek verandert $p(t)$ van teken?* Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* (4× per periode):
+    - De *eerste* tekenwissel vanaf $t = 0$ gebeurt bij *$omega t = 90 degree$* (of $pi / 2 " rad"$), waar $v(t) = 0$ wordt.
+    - De volgende tekenwissels liggen bij *$125 degree, 270 degree, 305 degree$* (negatief vermogen in $(90 degree, 125 degree)$ en $(270 degree, 305 degree)$).
+  - *4. Na welk tijdstip verandert $p(t)$ van teken?*
+    - Algemeen: *$t = theta / omega = theta / (360 degree dot f)$* (dus eerste keer na $t_1 = 90 degree / (360 degree dot f) = 1 / (4 f) = T / 4$).
+    - *Voorbeeld bij $f = 50 "Hz"$ ($T = 20 "ms"$):* eerste tekenwissel op *$t_1 = 5 "ms"$*, daarna op *$6","94 "ms"$*, *$15 "ms"$* en *$16","94 "ms"$*.
 ]
 
 #sol("Q1.5", "Faseverschuiving aflezen op een oscilloscoopgrafiek", badges: (prof-badge("Eigen notities p.16"),))[

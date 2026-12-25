@@ -11,6 +11,9 @@
 #let accent-amber   = rgb("#B45309")
 #let accent-amber-bg = rgb("#FFFBEB")
 #let accent-amber-bd = rgb("#FCD34D")
+#let accent-red     = rgb("#B91C1C")
+#let accent-red-bg  = rgb("#FEF2F2")
+#let accent-red-bd  = rgb("#FCA5A5")
 #let card-bg        = rgb("#F8FAFC")
 #let card-border    = rgb("#CBD5E1")
 #let ink            = rgb("#0F172A")
@@ -115,6 +118,7 @@
 #let cloud-badge(label)   = badge(label, bg: rgb("#F1F5F9"), fg: rgb("#334155"), bd: card-border, url: badge-urls.at(label, default: none))
 #let prof-badge(label)    = badge(label, bg: accent-amber-bg, fg: accent-amber, bd: accent-amber-bd)
 #let discord-badge(label) = badge(label, bg: rgb("#EEF0FF"), fg: rgb("#404EED"), bd: rgb("#C7CBFA"))
+#let FIXME(label)         = badge(label, bg: accent-red-bg, fg: accent-red, bd: accent-red-bd)
 
 #let sq(id, badges: (), body, figure: none, fig-width: 58%, fig-caption: none) = {
   block(
@@ -230,8 +234,8 @@
   Leg uit of de stroom voor- of na-ijlt ten opzichte van de spanning bij een ideale condensator en bij een ideale spoel.
 ]
 
-#sq("Q1.4", badges: (src-badge("2022-01-20 NL"),), figure: "../assets/generated/q1_4_fasor.png", fig-width: 48%, fig-caption: "Voorbeeldfasor (niet uit de originele scan).")[
-  Gegeven een fasor van spanning en stroom, wanneer veranderd $p(t)$) van teken ? Wat is het teken nu ?]
+#sq("Q1.4", badges: (FIXME("Heel onzeker over formulering orginele vraag moeilijk leesbaar:"), src-badge("2022-01-20 NL")), figure: "../assets/generated/q1_4_fasor.png", fig-width: 48%, fig-caption: "Voorbeeldfasor (niet uit de originele scan).")[
+  Gegeven een fasor van spanning en stroom bij t=0. Is de belasting inductief/capacitief?, wat is het teken van ogenblikkelijk vermogen p(t) op t = 0 ? na welke hoek veranderd p(t) van teken? Na welk tijdstip veranderd p(t) van teken ? ]
 
 #sq("Q1.5", badges: (prof-badge("Eigen notities p.16"),), figure: "../assets/generated/q1_5_oscilloscoop.png", fig-width: 72%, fig-caption: "Oscilloscoopbeeld (tijdbasis 2,5 ms/div): bepaal T, f, Δt, φ en welk signaal voor-ijlt.")[
   Bepaal uit onderstaande oscilloscoopgrafiek de periode $T$, de frequentie $f$ en de faseverschuiving $phi$ (in graden) tussen $v(t)$ en $i(t)$. Welk signaal ijlt voor?
