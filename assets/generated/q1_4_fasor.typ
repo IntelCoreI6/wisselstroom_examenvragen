@@ -33,8 +33,6 @@
   // Axes
   #place(top + left, dx: 0.6cm, dy: oy, line(length: 6.7cm, stroke: 0.7pt + rgb("#94A3B8")))
   #place(top + left, dx: ox, dy: 0.45cm, line(angle: 90deg, length: 3.35cm, stroke: 0.7pt + rgb("#94A3B8")))
-  #place(top + left, dx: 7.0cm, dy: oy + 0.08cm, text(size: 7.4pt, fill: rgb("#64748B"))[Re])
-  #place(top + left, dx: ox - 0.46cm, dy: 0.48cm, text(size: 7.4pt, fill: rgb("#64748B"))[Im])
 
   // Example phasors: V = 10∠0°, I = 4∠-35° (lagging)
   #arrow(ox, oy, ox + 4.4cm, oy, color: rgb("#004070"), lw: 2.0pt)
@@ -51,5 +49,4 @@
   // Labels
   #place(top + left, dx: ox + 3.2cm, dy: oy - 0.42cm, text(size: 8.6pt, weight: "bold", fill: rgb("#004070"))[$underline(V)$])
   #place(top + left, dx: ox + 3.18cm, dy: oy + 1.85cm, text(size: 8.6pt, weight: "bold", fill: rgb("#B91C1C"))[$underline(I)$])
-  #place(top + left, dx: ox + 0.15cm, dy: 0.45cm, text(size: 7.4pt, fill: rgb("#475569"))[Voorbeeldfasor (stroom ijlt na)])
 ]
