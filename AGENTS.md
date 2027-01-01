@@ -1,9 +1,8 @@
 # AGENTS.md
 
-## Versienummer (verplicht)
-- Het versienummer staat op één centrale plek in [`VERSION`](VERSION) en wordt automatisch op het voorblad van alle PDF's getoond via `#read("../VERSION").trim()`.
-- **Na elke inhoudelijke of lay-outaanpassing** aan een `.typ`-document of een figuur in `assets/generated/`: verhoog `VERSION` (bv. `1.0` → `1.1`, of bij grote herwerkingen `1.x` → `2.0`).
-- Commit `VERSION` altijd mee in dezelfde commit als je aanpassing.
+## Versienummer per document (verplicht)
+- Elk `.typ`-document heeft zijn **eigen** `#let doc-version = "..."` bovenaan het bestand, getoond op het voorblad als `v#doc-version`.
+- **Na elke inhoudelijke of lay-outaanpassing** aan een document: verhoog **alleen** de `doc-version` van dat gewijzigde document (bv. `"1.0"` → `"1.1"`). Raak de versies van ongewijzigde documenten niet aan.
 
 ## Overige afspraken
 - Typst-documenten compilen met `--root .` (vanuit de repo-root).

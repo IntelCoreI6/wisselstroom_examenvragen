@@ -4,6 +4,7 @@
 // KU Leuven Groep T, Bachelor 2 · Typst 0.14.2 compatibel
 // =============================================================================
 
+#let doc-version     = "1.0"
 #let kul-blue        = rgb("#004070")
 #let kul-blue-light  = rgb("#EDF4F9")
 #let accent-teal     = rgb("#0F766E")
@@ -158,7 +159,7 @@
     ],
     align(center)[
       #text(size: 8.5pt, fill: muted)[*Versie*]\
-      #text(size: 10.5pt, weight: "semibold", fill: kul-blue)[v#read("../VERSION").trim()]
+      #text(size: 10.5pt, weight: "semibold", fill: kul-blue)[v#doc-version]
     ],
     align(right)[
       #text(size: 8.5pt, fill: muted)[*Opleiding & academiejaar*]\
