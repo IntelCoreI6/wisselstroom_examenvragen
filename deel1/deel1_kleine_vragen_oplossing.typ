@@ -4,7 +4,7 @@
 // KU Leuven Groep T, Bachelor 2 · Typst 0.14.2 compatibel
 // =============================================================================
 
-#let doc-version     = "1.3"
+#let doc-version     = "1.4"
 #let kul-blue        = rgb("#004070")
 #let kul-blue-light  = rgb("#E6EFF6")
 #let accent-teal     = rgb("#0F766E")
@@ -313,12 +313,14 @@
 ]
 
 #sol("Q2.2", "Beschrijf resonantie in AC-kringen", badges: (en-badge("2025-01-30 EN"),))[
-  - *Definitie:* spanning en stroom zijn in fase ($phi = 0 degree$, $cos phi = 1$) $arrow.r.double$ $"Im"(overline(Z)_"tot") = 0$ en netto reactief vermogen $Q_"tot" = 0$.
-  - *Wanneer:* bij een ideaal RLC-netwerk geldt $omega_r = 1 / sqrt(L C)$ *(gevolg, géén definitie)*.
-    - $omega < omega_r$: *capacitief* ($1 / (omega C)$ domineert).
-    - $omega > omega_r$: *inductief* ($omega L$ domineert).
+  - *Definitie:* spanning en stroom zijn in fase ($phi = 0 degree$, $cos phi = 1$) $arrow.r.double$ $"Im"(overline(Z)_"tot") = 0$ en netto reactief vermogen uit de bron is $Q_"tot" = 0$.
+  - *Wanneer:* bij een simpel RLC-netwerk ($overline(Z)_"tot" = R + j(omega L - 1 / (omega C))$) geldt $omega_r = 1 / sqrt(L C)$ *(gevolg, géén definitie)*.
+    - $omega < omega_r$: *capacitief* ($1 / (omega C)$ domineert). · $omega > omega_r$: *inductief* ($omega L$ domineert).
+  #v(0.2em)
+  #align(center)[#image("../assets/generated/q2_2_rlc_serie.png", width: 82%)]
+  #v(0.1em)
   - *Gevolgen:*
-    - Energie pendelt intern tussen spoel en condensator.
+    - Reactief vermogen heft elkaar op ($Q_L = -Q_C$): energie pendelt intern tussen spoel en condensator.
     - *Serie:* $|Z|$ minimaal ($= R$), $|I|$ maximaal. · *Parallel:* $|Z|$ maximaal, $|I|$ minimaal.
 ]
 
