@@ -458,7 +458,7 @@
       $ V_"lijn" = V_"fase" = sqrt(3) dot V_"an" = sqrt(3) dot 115 = bold(199","19 "V") quad arrow.r.double quad bold(underline(V)_(a b) = 199","19 angle (+30 degree) "V") $
     #v(0.25em)
     #align(center)[
-      #image("../assets/generated/q4_9_vab_fasor.png", width: 64%)
+      #image("../assets/generated/q4_9_vab_fasor.png", width: 98%)
       #v(0.1em)
       #text(size: 7.3pt, style: "italic", fill: muted)[Fasordiagram: $underline(V)_(a b) = underline(V)_"an" + (-underline(V)_"bn")$ ligt middendoor op $+30 degree$ met lengte $sqrt(3) dot V_"an"$.]
     ]
