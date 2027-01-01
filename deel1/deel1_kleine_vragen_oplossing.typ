@@ -312,18 +312,13 @@
 ]
 
 #sol("Q2.2", "Beschrijf resonantie in AC-kringen", badges: (en-badge("2025-01-30 EN"),))[
-  - *Definitie van resonantie:* een wisselstroomnetwerk (met minstens één spoel en één condensator) is in *resonantie* wanneer de *spanning en stroom aan de klemmen in fase zijn* ($phi = 0 degree$, dus $cos phi = 1$). Equivalent geldt dat de totale impedantie of admittantie *zuiver reëel* is:
-    $ "Im"(overline(Z)_"tot") = 0 quad ("of " "Im"(overline(Y)_"tot") = 0) $
-    Het inductieve en capacitieve effect heffen elkaar aan de buitenklemmen exact op, zodat het netto reactief vermogen uit de bron nul is ($Q_"tot" = 0$).
-  - *Fysisch gevolg (energie):* de magnetische energie van de spoel en de elektrische energie van de condensator wisselen elkaar intern af zonder via de bron te hoeven gaan.
-  - *Serie- vs. parallelresonantie:* bij *serieresonantie* is $|Z|$ *minimaal* ($= R$) en de stroom $|I|$ *maximaal*; bij *parallelresonantie* is $|Z|$ *maximaal* en de bronstroom $|I|$ *minimaal*.
-  - *Gevolg voor een simpel RLC-netwerk (géén definitie!):* de formule $omega_r = 1 / sqrt(L C)$ volgt pas uit de definitie bij een eenvoudig *ideaal* RLC-netwerk (zuivere serie- of parallelkring). Voor een *spoel $L$ met weerstand $R$ in serie, en een condensator $C$ parallel* daarmee geldt exact:
-    $ "Im"(overline(Y)_"tot") = 0 arrow.r.double omega_r = sqrt(1 / (L C) - R^2 / L^2) $
-    Enkel als $R$ verwaarloosbaar is ($R approx 0$), vereenvoudigt dit tot $omega_r = 1 / sqrt(L C)$.
-  - *Boven en onder de resonantiefrequentie (bv. seriekring, $"Im"(overline(Z)) = omega L - 1 / (omega C)$):*
-    - *Onder $omega_r$ ($omega < omega_r$, laagfrequent):* *capacitief* — de term $1 / (omega C)$ is groot en domineert het imaginaire deel.
-    - *Boven $omega_r$ ($omega > omega_r$, hoogfrequent):* *inductief* — de term $omega L$ is groot en domineert het imaginaire deel.
-    *(Let op: bij een zuivere parallelkring is het omgekeerd via $"Im"(overline(Y)) = omega C - 1 / (omega L)$.)*
+  - *Definitie:* spanning en stroom zijn in fase ($phi = 0 degree$, $cos phi = 1$) $arrow.r.double$ $"Im"(overline(Z)_"tot") = 0$ en netto reactief vermogen $Q_"tot" = 0$.
+  - *Wanneer:* bij een ideaal RLC-netwerk geldt $omega_r = 1 / sqrt(L C)$ *(gevolg, géén definitie)*.
+    - $omega < omega_r$: *capacitief* ($1 / (omega C)$ domineert).
+    - $omega > omega_r$: *inductief* ($omega L$ domineert).
+  - *Gevolgen:*
+    - Energie pendelt intern tussen spoel en condensator.
+    - *Serie:* $|Z|$ minimaal ($= R$), $|I|$ maximaal. · *Parallel:* $|Z|$ maximaal, $|I|$ minimaal.
 ]
 
 #sol("Q2.3", "Resonantiekromme I(ω): fenomeen & zone rechts van de piek", badges: (src-badge("2023-01-18 NL"), en-badge("2023-01-18 EN p.2"), cloud-badge("Cloud PDF p.1")))[
