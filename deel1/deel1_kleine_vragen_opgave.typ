@@ -347,7 +347,7 @@
 ]
 
 #sq("Q4.9", badges: (src-badge("2024-01-20 NL"),), figure: "../assets/crops/jan2024_q3a_circuit.png", fig-width: 56%, fig-caption: "Originele crop uit Examen 2024-01-20 NL (vraag 3a).")[
-  Gegeven een evenwichtige driefasige sterbron met $V_"an" = 115$ V en drie gelijke belastingsimpedanties $overline(Z)_L = 3 + 4j Omega$ *(voorbeeldwaarde)*. Bepaal de fasestroom $overline(I)_"ph"$.
+  Gegeven een evenwichtige driefasige sterbron met $V_"an" = 115$ V en een driehoeksbelasting met drie gelijke impedanties $overline(Z)_p = 3 + 4j Omega$ *(voorbeeldwaarde)*. Bepaal de fasestroom $overline(I)_"ph"$.
 ]
 
 #sq("Q4.10", badges: (prof-badge("Eigen notities p.10–12, p.16"), src-badge("2019–2020")))[

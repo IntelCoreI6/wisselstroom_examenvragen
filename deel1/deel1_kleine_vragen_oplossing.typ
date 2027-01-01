@@ -444,13 +444,16 @@
 
 #sol(
   "Q4.9",
-  [Fasestroom $I_"ph"$ in Y-schakeling (voorbeeldwaarde $Z_L$)],
+  [Fasestroom $I_"ph"$ in Y–$Delta$-schakeling (voorbeeldwaarde $Z_p$)],
   badges: (src-badge("2024-01-20 NL"),),
-  assumptions: [De originele scan schreef *„$Z_L$ ook gegeven”* zonder getalwaarde. Gebruikte *voorbeeldwaarde*: $overline(Z)_L = 3 + 4 j Omega = 5 angle 53","13 degree Omega$. Y-schakeling (zoals op schets) en $overline(V)_"an"$ als referentie ($0 degree$), rechtsdraaiend systeem ($A arrow.r B arrow.r C$).],
+  assumptions: [De originele scan schreef *„$Z_p$ ook gegeven”* zonder getalwaarde. Gebruikte *voorbeeldwaarde*: $overline(Z)_p = 3 + 4 j Omega = 5 angle 53","13 degree Omega$. De bron staat in *ster (Y)* en de belasting in *driehoek ($Delta$)* (zoals op de schets); $overline(V)_"an"$ als referentie ($0 degree$), rechtsdraaiend systeem ($A arrow.r B arrow.r C$).],
 )[
-  $ overline(I)_a = overline(V)_"an" / overline(Z)_L = (115 angle 0 degree) / (5 angle 53","13 degree) = bold(23","0 angle (-53","13 degree) "A") = bold(13","8 - 18","4 j "A") $
+  Omdat de belasting in *driehoek ($Delta$)* staat, geldt:
+  $ V_"lijn" = V_"fase" = sqrt(3) dot V_"an" = sqrt(3) dot 115 = bold(199","19 "V") quad (underline(V)_(a b) = 199","19 angle 30 degree "V") $
+  Dan is de fasestroom door elke impedantie $overline(Z)_p$:
+  $ overline(I)_"fase" = overline(V)_"fase" / overline(Z)_p = (199","19 angle 30 degree) / (5 angle 53","13 degree) = bold(39","84 angle (-23","13 degree) "A") $
   In het evenwichtige systeem zijn de overige twee fasestromen telkens $120 degree$ verschoven:
-  $ overline(I)_b = 23","0 angle (-173","13 degree) "A", quad overline(I)_c = 23","0 angle (+66","87 degree) "A" $
+  $ overline(I)_(b c) = 39","84 angle (-143","13 degree) "A", quad overline(I)_(c a) = 39","84 angle (+96","87 degree) "A" $
 ]
 
 #sol("Q4.10", "Tekenopgaven H4 (sterschakeling & driehoeksbelasting)", badges: (prof-badge("Eigen notities p.10–12, p.16"),))[
