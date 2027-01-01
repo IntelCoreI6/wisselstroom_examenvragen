@@ -292,7 +292,7 @@
 
 #sol("Q2.1", "Capaciteit C bepalen voor resonantie", badges: (en-badge("2026-01-15 EN"), cloud-badge("Cloud AC Exam 15 Jan 2025 p.2")))[
   Met $R = 5 Omega$, $overline(Z)_L = 5 j Omega$ en $omega = 100$ rad/s:
-  $ overline(Z)_"tot" = (5 dot 5 j) / (5 + 5 j) - j / (omega C) = 2","5 + j (2","5 - 1 / (omega C)) $
+  $ overline(Z)_"tot" = (5 dot 5 j) / (5 + 5 j) + (- j / (omega C)) = 2","5 + j (2","5 - 1 / (omega C)) $
   *Resonantievoorwaarde:* $"Im"(overline(Z)_"tot") = 0 arrow.r.double 2","5 - 1 / (100 C) = 0 arrow.r.double C = bold(0","004 "F" = 4 "mF" = 4000 mu"F")$
 ]
 
