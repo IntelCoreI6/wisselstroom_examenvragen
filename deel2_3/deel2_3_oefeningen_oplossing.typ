@@ -151,10 +151,14 @@
   #line(length: 100%, stroke: 0.75pt + accent-teal)
   #v(1fr)
   #grid(
-    columns: (1fr, 1fr),
+    columns: (1fr, auto, 1fr),
     [
       #text(size: 8.5pt, fill: muted)[*Auteur*]\
       #text(size: 10.5pt, weight: "semibold", fill: ink)[Tom Van Doorselaere]
+    ],
+    align(center)[
+      #text(size: 8.5pt, fill: muted)[*Versie*]\
+      #text(size: 10.5pt, weight: "semibold", fill: kul-blue)[v#read("../VERSION").trim()]
     ],
     align(right)[
       #text(size: 8.5pt, fill: muted)[*Opleiding & academiejaar*]\

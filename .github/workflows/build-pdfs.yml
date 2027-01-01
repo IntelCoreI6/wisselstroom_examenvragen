@@ -8,6 +8,7 @@ on:
       - 'deel2_3/*.typ'
       - 'assets/**'
       - 'README.md'
+      - 'VERSION'
       - '.github/workflows/build-pdfs.yml'
   workflow_dispatch:
 
@@ -58,7 +59,7 @@ jobs:
             DIFF="$(git diff --name-only HEAD~1 HEAD)"
             echo "Changed files:"
             echo "$DIFF"
-            if echo "$DIFF" | grep -qE '^(assets/|\.github/workflows/build-pdfs\.yml)'; then
+            if echo "$DIFF" | grep -qE '^(assets/|VERSION$|\.github/workflows/build-pdfs\.yml)'; then
               BUILD_ALL=true
             else
               echo "$DIFF" | grep -qx 'deel1/deel1_kleine_vragen_opgave.typ' && BUILD_D1_OPG=true || true
