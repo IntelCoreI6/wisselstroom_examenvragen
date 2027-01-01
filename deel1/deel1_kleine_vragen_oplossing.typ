@@ -446,8 +446,10 @@
   "Q4.9",
   [Fasestroom $I_"ph"$ in Y–$Delta$-schakeling (voorbeeldwaarde $Z_p$)],
   badges: (src-badge("2024-01-20 NL"),),
-  assumptions: [De originele scan schreef *„$Z_p$ ook gegeven”* zonder getalwaarde. Gebruikte *voorbeeldwaarde*: $overline(Z)_p = 3 + 4 j Omega = 5 angle 53","13 degree Omega$. Bron in *ster (Y)*, belasting in *driehoek ($Delta$)*; referentie $overline(V)_"an" = 115 angle 0 degree "V"$, rechtsdraaiend ($a arrow.r b arrow.r c$).],
+  assumptions: [De originele scan schreef *„$Z_p$ ook gegeven”* zonder getalwaarde. Gebruikte *voorbeeldwaarde*: $overline(Z)_p = 3 + 4 j Omega = 5 angle 53","13 degree Omega$. Referentie $overline(V)_"an" = 115 angle 0 degree "V"$, rechtsdraaiend ($a arrow.r b arrow.r c$).],
 )[
+  *Uit het schema:* de bron staat in *ster (Y)* en de belasting staat in *driehoek ($Delta$)*.
+
   *Stappenplan:*
   + *Bronfasoren (ster) tekenen:* $underline(V)_"an" = 115 angle 0 degree "V"$ (referentie), $underline(V)_"bn" = 115 angle (-120 degree) "V"$ en $underline(V)_"cn" = 115 angle (+120 degree) "V"$.
   + *Lijnspanning = fasespanning over $Delta$-belasting bepalen (vectorverschil):*
