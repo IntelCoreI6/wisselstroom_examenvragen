@@ -521,6 +521,7 @@
     $ underline(I)_a = bold(8","333 angle (-13","90 degree) "A"), quad underline(I)_b = bold(9","172 angle (-160","89 degree) "A"), quad underline(I)_c = bold(5","037 angle 83","41 degree) "A") $
   - *b) Actief vermogen via takken:*
     $ P_(a b) = 208^2 / 30 = 1442","1 "W", quad P_(b c) = 208^2 / 60 = 721","1 "W", quad P_(c a) = 208^2 / 90 = 480","7 "W" arrow.r.double bold(P_"tot" = 2643","9 "W") $
+  - *c) Aansluiting 2-wattmetermethode:* stroomspoel van $W_1$ in serie met lijn `a` (meet $underline(I)_a$), spanningsspoel tussen `a` en `b` ($underline(V)_(a b)$). Stroomspoel van $W_2$ in serie met lijn `c` (meet $underline(I)_c$), spanningsspoel tussen `c` en `b` ($underline(V)_(c b)$). Lijn `b` is dus de gemeenschappelijke referentielijn.
   - *d) Wattmeters (stroomspoelen op `a` en `c`, spanning naar `b`):*
     $ P_1 = "Re"(underline(V)_(a b) underline(I)_a^*) = bold(1682","5 "W"), quad P_2 = "Re"(underline(V)_(c b) underline(I)_c^*) = bold(961","4 "W") $
   - *e) Controle:* $P_1 + P_2 = 1682","5 + 961","4 = bold(2643","9 "W")$ *(fout $= 4","55 times 10^(-13)$!)*.

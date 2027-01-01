@@ -270,8 +270,7 @@
     - $v(0) = V_m cos(0 degree) = +V_m > 0$ en $i(0) = I_m cos(-35 degree) = +0","819 I_m > 0$.
     - Dus *$p(0) = v(0) dot i(0) > 0$ (positief)*.
   - *3. Na welke hoek verandert $p(t)$ van teken?* 
-    - Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* (4× per periode): 
-      - als cos/sin nul wordt dan wisselt het van teken $arrow$ als ze niet tergelijk van teken veranderen $arrow$ p(t) veranderd ook van teken
+    - Telkens wanneer *$v(t) = 0$* of *$i(t) = 0$* terwijl de andere niet nul is (4× per periode bij $phi != 0 degree$), klapt het teken van $p(t) = v(t) dot i(t)$ om. *(Bij een zuiver ohmse belasting, $phi = 0 degree$, gaan beide tegelijk door nul en blijft $p(t) >= 0$.)*
     - De *eerste* tekenwissel vanaf $t = 0$ gebeurt bij *$omega t = 90 degree$* (of $pi / 2 " rad"$), waar $v(t) = 0$ wordt.
     - De volgende tekenwissels liggen bij *$125 degree, 270 degree, 305 degree$* (negatief vermogen in $(90 degree, 125 degree)$ en $(270 degree, 305 degree)$).
   - *4. Na welk tijdstip verandert $p(t)$ van teken?*
