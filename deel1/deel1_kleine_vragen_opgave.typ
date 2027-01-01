@@ -346,7 +346,7 @@
   In een driefasig systeem wordt er soms over een nulgeleider gesproken. Waarom heet die zo? Waarom kan dit een verwarrende naam zijn?
 ]
 
-#sq("Q4.9", badges: (src-badge("2024-01-20 NL"),), figure: "../assets/crops/jan2024_q3a_circuit.png", fig-width: 56%, fig-caption: "Originele crop uit Examen 2024-01-20 NL (vraag 3a).")[
+#sq("Q4.9", badges: (src-badge("2024-01-20 NL"),), figure: "../assets/generated/q4_9_circuit.png", fig-width: 60%, fig-caption: "Nagetekend schema van Examen 2024-01-20 NL (vraag 3a): sterbron (Y) met driehoeksbelasting (Δ).")[
   Gegeven een evenwichtige driefasige sterbron met $V_"an" = 115$ V en een driehoeksbelasting met drie gelijke impedanties $overline(Z)_p = 3 + 4j Omega$ *(voorbeeldwaarde)*. Bepaal de fasestroom $overline(I)_"ph"$.
 ]
 

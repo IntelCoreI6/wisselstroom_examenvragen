@@ -446,14 +446,27 @@
   "Q4.9",
   [Fasestroom $I_"ph"$ in Y–$Delta$-schakeling (voorbeeldwaarde $Z_p$)],
   badges: (src-badge("2024-01-20 NL"),),
-  assumptions: [De originele scan schreef *„$Z_p$ ook gegeven”* zonder getalwaarde. Gebruikte *voorbeeldwaarde*: $overline(Z)_p = 3 + 4 j Omega = 5 angle 53","13 degree Omega$. De bron staat in *ster (Y)* en de belasting in *driehoek ($Delta$)* (zoals op de schets); $overline(V)_"an"$ als referentie ($0 degree$), rechtsdraaiend systeem ($A arrow.r B arrow.r C$).],
+  assumptions: [De originele scan schreef *„$Z_p$ ook gegeven”* zonder getalwaarde. Gebruikte *voorbeeldwaarde*: $overline(Z)_p = 3 + 4 j Omega = 5 angle 53","13 degree Omega$. Bron in *ster (Y)*, belasting in *driehoek ($Delta$)*; referentie $overline(V)_"an" = 115 angle 0 degree "V"$, rechtsdraaiend ($a arrow.r b arrow.r c$).],
 )[
-  Omdat de belasting in *driehoek ($Delta$)* staat, geldt:
-  $ V_"lijn" = V_"fase" = sqrt(3) dot V_"an" = sqrt(3) dot 115 = bold(199","19 "V") quad (underline(V)_(a b) = 199","19 angle 30 degree "V") $
-  Dan is de fasestroom door elke impedantie $overline(Z)_p$:
-  $ overline(I)_"fase" = overline(V)_"fase" / overline(Z)_p = (199","19 angle 30 degree) / (5 angle 53","13 degree) = bold(39","84 angle (-23","13 degree) "A") $
-  In het evenwichtige systeem zijn de overige twee fasestromen telkens $120 degree$ verschoven:
-  $ overline(I)_(b c) = 39","84 angle (-143","13 degree) "A", quad overline(I)_(c a) = 39","84 angle (+96","87 degree) "A" $
+  *Stappenplan:*
+  + *Bronfasoren (ster) tekenen:* $underline(V)_"an" = 115 angle 0 degree "V"$ (referentie), $underline(V)_"bn" = 115 angle (-120 degree) "V"$ en $underline(V)_"cn" = 115 angle (+120 degree) "V"$.
+  + *Lijnspanning = fasespanning over $Delta$-belasting bepalen (vectorverschil):*
+    - De spanning over tak $a$–$b$ is het verschil tussen lijn $a$ en lijn $b$:
+      $ underline(V)_(a b) = underline(V)_"an" - underline(V)_"bn" = underline(V)_"an" + (-underline(V)_"bn") $
+    - Door $underline(V)_"bn"$ af te trekken, draai je die pijl $180 degree$ om: $-underline(V)_"bn"$ wijst naar $-120 degree + 180 degree = bold(+60 degree)$.
+    - Kop-aan-staart optellen van $underline(V)_"an"$ ($0 degree$) en $-underline(V)_"bn"$ ($+60 degree$) geeft een vector precies middendoor op *$+30 degree$*:
+      $ V_"lijn" = V_"fase" = sqrt(3) dot V_"an" = sqrt(3) dot 115 = bold(199","19 "V") quad arrow.r.double quad bold(underline(V)_(a b) = 199","19 angle (+30 degree) "V") $
+    #v(0.25em)
+    #align(center)[
+      #image("../assets/generated/q4_9_vab_fasor.png", width: 64%)
+      #v(0.1em)
+      #text(size: 7.3pt, style: "italic", fill: muted)[Fasordiagram: $underline(V)_(a b) = underline(V)_"an" + (-underline(V)_"bn")$ ligt middendoor op $+30 degree$ met lengte $sqrt(3) dot V_"an"$.]
+    ]
+    #v(0.25em)
+  + *Fasestroom in de $Delta$-belasting berekenen:*
+    $ overline(I)_"fase" = overline(V)_"fase" / overline(Z)_p = (199","19 angle 30 degree) / (5 angle 53","13 degree) = bold(39","84 angle (-23","13 degree) "A") $
+    Overige twee fasestromen (telkens $120 degree$ verschoven):
+    $ overline(I)_(b c) = 39","84 angle (-143","13 degree) "A", quad overline(I)_(c a) = 39","84 angle (+96","87 degree) "A" $
 ]
 
 #sol("Q4.10", "Tekenopgaven H4 (sterschakeling & driehoeksbelasting)", badges: (prof-badge("Eigen notities p.10–12, p.16"),))[
