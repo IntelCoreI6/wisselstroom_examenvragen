@@ -1,5 +1,5 @@
-#set page(width: 17.65cm, height: 6.0cm, margin: 0.25cm, fill: white)
-#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 7.5pt, fill: rgb("#0F172A"))
+#set page(width: 17.85cm, height: 6.35cm, margin: 0.25cm, fill: white)
+#set text(font: ("Segoe UI", "Inter", "Liberation Sans"), size: 7.4pt, fill: rgb("#0F172A"))
 
 #let vec-arrow(x0, y0, x1, y1, color: rgb("#004070"), lw: 1.6pt, dash: none) = {
   let dx = (x1 - x0) / 1cm
@@ -26,7 +26,7 @@
   ))
 }
 
-#let seg(x0, y0, x1, y1, color: rgb("#94A3B8"), lw: 0.9pt, dash: "dashed") = {
+#let seg(x0, y0, x1, y1, color: rgb("#94A3B8"), lw: 0.85pt, dash: "dashed") = {
   place(top + left, dx: 0cm, dy: 0cm, curve(
     stroke: (paint: color, thickness: lw, dash: dash),
     curve.move((x0, y0)),
@@ -34,77 +34,91 @@
   ))
 }
 
-#let step-panel(title, ox: 2.0cm, oy: 2.5cm, w: 5.3cm, content) = {
+#let step-panel(title, subtitle, ox: 2.0cm, oy: 2.9cm, w: 5.25cm, content) = {
   box(
     width: w,
-    height: 5.3cm,
+    height: 5.75cm,
     fill: rgb("#F8FAFC"),
-    stroke: 0.6pt + rgb("#E2E8F0"),
+    stroke: 0.6pt + rgb("#CBD5E1"),
     radius: 3pt,
   )[
-    #place(top + left, dx: 0.25cm, dy: 0.18cm, text(size: 7.6pt, weight: "bold", fill: rgb("#004070"))[#title])
+    #place(top + left, dx: 0.24cm, dy: 0.16cm, text(size: 7.5pt, weight: "bold", fill: rgb("#004070"))[#title])
+    #place(top + left, dx: 0.24cm, dy: 0.50cm, text(size: 6.2pt, fill: rgb("#475569"))[#subtitle])
     // Axes
-    #place(top + left, dx: 0.35cm, dy: oy, line(length: w - 0.7cm, stroke: 0.5pt + rgb("#CBD5E1")))
-    #place(top + left, dx: ox, dy: 0.65cm, line(angle: 90deg, length: 4.3cm, stroke: 0.5pt + rgb("#CBD5E1")))
+    #place(top + left, dx: 0.30cm, dy: oy, line(length: w - 0.60cm, stroke: 0.5pt + rgb("#CBD5E1")))
+    #place(top + left, dx: ox, dy: 0.92cm, line(angle: 90deg, length: 4.1cm, stroke: 0.5pt + rgb("#CBD5E1")))
     #content
     #place(top + left, dx: ox - 0.06cm, dy: oy - 0.06cm, circle(radius: 0.06cm, fill: rgb("#0F172A")))
   ]
 }
 
-// Common scale inside each panel (115 V -> r = 1.55 cm)
-#let r = 1.55cm
-#let oy = 2.85cm
+// Common scale inside each panel (115 V -> r = 1.48 cm)
+#let r = 1.48cm
+#let oy = 3.10cm
+
+// Colors
+#let c-van  = rgb("#004070")
+#let c-vbn  = rgb("#475569")
+#let c-vcn  = rgb("#7C3AED")
+#let c-mvbn = rgb("#0F766E")
+#let c-vab  = rgb("#B91C1C")
 
 #grid(
-  columns: (5.1cm, 0.65cm, 5.1cm, 0.65cm, 5.55cm),
+  columns: (5.20cm, 0.58cm, 5.20cm, 0.58cm, 5.75cm),
   gutter: 0pt,
   align: horizon,
 
-  // ===== STAP 1: De 3 bronfasoren =====
+  // ===== STAP 1: De 3 sterfasoren =====
   {
-    let ox = 2.15cm
+    let ox = 2.25cm
     let van_x = ox + r
     let van_y = oy
     let vbn_x = ox - r * 0.5
     let vbn_y = oy + r * 0.8660
     let vcn_x = ox - r * 0.5
     let vcn_y = oy - r * 0.8660
-    step-panel("Stap 1: De 3 sterfasoren", ox: ox, oy: oy, w: 5.1cm)[
+    step-panel(
+      "Stap 1: De 3 sterfasoren",
+      [Gelijk lang ($115$ V), $120 degree$ verschoven],
+      ox: ox, oy: oy, w: 5.20cm,
+    )[
       // 120° arcs
       #place(top + left, dx: ox, dy: oy, curve(
-        stroke: 0.7pt + rgb("#94A3B8"),
-        curve.move((0.48cm, 0cm)),
-        curve.cubic((0.48cm, 0.32cm), (0.12cm, 0.54cm), (-0.24cm, 0.416cm)),
+        stroke: 0.75pt + rgb("#94A3B8"),
+        curve.move((0.46cm, 0cm)),
+        curve.cubic((0.46cm, 0.30cm), (0.12cm, 0.52cm), (-0.23cm, 0.398cm)),
       ))
-      #place(top + left, dx: ox + 0.14cm, dy: oy + 0.46cm, text(size: 6.2pt, fill: rgb("#64748B"))[$-120 degree$])
+      #place(top + left, dx: ox + 0.14cm, dy: oy + 0.44cm, text(size: 6.1pt, fill: rgb("#475569"))[$-120 degree$])
       #place(top + left, dx: ox, dy: oy, curve(
-        stroke: 0.7pt + rgb("#94A3B8"),
-        curve.move((0.48cm, 0cm)),
-        curve.cubic((0.48cm, -0.32cm), (0.12cm, -0.54cm), (-0.24cm, -0.416cm)),
+        stroke: 0.75pt + rgb("#94A3B8"),
+        curve.move((0.46cm, 0cm)),
+        curve.cubic((0.46cm, -0.30cm), (0.12cm, -0.52cm), (-0.23cm, -0.398cm)),
       ))
-      #place(top + left, dx: ox + 0.12cm, dy: oy - 0.70cm, text(size: 6.2pt, fill: rgb("#64748B"))[$+120 degree$])
+      #place(top + left, dx: ox + 0.12cm, dy: oy - 0.68cm, text(size: 6.1pt, fill: rgb("#475569"))[$+120 degree$])
 
-      #vec-arrow(ox, oy, vcn_x, vcn_y, color: rgb("#7C3AED"), lw: 1.6pt)
-      #vec-arrow(ox, oy, vbn_x, vbn_y, color: rgb("#64748B"), lw: 1.6pt)
-      #vec-arrow(ox, oy, van_x, van_y, color: rgb("#004070"), lw: 1.9pt)
+      // All 3 solid vectors
+      #vec-arrow(ox, oy, vcn_x, vcn_y, color: c-vcn, lw: 1.7pt)
+      #vec-arrow(ox, oy, vbn_x, vbn_y, color: c-vbn, lw: 1.7pt)
+      #vec-arrow(ox, oy, van_x, van_y, color: c-van, lw: 1.9pt)
 
-      #place(top + left, dx: van_x - 0.38cm, dy: van_y + 0.14cm, text(size: 7.4pt, weight: "bold", fill: rgb("#004070"))[$underline(V)_("an")$])
-      #place(top + left, dx: van_x - 0.62cm, dy: van_y + 0.42cm, text(size: 6.3pt, fill: rgb("#004070"))[$115 angle 0 degree$])
+      // Labels
+      #place(top + left, dx: van_x - 0.38cm, dy: van_y + 0.13cm, text(size: 7.3pt, weight: "bold", fill: c-van)[$underline(V)_("an")$])
+      #place(top + left, dx: van_x - 0.58cm, dy: van_y + 0.44cm, text(size: 6.1pt, fill: c-van)[$115 angle 0 degree$])
 
-      #place(top + left, dx: vbn_x - 0.55cm, dy: vbn_y + 0.08cm, text(size: 7.4pt, weight: "bold", fill: rgb("#475569"))[$underline(V)_("bn")$])
-      #place(top + left, dx: vbn_x - 0.90cm, dy: vbn_y + 0.42cm, text(size: 6.3pt, fill: rgb("#64748B"))[$115 angle -120 degree$])
+      #place(top + left, dx: vbn_x - 0.50cm, dy: vbn_y + 0.08cm, text(size: 7.3pt, weight: "bold", fill: c-vbn)[$underline(V)_("bn")$])
+      #place(top + left, dx: vbn_x - 0.88cm, dy: vbn_y + 0.40cm, text(size: 6.1pt, fill: c-vbn)[$115 angle -120 degree$])
 
-      #place(top + left, dx: vcn_x - 0.52cm, dy: vcn_y - 0.36cm, text(size: 7.4pt, weight: "bold", fill: rgb("#7C3AED"))[$underline(V)_("cn")$])
-      #place(top + left, dx: vcn_x - 0.88cm, dy: vcn_y - 0.62cm, text(size: 6.3pt, fill: rgb("#7C3AED"))[$115 angle +120 degree$])
+      #place(top + left, dx: vcn_x - 0.48cm, dy: vcn_y - 0.34cm, text(size: 7.3pt, weight: "bold", fill: c-vcn)[$underline(V)_("cn")$])
+      #place(top + left, dx: vcn_x - 0.86cm, dy: vcn_y - 0.62cm, text(size: 6.1pt, fill: c-vcn)[$115 angle +120 degree$])
     ]
   },
 
   // Separator arrow
-  box(width: 0.65cm)[#align(center)[#text(size: 13pt, weight: "bold", fill: rgb("#94A3B8"))[$arrow.r$]]],
+  box(width: 0.58cm)[#align(center)[#text(size: 13pt, weight: "bold", fill: rgb("#64748B"))[$arrow.r$]]],
 
-  // ===== STAP 2: -V_bn tekenen (180° draaien) =====
+  // ===== STAP 2: -V_bn tekenen (alle 3 blijven staan!) =====
   {
-    let ox = 2.15cm
+    let ox = 2.25cm
     let van_x = ox + r
     let van_y = oy
     let vbn_x = ox - r * 0.5
@@ -113,69 +127,91 @@
     let vcn_y = oy - r * 0.8660
     let mvbn_x = ox + r * 0.5
     let mvbn_y = oy - r * 0.8660
-    step-panel([Stap 2: $-underline(V)_("bn")$ ($180 degree$ om)], ox: ox, oy: oy, w: 5.1cm)[
+    step-panel(
+      [Stap 2: $-underline(V)_("bn")$ tekenen],
+      [We zoeken $underline(V)_("an") - underline(V)_("bn")$: draai $underline(V)_("bn")$ $180 degree$ om],
+      ox: ox, oy: oy, w: 5.20cm,
+    )[
       // 180° flip arc from V_bn (-120°) around right side to -V_bn (+60°)
       #place(top + left, dx: ox, dy: oy, curve(
-        stroke: (paint: rgb("#0F766E"), thickness: 0.8pt, dash: "dotted"),
-        curve.move((-0.31cm, 0.537cm)),
-        curve.cubic((0.40cm, 0.85cm), (0.85cm, 0.12cm), (0.31cm, -0.537cm)),
+        stroke: (paint: c-mvbn, thickness: 0.9pt, dash: "dotted"),
+        curve.move((-0.30cm, 0.52cm)),
+        curve.cubic((0.40cm, 0.82cm), (0.82cm, 0.12cm), (0.30cm, -0.52cm)),
       ))
-      #place(top + left, dx: ox + 0.55cm, dy: oy - 0.52cm, text(size: 6.1pt, weight: "semibold", fill: rgb("#0F766E"))[$+180 degree$])
+      #place(top + left, dx: ox + 0.54cm, dy: oy - 0.49cm, text(size: 6.1pt, weight: "bold", fill: c-mvbn)[$+180 degree$])
 
-      // Subtle V_cn & V_bn
-      #vec-arrow(ox, oy, vcn_x, vcn_y, color: rgb("#C4B5FD"), lw: 1.2pt)
-      #vec-arrow(ox, oy, vbn_x, vbn_y, color: rgb("#94A3B8"), lw: 1.3pt, dash: "dashed")
-      #vec-arrow(ox, oy, van_x, van_y, color: rgb("#004070"), lw: 1.9pt)
-      #vec-arrow(ox, oy, mvbn_x, mvbn_y, color: rgb("#0F766E"), lw: 1.9pt)
+      // ALL 3 original vectors stay clearly visible!
+      #vec-arrow(ox, oy, vcn_x, vcn_y, color: c-vcn, lw: 1.55pt)
+      #vec-arrow(ox, oy, vbn_x, vbn_y, color: c-vbn, lw: 1.55pt)
+      #vec-arrow(ox, oy, van_x, van_y, color: c-van, lw: 1.9pt)
+      // NEW vector: -V_bn
+      #vec-arrow(ox, oy, mvbn_x, mvbn_y, color: c-mvbn, lw: 1.95pt)
 
-      #place(top + left, dx: van_x - 0.38cm, dy: van_y + 0.14cm, text(size: 7.4pt, weight: "bold", fill: rgb("#004070"))[$underline(V)_("an")$])
-      #place(top + left, dx: vbn_x - 0.50cm, dy: vbn_y + 0.08cm, text(size: 7.0pt, fill: rgb("#64748B"))[$underline(V)_("bn")$])
-      #place(top + left, dx: vcn_x - 0.45cm, dy: vcn_y - 0.32cm, text(size: 6.8pt, fill: rgb("#A78BFA"))[$underline(V)_("cn")$])
-      #place(top + left, dx: mvbn_x - 0.25cm, dy: mvbn_y - 0.40cm, text(size: 7.4pt, weight: "bold", fill: rgb("#0F766E"))[$-underline(V)_("bn")$])
-      #place(top + left, dx: mvbn_x - 0.12cm, dy: mvbn_y - 0.65cm, text(size: 6.3pt, fill: rgb("#0F766E"))[$+60 degree$])
+      // Labels
+      #place(top + left, dx: van_x - 0.38cm, dy: van_y + 0.13cm, text(size: 7.3pt, weight: "bold", fill: c-van)[$underline(V)_("an")$])
+      #place(top + left, dx: vbn_x - 0.50cm, dy: vbn_y + 0.08cm, text(size: 7.2pt, weight: "bold", fill: c-vbn)[$underline(V)_("bn")$])
+      #place(top + left, dx: vbn_x - 0.88cm, dy: vbn_y + 0.40cm, text(size: 6.1pt, fill: c-vbn)[$-120 degree$])
+      #place(top + left, dx: vcn_x - 0.48cm, dy: vcn_y - 0.34cm, text(size: 7.2pt, weight: "bold", fill: c-vcn)[$underline(V)_("cn")$])
+      #place(top + left, dx: mvbn_x - 0.24cm, dy: mvbn_y - 0.36cm, text(size: 7.3pt, weight: "bold", fill: c-mvbn)[$-underline(V)_("bn")$])
+      #place(top + left, dx: mvbn_x - 0.12cm, dy: mvbn_y - 0.65cm, text(size: 6.2pt, weight: "semibold", fill: c-mvbn)[$+60 degree$])
     ]
   },
 
   // Separator arrow
-  box(width: 0.65cm)[#align(center)[#text(size: 13pt, weight: "bold", fill: rgb("#94A3B8"))[$arrow.r$]]],
+  box(width: 0.58cm)[#align(center)[#text(size: 13pt, weight: "bold", fill: rgb("#64748B"))[$arrow.r$]]],
 
-  // ===== STAP 3: Kop-staartmethode -> V_ab =====
+  // ===== STAP 3: Kop-staart -> V_ab (ALLE vectoren blijven staan!) =====
   {
-    let ox = 1.45cm
+    let ox = 1.65cm
     let van_x = ox + r
     let van_y = oy
+    let vbn_x = ox - r * 0.5
+    let vbn_y = oy + r * 0.8660
     let vcn_x = ox - r * 0.5
     let vcn_y = oy - r * 0.8660
     let mvbn_x = ox + r * 0.5
     let mvbn_y = oy - r * 0.8660
     let vab_x = ox + r * 1.5
     let vab_y = oy - r * 0.8660
-    step-panel([Stap 3: Kop-staart $arrow.r$ $underline(V)_("ab")$], ox: ox, oy: oy, w: 5.55cm)[
-      // Subtle reference guides
-      #vec-arrow(ox, oy, vcn_x, vcn_y, color: rgb("#DDD6FE"), lw: 1.0pt)
-      #seg(mvbn_x, mvbn_y, vab_x, vab_y, color: rgb("#CBD5E1"), lw: 0.8pt, dash: "dashed")
+    step-panel(
+      [Stap 3: Kop-staart $arrow.r$ $underline(V)_("ab")$],
+      [Leg $-underline(V)_("bn")$ kop-aan-staart op $underline(V)_("an")$],
+      ox: ox, oy: oy, w: 5.75cm,
+    )[
+      // Parallelogram guide from tip of -V_bn to tip of V_ab (shows parallel shift!)
+      #seg(mvbn_x, mvbn_y, vab_x, vab_y, color: rgb("#94A3B8"), lw: 0.8pt, dash: "dashed")
 
       // Angle arc for +30°
       #place(top + left, dx: ox, dy: oy, curve(
-        stroke: 0.9pt + rgb("#B91C1C"),
-        curve.move((0.88cm, 0cm)),
-        curve.cubic((0.88cm, -0.16cm), (0.83cm, -0.31cm), (0.762cm, -0.44cm)),
+        stroke: 0.95pt + c-vab,
+        curve.move((0.86cm, 0cm)),
+        curve.cubic((0.86cm, -0.15cm), (0.81cm, -0.30cm), (0.745cm, -0.43cm)),
       ))
-      #place(top + left, dx: ox + 0.94cm, dy: oy - 0.36cm, text(size: 6.5pt, weight: "bold", fill: rgb("#B91C1C"))[$+30 degree$])
+      #place(top + left, dx: ox + 0.92cm, dy: oy - 0.36cm, text(size: 6.4pt, weight: "bold", fill: c-vab)[$+30 degree$])
 
-      // Head-to-tail: V_an + (-V_bn) = V_ab
-      #vec-arrow(ox, oy, van_x, van_y, color: rgb("#004070"), lw: 1.9pt)
-      #vec-arrow(van_x, van_y, vab_x, vab_y, color: rgb("#0F766E"), lw: 1.7pt, dash: "dashed")
-      #vec-arrow(ox, oy, vab_x, vab_y, color: rgb("#B91C1C"), lw: 2.1pt)
+      // ALL 4 previous vectors stay clearly visible!
+      #vec-arrow(ox, oy, vcn_x, vcn_y, color: c-vcn, lw: 1.45pt)
+      #vec-arrow(ox, oy, vbn_x, vbn_y, color: c-vbn, lw: 1.45pt)
+      #vec-arrow(ox, oy, mvbn_x, mvbn_y, color: c-mvbn, lw: 1.6pt)
+      #vec-arrow(ox, oy, van_x, van_y, color: c-van, lw: 1.9pt)
 
-      #place(top + left, dx: van_x - 0.42cm, dy: van_y + 0.14cm, text(size: 7.4pt, weight: "bold", fill: rgb("#004070"))[$underline(V)_("an")$])
-      #place(top + left, dx: van_x + 0.46cm, dy: oy - 0.56cm, text(size: 6.8pt, weight: "bold", fill: rgb("#0F766E"))[$-underline(V)_("bn")$])
-      #place(top + left, dx: vab_x + 0.08cm, dy: vab_y - 0.27cm, text(size: 7.8pt, weight: "bold", fill: rgb("#B91C1C"))[$underline(V)_("ab")$])
-      #place(top + left, dx: vab_x + 0.08cm, dy: vab_y + 0.10cm, text(size: 6.2pt, fill: rgb("#B91C1C"))[$199","19 angle 30 degree$])
-      #place(top + left, dx: vcn_x - 0.38cm, dy: vcn_y - 0.30cm, text(size: 6.4pt, fill: rgb("#C4B5FD"))[$underline(V)_("cn")$])
+      // Shifted copy of -V_bn (head-to-tail at tip of V_an)
+      #vec-arrow(van_x, van_y, vab_x, vab_y, color: c-mvbn, lw: 1.75pt, dash: "dashed")
+
+      // Resulting vector V_ab
+      #vec-arrow(ox, oy, vab_x, vab_y, color: c-vab, lw: 2.1pt)
+
+      // Labels
+      #place(top + left, dx: van_x - 0.38cm, dy: van_y + 0.13cm, text(size: 7.2pt, weight: "bold", fill: c-van)[$underline(V)_("an")$])
+      #place(top + left, dx: vbn_x - 0.48cm, dy: vbn_y + 0.08cm, text(size: 7.0pt, weight: "bold", fill: c-vbn)[$underline(V)_("bn")$])
+      #place(top + left, dx: vcn_x - 0.46cm, dy: vcn_y - 0.32cm, text(size: 7.0pt, weight: "bold", fill: c-vcn)[$underline(V)_("cn")$])
+      #place(top + left, dx: mvbn_x - 0.32cm, dy: mvbn_y - 0.36cm, text(size: 7.0pt, weight: "bold", fill: c-mvbn)[$-underline(V)_("bn")$])
+      #place(top + left, dx: van_x + 0.44cm, dy: oy - 0.56cm, text(size: 6.7pt, weight: "bold", fill: c-mvbn)[$-underline(V)_("bn")$])
+      #place(top + left, dx: vab_x + 0.09cm, dy: vab_y - 0.28cm, text(size: 7.6pt, weight: "bold", fill: c-vab)[$underline(V)_("ab")$])
+      #place(top + left, dx: vab_x + 0.09cm, dy: vab_y + 0.10cm, text(size: 6.1pt, fill: c-vab)[$199","19 angle 30 degree$])
 
       // Bottom formula
-      #place(bottom + center, dy: -0.22cm, text(size: 6.6pt, fill: rgb("#334155"))[$underline(V)_("ab") = underline(V)_("an") - underline(V)_("bn") = underline(V)_("an") + (-underline(V)_("bn"))$])
+      #place(bottom + center, dy: -0.20cm, text(size: 6.5pt, fill: rgb("#334155"))[$underline(V)_("ab") = underline(V)_("an") - underline(V)_("bn") = underline(V)_("an") + (-underline(V)_("bn"))$])
     ]
   },
 )
