@@ -9,6 +9,10 @@ on:
       - 'assets/**'
   workflow_dispatch:
 
+concurrency:
+  group: build-pdfs-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -17,42 +21,68 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
-      - name: Install Inter font (Segoe UI equivalent on Linux)
-        run: sudo apt-get update && sudo apt-get install -y fonts-inter
+      - name: Cache Inter font
+        id: cache-fonts
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/fonts
+          key: fonts-inter-v1
+
+      - name: Install Inter font (cache miss only)
+        if: steps.cache-fonts.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/.local/share/fonts
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-inter
+          cp -f /usr/share/fonts/truetype/inter/* ~/.local/share/fonts/ 2>/dev/null || cp -rf /usr/share/fonts/opentype/inter/* ~/.local/share/fonts/ 2>/dev/null || true
+          fc-cache -f ~/.local/share/fonts
 
       - name: Setup Typst
         uses: typst-community/setup-typst@v4
 
-      - name: Setup Python & pypdf
-        uses: actions/setup-python@v5
+      - name: Cache pypdf
+        id: cache-pypdf
+        uses: actions/cache@v4
         with:
-          python-version: '3.12'
-      - run: pip install pypdf
+          path: ~/.local/lib/python3.12/site-packages
+          key: pypdf-v1
 
-      - name: Compile Typst documents & generated figures
+      - name: Install pypdf (cache miss only)
+        if: steps.cache-pypdf.outputs.cache-hit != 'true'
+        run: python3 -m pip install --user --quiet pypdf
+
+      - name: Compile Typst PDFs & split Deel 2/3 (parallel)
         run: |
+          set -euo pipefail
           mkdir -p deel1 deel2 deel3
-          typst compile assets/generated/1f_1b_circuit.typ assets/generated/1f_1b_circuit.png -f png --ppi 220
-          typst compile assets/generated/1f_1b_circuit_oplossingen.typ assets/generated/1f_1b_circuit_oplossingen.png -f png --ppi 220
-          typst compile assets/generated/1f_1_phasor.typ assets/generated/1f_1_phasor.png -f png --ppi 220
-          typst compile assets/generated/q1_5_oscilloscoop.typ assets/generated/q1_5_oscilloscoop.png -f png --ppi 220
 
-          typst compile --root . deel1/deel1_kleine_vragen_opgave.typ deel1/deel1_kleine_vragen_opgave.pdf
-          typst compile --root . deel1/deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf
-          typst compile --root . deel2_3/deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf
-          typst compile --root . deel2_3/deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf
+          # Recompile only generated figures whose PNG is missing (in parallel)
+          for src in assets/generated/*.typ; do
+            png="${src%.typ}.png"
+            if [[ ! -f "$png" ]]; then
+              typst compile "$src" "$png" -f png --ppi 220 &
+            fi
+          done
+          fail=0; for p in $(jobs -p); do wait "$p" || fail=1; done; [[ $fail -eq 0 ]]
 
-      - name: Split Deel 2 & Deel 3 PDFs into folders
-        run: |
-          python - <<'EOF'
+          # Compile all 4 main PDFs in parallel
+          typst compile --root . deel1/deel1_kleine_vragen_opgave.typ deel1/deel1_kleine_vragen_opgave.pdf &
+          typst compile --root . deel1/deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf &
+          typst compile --root . deel2_3/deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf &
+          typst compile --root . deel2_3/deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf &
+          fail=0; for p in $(jobs -p); do wait "$p" || fail=1; done; [[ $fail -eq 0 ]]
+
+          # Split Deel 2 & Deel 3 PDFs into folders
+          python3 - <<'EOF'
           from pypdf import PdfReader, PdfWriter
 
           def split_deel2_3(src, out2, out3, marker):
               r = PdfReader(src)
               idx = next(i for i, p in enumerate(r.pages) if i > 1 and marker in (p.extract_text() or ''))
-              w2 = PdfWriter(); w2.add_page(r.pages[0])
-              for p in r.pages[1:idx]: w2.add_page(p)
+              w2 = PdfWriter()
+              for p in r.pages[:idx]: w2.add_page(p)
               with open(out2, 'wb') as f: w2.write(f)
               w3 = PdfWriter(); w3.add_page(r.pages[0])
               for p in r.pages[idx:]: w3.add_page(p)
