@@ -320,6 +320,10 @@
   - *Gevolg voor een simpel RLC-netwerk (géén definitie!):* de formule $omega_r = 1 / sqrt(L C)$ volgt pas uit de definitie bij een eenvoudig *ideaal* RLC-netwerk (zuivere serie- of parallelkring). Voor een *spoel $L$ met weerstand $R$ in serie, en een condensator $C$ parallel* daarmee geldt exact:
     $ "Im"(overline(Y)_"tot") = 0 arrow.r.double omega_r = sqrt(1 / (L C) - R^2 / L^2) $
     Enkel als $R$ verwaarloosbaar is ($R approx 0$), vereenvoudigt dit tot $omega_r = 1 / sqrt(L C)$.
+  - *Boven en onder de resonantiefrequentie (bv. seriekring, $"Im"(overline(Z)) = omega L - 1 / (omega C)$):*
+    - *Onder $omega_r$ ($omega < omega_r$, laagfrequent):* *capacitief* — de term $1 / (omega C)$ is groot en domineert het imaginaire deel.
+    - *Boven $omega_r$ ($omega > omega_r$, hoogfrequent):* *inductief* — de term $omega L$ is groot en domineert het imaginaire deel.
+    *(Let op: bij een zuivere parallelkring is het omgekeerd via $"Im"(overline(Y)) = omega C - 1 / (omega L)$.)*
 ]
 
 #sol("Q2.3", "Resonantiekromme I(ω): fenomeen & zone rechts van de piek", badges: (src-badge("2023-01-18 NL"), en-badge("2023-01-18 EN p.2"), cloud-badge("Cloud PDF p.1")))[
