@@ -193,6 +193,17 @@
   *Opmerking:*\
   Work in progress — er kunnen nog fouten in staan. Download de PDF niet, want deze wordt regelmatig bijgewerkt.
 
+  #block(
+    width: 100%,
+    fill: accent-red-bg,
+    stroke: (left: 2.5pt + accent-red),
+    inset: (x: 10pt, y: 7pt),
+    radius: 2pt,
+  )[
+    #text(fill: accent-red, weight: "bold")[Disclaimer:]
+    Deze oplossingen zijn *AI-generated* — er kunnen fouten in staan. Controleer ze dus altijd kritisch.
+  ]
+
   *Hoe gemaakt?*\
   Met behulp van AI zijn alle bestanden op Studforum (Nederlandse en Engelse Cloud) en de volledige wiki doorgenomen om alle examenvragen zo goed mogelijk te reconstrueren.
 ]
