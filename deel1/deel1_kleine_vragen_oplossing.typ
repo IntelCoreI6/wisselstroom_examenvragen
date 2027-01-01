@@ -291,11 +291,9 @@
 = H2 · Enkelfasige kringen, resonantie & impedanties
 
 #sol("Q2.1", "Capaciteit C bepalen voor resonantie", badges: (en-badge("2026-01-15 EN"), cloud-badge("Cloud AC Exam 15 Jan 2025 p.2")))[
-  Bereken eerst de parallelle impedantie van $R = 5 Omega$ en $overline(Z)_L = 5 j Omega$ (bij $omega = 100$ rad/s is $omega L = 5 Omega$):
-  $ overline(Z)_(R parallel L) = (5 dot 5 j) / (5 + 5 j) = 2","5 + 2","5 j Omega $
-  Voeg de seriecondensator toe: $overline(Z)_"tot" = 2","5 + j (2","5 - 1 / (omega C))$.
-  *Resonantievoorwaarde:* $"Im"(overline(Z)_"tot") = 0 arrow.r.double X_C = -2","5 Omega$:
-  $ 1 / (omega C) = 2","5 arrow.r.double C = 1 / (100 dot 2","5) = bold(0","004 "F" = 4 "mF" = 4000 mu"F") $
+  Met $R = 5 Omega$, $overline(Z)_L = 5 j Omega$ en $omega = 100$ rad/s:
+  $ overline(Z)_"tot" = (5 dot 5 j) / (5 + 5 j) - j / (omega C) = 2","5 + j (2","5 - 1 / (omega C)) $
+  *Resonantievoorwaarde:* $"Im"(overline(Z)_"tot") = 0 arrow.r.double 2","5 - 1 / (100 C) = 0 arrow.r.double C = bold(0","004 "F" = 4 "mF" = 4000 mu"F")$
 ]
 
 #sol("Q2.2", "Beschrijf resonantie in AC-kringen", badges: (en-badge("2025-01-30 EN"),))[
