@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -29,9 +29,64 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 2
+
+      - name: Restore previously built PDFs
+        uses: actions/cache@v4
+        with:
+          path: |
+            deel1/*.pdf
+            deel2/*.pdf
+            deel3/*.pdf
+          key: built-pdfs-${{ github.sha }}
+          restore-keys: |
+            built-pdfs-
+
+      - name: Detect changed files
+        id: changed
+        run: |
+          set -euo pipefail
+          BUILD_ALL=false
+          BUILD_D1_OPG=false
+          BUILD_D1_OPL=false
+          BUILD_D23_OPG=false
+          BUILD_D23_OPL=false
+
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]] || ! git rev-parse HEAD~1 >/dev/null 2>&1; then
+            BUILD_ALL=true
+          else
+            DIFF="$(git diff --name-only HEAD~1 HEAD)"
+            echo "Changed files:"
+            echo "$DIFF"
+            if echo "$DIFF" | grep -qE '^(assets/|\.github/workflows/build-pdfs\.yml)'; then
+              BUILD_ALL=true
+            else
+              echo "$DIFF" | grep -qx 'deel1/deel1_kleine_vragen_opgave.typ' && BUILD_D1_OPG=true || true
+              echo "$DIFF" | grep -qx 'deel1/deel1_kleine_vragen_oplossing.typ' && BUILD_D1_OPL=true || true
+              echo "$DIFF" | grep -qx 'deel2_3/deel2_3_oefeningen_opgave.typ' && BUILD_D23_OPG=true || true
+              echo "$DIFF" | grep -qx 'deel2_3/deel2_3_oefeningen_oplossing.typ' && BUILD_D23_OPL=true || true
+            fi
+          fi
+
+          # Ensure any missing cached PDF gets built
+          [[ ! -f deel1/deel1_kleine_vragen_opgave.pdf ]] && BUILD_D1_OPG=true || true
+          [[ ! -f deel1/deel1_kleine_vragen_oplossing.pdf ]] && BUILD_D1_OPL=true || true
+          [[ ! -f deel2/deel2_1fase_opgave.pdf || ! -f deel3/deel3_3fase_opgave.pdf ]] && BUILD_D23_OPG=true || true
+          [[ ! -f deel2/deel2_1fase_oplossing.pdf || ! -f deel3/deel3_3fase_oplossing.pdf ]] && BUILD_D23_OPL=true || true
+
+          if [[ "$BUILD_ALL" == "true" ]]; then
+            BUILD_D1_OPG=true; BUILD_D1_OPL=true; BUILD_D23_OPG=true; BUILD_D23_OPL=true
+          fi
+
+          echo "d1_opg=$BUILD_D1_OPG" >> "$GITHUB_OUTPUT"
+          echo "d1_opl=$BUILD_D1_OPL" >> "$GITHUB_OUTPUT"
+          echo "d23_opg=$BUILD_D23_OPG" >> "$GITHUB_OUTPUT"
+          echo "d23_opl=$BUILD_D23_OPL" >> "$GITHUB_OUTPUT"
+          echo "any_build=$([[ $BUILD_D1_OPG == true || $BUILD_D1_OPL == true || $BUILD_D23_OPG == true || $BUILD_D23_OPL == true ]] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "need_split=$([[ $BUILD_D23_OPG == true || $BUILD_D23_OPL == true ]] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
       - name: Cache Inter font
+        if: steps.changed.outputs.any_build == 'true'
         id: cache-fonts
         uses: actions/cache@v4
         with:
@@ -39,7 +94,7 @@ jobs:
           key: fonts-inter-v1
 
       - name: Install Inter font (cache miss only)
-        if: steps.cache-fonts.outputs.cache-hit != 'true'
+        if: steps.changed.outputs.any_build == 'true' && steps.cache-fonts.outputs.cache-hit != 'true'
         run: |
           mkdir -p ~/.local/share/fonts
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-inter
@@ -47,9 +102,11 @@ jobs:
           fc-cache -f ~/.local/share/fonts
 
       - name: Setup Typst
+        if: steps.changed.outputs.any_build == 'true'
         uses: typst-community/setup-typst@v4
 
       - name: Cache pypdf
+        if: steps.changed.outputs.need_split == 'true'
         id: cache-pypdf
         uses: actions/cache@v4
         with:
@@ -57,15 +114,16 @@ jobs:
           key: pypdf-v1
 
       - name: Install pypdf (cache miss only)
-        if: steps.cache-pypdf.outputs.cache-hit != 'true'
+        if: steps.changed.outputs.need_split == 'true' && steps.cache-pypdf.outputs.cache-hit != 'true'
         run: python3 -m pip install --user --quiet pypdf
 
-      - name: Compile Typst PDFs & split Deel 2/3 (parallel)
+      - name: Compile only changed Typst PDFs (parallel)
+        if: steps.changed.outputs.any_build == 'true'
         run: |
           set -euo pipefail
           mkdir -p deel1 deel2 deel3
 
-          # Recompile only generated figures whose PNG is missing (in parallel)
+          # Recompile any generated figure whose PNG is missing
           for src in assets/generated/*.typ; do
             png="${src%.typ}.png"
             if [[ ! -f "$png" ]]; then
@@ -74,18 +132,20 @@ jobs:
           done
           fail=0; for p in $(jobs -p); do wait "$p" || fail=1; done; [[ $fail -eq 0 ]]
 
-          # Compile all 4 main PDFs in parallel
-          typst compile --root . deel1/deel1_kleine_vragen_opgave.typ deel1/deel1_kleine_vragen_opgave.pdf &
-          typst compile --root . deel1/deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf &
-          typst compile --root . deel2_3/deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf &
-          typst compile --root . deel2_3/deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf &
+          if [[ "${{ steps.changed.outputs.d1_opg }}" == "true" ]]; then typst compile --root . deel1/deel1_kleine_vragen_opgave.typ deel1/deel1_kleine_vragen_opgave.pdf & fi
+          if [[ "${{ steps.changed.outputs.d1_opl }}" == "true" ]]; then typst compile --root . deel1/deel1_kleine_vragen_oplossing.typ deel1/deel1_kleine_vragen_oplossing.pdf & fi
+          if [[ "${{ steps.changed.outputs.d23_opg }}" == "true" ]]; then typst compile --root . deel2_3/deel2_3_oefeningen_opgave.typ deel2_3_oefeningen_opgave.pdf & fi
+          if [[ "${{ steps.changed.outputs.d23_opl }}" == "true" ]]; then typst compile --root . deel2_3/deel2_3_oefeningen_oplossing.typ deel2_3_oefeningen_oplossing.pdf & fi
           fail=0; for p in $(jobs -p); do wait "$p" || fail=1; done; [[ $fail -eq 0 ]]
 
-          # Split Deel 2 & Deel 3 PDFs into folders
-          python3 - <<'EOF'
+          if [[ "${{ steps.changed.outputs.need_split }}" == "true" ]]; then
+            python3 - <<'EOF'
+          import os
           from pypdf import PdfReader, PdfWriter
 
           def split_deel2_3(src, out2, out3, marker):
+              if not os.path.exists(src):
+                  return
               r = PdfReader(src)
               idx = next(i for i, p in enumerate(r.pages) if i > 1 and marker in (p.extract_text() or ''))
               w2 = PdfWriter()
@@ -98,7 +158,8 @@ jobs:
           split_deel2_3('deel2_3_oefeningen_opgave.pdf', 'deel2/deel2_1fase_opgave.pdf', 'deel3/deel3_3fase_opgave.pdf', '3-fase rekenoefeningen')
           split_deel2_3('deel2_3_oefeningen_oplossing.pdf', 'deel2/deel2_1fase_oplossing.pdf', 'deel3/deel3_3fase_oplossing.pdf', 'Uitwerkingen Deel 3')
           EOF
-          rm -f deel2_3_oefeningen_opgave.pdf deel2_3_oefeningen_oplossing.pdf
+            rm -f deel2_3_oefeningen_opgave.pdf deel2_3_oefeningen_oplossing.pdf
+          fi
 
       - name: Stage minimal Pages artifact (PDFs only)
         run: |
@@ -116,10 +177,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-      - name: Commit updated PDFs back to repo if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deel1/ deel2/ deel3/ 'assets/generated/*.png'
-          git diff --cached --quiet || (git commit -m "chore: rebuild Typst PDFs [skip ci]" && git push)
