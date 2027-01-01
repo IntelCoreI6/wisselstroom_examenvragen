@@ -1,4 +1,4 @@
-name: Build Typst PDFs
+name: Build & Deploy PDFs
 
 on:
   push:
@@ -7,18 +7,25 @@ on:
       - 'deel1/*.typ'
       - 'deel2_3/*.typ'
       - 'assets/**'
+      - 'README.md'
+      - '.github/workflows/build-pdfs.yml'
   workflow_dispatch:
 
 concurrency:
-  group: build-pdfs-${{ github.ref }}
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -93,7 +100,24 @@ jobs:
           EOF
           rm -f deel2_3_oefeningen_opgave.pdf deel2_3_oefeningen_oplossing.pdf
 
-      - name: Commit updated PDFs if changed
+      - name: Stage minimal Pages artifact (PDFs only)
+        run: |
+          rm -rf _site && mkdir -p _site/deel1 _site/deel2 _site/deel3
+          cp -f deel1/*.pdf _site/deel1/
+          cp -f deel2/*.pdf _site/deel2/
+          cp -f deel3/*.pdf _site/deel3/
+          cp -f README.md _site/ 2>/dev/null || true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Commit updated PDFs back to repo if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
